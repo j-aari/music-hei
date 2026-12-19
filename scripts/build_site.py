@@ -1,6 +1,9 @@
 """Vaihe 5: generoi data/site.json yhdistämällä upstream.json, annotations.json ja geo.json.
 
-Mukaan vain annotoidut laitokset (aktiiviset annotaatiot, tasot 1 ja 2); orphaned-osio ohitetaan.
+Mukaan vain annotoidut laitokset (aktiiviset annotaatiot); orphaned-osio ohitetaan.
+Taiteenala (field) on yksikön ominaisuus, ei ECHE-haltijan: yksi haltija voi tuottaa useita rivejä,
+yksi per ala (annotaation additional_units). Musiikkirivi säilyttää laitoksen oman id:n, jotta
+musiikkinäkymä ja jaetut linkit eivät muutu; muiden alojen rivit saavat id:n muodossa "<key>#<field>".
 Generoitu tiedosto, ylikirjoitetaan joka kerta. Sivu lataa vain tämän.
 
 Nimi: _verified-nimi jos saatavilla, muuten upstreamin nimi; pelkät versaalit (tai pienet) siistitään
@@ -13,7 +16,7 @@ todistettavasti väärä (esim. väärä TLD tai hyödytön yleisosoite); käyt�
 
 import json
 import sys
-from collections import Counter
+from collections import Counter, defaultdict
 from datetime import date
 
 from common import (ASSOCIATING, CONTACTS, DISCIPLINES, GEO, NETWORKS, PROGRAMMES, SITE, SITE_PUBLIC, STRATEGIES, UPSTREAM, UPSTREAM_META, load_annotations, load_upstream, nice_case, normalize_url,
@@ -24,6 +27,35 @@ TIER_LABELS = {
     1: "Independent music institution",
     2: "Music unit of an arts university",
     3: "Music unit of a general university",
+}
+# Taiteenalat, jotka sivulla näytetään. Ala on yksikön ominaisuus; "other_fields" (tanssi, muotoilu,
+# elokuva...) on kirjattu annotaatioihin mutta ei vielä näytetä.
+# Järjestys ratkaisee alavalitsimen napit: musiikki ensin, sitten esittävät taiteet ja visuaaliset alat
+FIELD_LABELS = {
+    "music": "Music",
+    "theatre": "Theatre",
+    "dance": "Dance",
+    "visual-arts": "Visual arts",
+    "design": "Design",
+}
+DEFAULT_FIELD = "music"
+FIELD_WORD = {"music": "music", "theatre": "theatre", "dance": "dance",
+              "visual-arts": "visual arts", "design": "design"}
+# Otsikossa isot alkukirjaimet, leipätekstissä pienet: "European Visual Arts Institutions" / "which visual arts institutions"
+FIELD_TITLE_WORD = {"music": "Music", "theatre": "Theatre", "dance": "Dance",
+                    "visual-arts": "Visual Arts", "design": "Design"}
+# Sivun otsikko ja ingressi vaihtuvat alan mukaan: valittu ala on sivun tila, ei yksi suodatin muiden joukossa.
+FIELD_TITLES = {f: f"European {w} Institutions with an Erasmus Charter" for f, w in FIELD_TITLE_WORD.items()}
+FIELD_LEDES = {
+    f: f"Which {w} institutions in Europe hold an Erasmus Charter for Higher Education, and where are they?"
+    for f, w in FIELD_WORD.items()
+}
+# Monialaiset: laitokset, joilla on yksikkö useammalla kuin yhdellä sivun alalla. Oma näkymänsä, ei ala.
+MULTI = {
+    "id": "multi",
+    "label": "Multidisciplinary",
+    "title": "European Arts Universities Teaching More Than One Field",
+    "lede": "Which institutions teach more than one of these fields side by side under the same Erasmus Charter?",
 }
 # Taso 3: kaikki AEC:n jäsenluettelon yksiköt on käyty läpi; nämä maat lisäksi kokonaan (rajausteksti kertoo tämän)
 TIER3_COUNTRIES = ["Norway", "Serbia", "Sweden"]
@@ -36,10 +68,13 @@ MONTHS = ["January", "February", "March", "April", "May", "June", "July", "Augus
           "November", "December"]
 
 
-def scope_text(fetched, items):
+def scope_text(fetched, all_items):
     """Aikasidonnainen rajausteksti (BRIEF.md): määrät lasketaan sivun datasta (ei käsin), hakupäivä, tasot,
-    tason 3 kattavuus (AEC-jäsenet + TIER3_COUNTRIES kokonaan), Britannia ja Sveitsi."""
+    tason 3 kattavuus (AEC-jäsenet + TIER3_COUNTRIES kokonaan), Britannia ja Sveitsi.
+
+    Koskee musiikkinäkymää, joten laskennassa ovat vain musiikkirivit."""
     d = date.fromisoformat(fetched)
+    items = [i for i in all_items if i["field"] == "music"]
     counts = Counter(i["tier"] for i in items)
     countries = len({i["country_code"] for i in items})
     full = f"{', '.join(TIER3_COUNTRIES[:-1])} and {TIER3_COUNTRIES[-1]}"
@@ -66,6 +101,36 @@ def scope_text_2027(n):
     )
 
 
+def tier_labels_for(field):
+    """Tasojen nimet alakohtaisina: ilman tätä teatteriyksikkö lukisi "Music unit of an arts university"."""
+    if field == DEFAULT_FIELD:
+        return {str(k): v for k, v in TIER_LABELS.items()}
+    w, label = FIELD_WORD[field], FIELD_LABELS[field]
+    return {"1": f"Independent {w} institution",
+            "2": f"{label} unit of an arts university",
+            "3": f"{label} unit of a general university"}
+
+
+def multi_scope_text(n, fields):
+    names = ", ".join(FIELD_WORD[f] for f in fields[:-1]) + f" and {FIELD_WORD[fields[-1]]}"
+    return (
+        f"{n} institutions on this page teach more than one of these fields: {names}. The Erasmus Charter is held by the "
+        "institution as a whole, so each of its units is listed here under its own field. The list covers only the fields "
+        "this page already carries, so an institution that also teaches film or architecture is not shown as such."
+    )
+
+
+def scope_text_field(field, n):
+    """Muiden alojen kuin musiikin rajausteksti: kattavuus on toistaiseksi osittainen."""
+    w = FIELD_WORD[field]
+    return (
+        f"{n} {w} units are listed, and this is not a list of Europe's {w} schools. The page began as a list of music "
+        f"institutions, and these are the {w} units of those same institutions: an institution that teaches {w} but not "
+        f"music is missing entirely, and so are {w} units inside general universities. Each unit is recorded with a "
+        "source link to the institution's own description of its faculties, and no institution has confirmed its entry."
+    )
+
+
 def load_associating(warnings):
     """Käsin koottu erillisryhmä (data/associating.json): Erasmus+ -ohjelmaan 2027 liittyvät maat, ei vielä ECHE:a."""
     if not ASSOCIATING.exists():
@@ -84,6 +149,7 @@ def load_associating(warnings):
             "partner_of_siba": a.get("partner_of_siba"), "public_note": a.get("public_note"),
             "lat": a.get("lat"), "lon": a.get("lon"), "geo_precision": a.get("geo_precision") if has_geo else None,
             "charter": "from_2027", "aec_member": a.get("aec"),
+            "field": a.get("field", DEFAULT_FIELD), "holder_id": key,
         })
     return out
 
@@ -122,9 +188,10 @@ def build():
         if not has_geo:
             warnings.append(f"{key}: ei käyttökelpoisia koordinaatteja")
 
-        items.append(
-            {
+        base = {
                 "id": key,
+                "holder_id": key,
+                "field": a.get("field", DEFAULT_FIELD),
                 "erasmus_code": r["erasmusCode"],
                 "oid": r["oid"],
                 "name": name,
@@ -147,26 +214,61 @@ def build():
                 "lon": g["lon"] if has_geo else None,
                 "geo_precision": g["precision"] if has_geo else None,
                 "charter": "eche",
-            }
-        )
+        }
+        items.append(base)
+
+        # Monialainen taidekorkeakoulu: sama ECHE-haltija, useita yksikköjä eri aloilla.
+        # Yksikkörivi perii haltijan tiedot; vain ala, nimi ja id vaihtuvat.
+        for u in a.get("additional_units") or []:
+            f = u["field"]
+            if f not in FIELD_LABELS:
+                warnings.append(f"{key}: tuntematon ala {f!r} (additional_units)")
+                continue
+            unit_name = u.get("unit_name")
+            holder = parent_name or name  # ECHE-haltijan nimi, ei saman haltijan musiikkiyksikön nimi
+            item = dict(base)
+            item["id"] = f"{key}#{f}"
+            item["field"] = f
+            item["name"] = unit_name or holder
+            item["parent_name"] = holder if unit_name and unit_name != holder else None
+            item["name_upstream"] = None  # yksikön nimi ei ole ECHE-listan nimi
+            item["unit_source_url"] = u.get("source_url")
+            # Ohjelma-, strategia- ja verkostotiedot ovat haltijatasolla (holder_id)
+            items.append(item)
     later = load_associating(warnings)
-    items.sort(key=lambda i: (i["country"], i["name"].casefold()))
-    later.sort(key=lambda i: (i["country"], i["name"].casefold()))
+    items.sort(key=lambda i: (i["field"], i["country"], i["name"].casefold()))
+    later.sort(key=lambda i: (i["field"], i["country"], i["name"].casefold()))
 
     fetched = meta_in.get("fetched")
     if not fetched:
         fetched = today()
         warnings.append("upstream.meta.json puuttuu: hakupäiväksi asetettu tämä päivä (aja fetch_upstream.py)")
-    counts = Counter(i["tier"] for i in items)
+    music = [i for i in items if i["field"] == "music"]
+    holder_fields = defaultdict(set)
+    for i in items:
+        holder_fields[i["holder_id"]].add(i["field"])
+    multi_count = sum(1 for v in holder_fields.values() if len(v) > 1)
+    counts = Counter(i["tier"] for i in music)
+    field_counts = Counter(i["field"] for i in items)
     site = {
         "meta": {
             "fetched": fetched,
             "generated": today(),
             "upstream_file": UPSTREAM.name,
             "upstream_source": meta_in.get("source"),
-            "counts": {"tier1": counts[1], "tier2": counts[2], "tier3": counts[3], "total": len(items), "from_2027": len(later)},
+            "counts": {"tier1": counts[1], "tier2": counts[2], "tier3": counts[3], "total": len(music), "from_2027": len(later)},
+            "fields": [f for f in FIELD_LABELS if field_counts.get(f)],
+            "field_labels": FIELD_LABELS,
+            "field_counts": {f: field_counts.get(f, 0) for f in FIELD_LABELS},
+            "default_field": DEFAULT_FIELD,
+            "field_scope_text": {f: scope_text_field(f, field_counts[f]) for f in FIELD_LABELS if f != DEFAULT_FIELD and field_counts.get(f)},
             "tier3_countries": TIER3_COUNTRIES,
             "tier_labels": {str(k): v for k, v in TIER_LABELS.items()},
+            "tier_labels_by_field": {f: tier_labels_for(f) for f in FIELD_LABELS if field_counts.get(f)},
+            "field_titles": {f: FIELD_TITLES[f] for f in FIELD_LABELS if field_counts.get(f)},
+            "field_ledes": {f: FIELD_LEDES[f] for f in FIELD_LABELS if field_counts.get(f)},
+            "multi": {**MULTI, "count": multi_count,
+                      "scope_text": multi_scope_text(multi_count, [f for f in FIELD_LABELS if field_counts.get(f)])} if multi_count else None,
             "scope_text": scope_text(fetched, items),
             "scope_text_2027": scope_text_2027(len(later)) if later else None,
             "partner_source": PARTNER_SOURCE,
@@ -194,8 +296,9 @@ def build():
 def main():
     site, warnings = build()
     m = site["meta"]
-    print(f"site.json: {m['counts']['total']} laitosta (taso 1: {m['counts']['tier1']}, taso 2: {m['counts']['tier2']}, taso 3: {m['counts']['tier3']}), "
+    print(f"site.json: musiikki {m['counts']['total']} laitosta (taso 1: {m['counts']['tier1']}, taso 2: {m['counts']['tier2']}, taso 3: {m['counts']['tier3']}), "
           f"+ {m['counts']['from_2027']} vuodesta 2027, haettu {m['fetched']}  ->  {SITE}")
+    print("Alat: " + ", ".join(f"{m['field_labels'][f]} {m['field_counts'][f]}" for f in m['fields']))
     import build_excel  # Excel-tiedosto samasta datasta, jotta se pysyy sivun kanssa ajan tasalla
     out, n, p, st = build_excel.build()
     if out:

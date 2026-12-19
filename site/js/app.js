@@ -28,7 +28,8 @@
   const fold = (s) => (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
     .replace(/[øæłđðþßıœ]/g, (c) => EXTRA[c]);
 
-  let meta, data, byId;
+  let meta, all, data, byId;
+  let fieldsOfHolder = new Map();    // holder_id -> fields of that institution, in site.json order
   let tierLabels = {};
   let strategiesByCode = new Map();  // erasmus_code -> document[]
   let strategiesMeta = null;         // { institutions_covered, ... } or null if the file couldn't be loaded
@@ -36,13 +37,37 @@
   let contacts = null;               // data/contacts.json, or null if the file couldn't be loaded
   let networks = null;               // data/networks.json, or null if the file couldn't be loaded
   let programmes = null;             // data/programmes.json + data/disciplines.json, or null if either couldn't be loaded
-  const state = { view: 'list', sort: 'country', q: '', country: new Set(), type: new Set(), language: new Set(), partner: new Set(), strategy: new Set(), network: new Set(), field: new Set(), charter: new Set(), id: null };
+  const state = { art: 'music', view: 'list', sort: 'country', q: '', country: new Set(), type: new Set(), language: new Set(), partner: new Set(), strategy: new Set(), network: new Set(), field: new Set(), charter: new Set(), id: null };
   let langNames;
   let hasPartnerData = false, hasLanguageData = false, hasStrategyData = false, hasNetworkData = false;
   let lastTrigger = null;
 
   // Switzerland and the United Kingdom associate with Erasmus+ on 1 January 2027: shown as a separate group without an ECHE
   const isLater = (i) => i.charter === 'from_2027';
+  // ---------- field of art (the page's subject, not a filter) ----------
+  // Note: state.field is a different thing — the music sub-fields of disciplines.json.
+  // 'multi' is not a field but a view: the institutions that teach more than one of them.
+  const MULTI = 'multi';
+  const defaultArt = () => (meta.default_field || 'music');
+  const artIds = () => [...(meta.fields || [defaultArt()]), ...(meta.multi && meta.multi.count ? [MULTI] : [])];
+  const artLabel = (f) => (f === MULTI ? meta.multi.label : (meta.field_labels || {})[f] || f);
+  const artOf = (i) => i.field || defaultArt();
+  const isMusicRow = (i) => artOf(i) === defaultArt();
+  // A unit added for another field: its data below institution level belongs to the parent, not to the unit
+  const isUnitRow = (i) => !!i.unit_source_url;
+  const otherFields = (i) => (fieldsOfHolder.get(i.holder_id) || []).filter((f) => f !== artOf(i));
+  // Strategies, mobility and programmes were collected per institution, over the music list, so their
+  // coverage is always out of that number — not out of however many rows the chosen field happens to have.
+  const institutionCount = () => all.reduce((n, i) => n + (isMusicRow(i) ? 1 : 0), 0);
+  function multiRows() {
+    const seen = new Set();
+    return all.filter((i) => {
+      if (!i.holder_id || seen.has(i.holder_id)) return false;
+      if ((fieldsOfHolder.get(i.holder_id) || []).length < 2) return false;
+      seen.add(i.holder_id);
+      return true;
+    });
+  }
   const CHARTER_LABELS = { eche: 'Holds an ECHE', from_2027: 'From 2027 (no ECHE yet)' };
   const partnerKey = (i) => (i.partner_of_siba === true ? 'yes' : i.partner_of_siba === false ? 'no' : 'unknown');
   const STRATEGY_STATUS_ORDER = ['published', 'mentioned_no_link', 'not_found'];
@@ -112,6 +137,7 @@
   // ---------- URL hash (shareable state) ----------
   function readHash() {
     const p = new URLSearchParams(location.hash.replace(/^#/, ''));
+    applyArt(p.get('art') || defaultArt());  // first: it decides which rows and filters exist
     state.view = p.get('view') === 'map' ? 'map' : 'list';
     state.sort = p.get('sort') === 'name' ? 'name' : 'country';
     state.q = p.get('q') || '';
@@ -124,6 +150,7 @@
   }
   function writeHash() {
     const p = new URLSearchParams();
+    if (state.art !== defaultArt()) p.set('art', state.art);
     if (state.view === 'map') p.set('view', 'map');
     if (state.sort === 'name') p.set('sort', 'name');
     if (state.q) p.set('q', state.q);
@@ -142,18 +169,75 @@
     if (g === 'language') return arr.sort((a, b) => langName(a).localeCompare(langName(b), 'en'));
     if (g === 'partner') return ['yes', 'no', 'unknown'].filter((v) => set.has(v));
     if (g === 'strategy') return STRATEGY_STATUS_ORDER; // fixed set, shown in full even when a status has zero institutions
-    if (g === 'network') return ['aec', 'not-aec', 'eua'].filter((v) => set.has(v));
+    // AEC and IASJ are music networks, so they say nothing about a theatre or visual arts unit;
+    // EUA is institution-wide and stays.
+    if (g === 'network') return ['aec', 'not-aec', 'eua'].filter((v) => set.has(v) && (v === 'eua' || data.every(isMusicRow)));
     if (g === 'charter') return ['eche', 'from_2027'].filter((v) => set.has(v));
     if (g === 'field') return arr.sort((a, b) => GROUPS.field.text(a).localeCompare(GROUPS.field.text(b), 'en'));
     return arr.sort();
   }
-  const groupVisible = (g) => (g === 'charter' ? data.some(isLater) : g === 'language' ? hasLanguageData : g === 'partner' ? hasPartnerData : g === 'strategy' ? hasStrategyData : g === 'network' ? hasNetworkData : g === 'field' ? !!programmes : true);
+  // The programme filter is built from disciplines.json, which covers music only, so it disappears in the other fields
+  // A group whose only option every row shares cannot narrow anything, so it is left out: in the theatre
+  // view, for instance, all 18 rows are "Theatre unit of an arts university".
+  function groupUseful(g) {
+    const opts = optionValues(g);
+    if (!opts.length) return false;
+    if (opts.length > 1) return true;
+    return data.some((i) => !GROUPS[g].values(i).includes(opts[0]));
+  }
+  const groupShown = (g) => groupVisible(g) && groupUseful(g);
+  const groupVisible = (g) => (g === 'charter' ? data.some(isLater) : g === 'language' ? hasLanguageData : g === 'partner' ? hasPartnerData : g === 'strategy' ? hasStrategyData : g === 'network' ? hasNetworkData : g === 'field' ? !!programmes && data.some((i) => (programmes.fieldsByCode.get(i.id) || []).length) : true);
+
+  // Switching field changes what the page is about: its rows, title, scope note and type labels.
+  function applyArt(f) {
+    state.art = artIds().includes(f) ? f : defaultArt();
+    const base = state.art === MULTI ? defaultArt() : state.art;
+    data = state.art === MULTI ? multiRows() : all.filter((i) => artOf(i) === state.art);
+    byId = new Map(data.map((i) => [i.id, i]));
+    tierLabels = (meta.tier_labels_by_field || {})[base] || meta.tier_labels;
+    hasLanguageData = data.some((i) => i.languages_of_instruction && i.languages_of_instruction.length);
+    hasPartnerData = data.some((i) => i.partner_of_siba != null);
+    for (const g of GROUP_ORDER) if (!groupShown(g)) state[g].clear();  // never leave a hidden filter active
+    if (state.id && !byId.has(state.id)) hidePanel();
+
+    const isMulti = state.art === MULTI;
+    const title = isMulti ? meta.multi.title : (meta.field_titles || {})[state.art] || document.title;
+    $('#home').textContent = title;
+    document.title = title;
+    $('.lede').textContent = isMulti ? meta.multi.lede : (meta.field_ledes || {})[state.art] || '';
+    $('#scope').textContent = isMulti ? meta.multi.scope_text
+      : state.art === defaultArt() ? meta.scope_text
+      : (meta.field_scope_text || {})[state.art] || meta.scope_text;
+    const xlsx = $('#xlsx');
+    if (xlsx) xlsx.hidden = state.art !== defaultArt();  // the Excel file is the music dataset
+    for (const b of document.querySelectorAll('#fields .btn')) b.setAttribute('aria-pressed', String(b.dataset.art === state.art));
+    renderLegend();
+    buildFilters();
+  }
+
+  function buildFieldNav() {
+    const nav = $('#fields');
+    const ids = artIds();
+    if (!nav || ids.length < 2) return;
+    nav.textContent = '';
+    nav.append(h('span', { class: 'fields__label', id: 'fields-label', text: 'Show' }));
+    const row = h('div', { class: 'fields__row', role: 'group', 'aria-labelledby': 'fields-label' });
+    for (const f of ids) {
+      const n = f === MULTI ? meta.multi.count : (meta.field_counts || {})[f];
+      const btn = h('button', { type: 'button', class: 'btn btn--field', 'data-art': f, 'aria-pressed': 'false' },
+        h('span', { text: artLabel(f) }), n == null ? null : h('span', { class: 'n', text: String(n) }));
+      btn.addEventListener('click', () => { if (state.art !== f) { applyArt(f); update({ fit: true }); } });
+      row.append(btn);
+    }
+    nav.append(row);
+    nav.hidden = false;
+  }
 
   function buildFilters() {
     const host = $('#filter-groups');
     host.textContent = '';
     for (const g of GROUP_ORDER) {
-      if (!groupVisible(g)) continue;
+      if (!groupShown(g)) continue;
       const ul = h('ul');
       for (const v of optionValues(g)) {
         const input = h('input', { type: 'checkbox', name: g, value: v });
@@ -220,6 +304,7 @@
         showCountry ? h('span', { text: i.country }) : null,
         h('span', { text: i.city }),
         h('span', { text: tierLabels[i.tier] }),
+        state.art === MULTI ? h('span', { class: 'fields-chip', text: `teaches ${(fieldsOfHolder.get(i.holder_id) || []).map(artLabel).join(' · ')}` }) : null,
         isLater(i) ? h('span', { class: 'later', text: 'From 2027' }) : null,
         i.partner_of_siba === true ? h('span', { class: 'partner', text: 'Partner' }) : null));
     btn.addEventListener('click', () => openPanel(i.id, btn));
@@ -331,7 +416,7 @@
     const docs = strategiesByCode.get(i.erasmus_code) || [];
     const section = h('div', { class: 'panel__section' }, h('h3', { class: 'panel__section-title', text: 'Strategy documents' }));
     if (strategiesMeta) {
-      section.append(h('p', { class: 'panel__coverage', text: `Strategy data covers ${strategiesMeta.institutions_covered} of ${data.length} institutions.` }));
+      section.append(h('p', { class: 'panel__coverage', text: `Strategy data covers ${strategiesMeta.institutions_covered} of ${institutionCount()} institutions.` }));
     }
     if (!docs.length) {
       section.append(h('p', { class: 'strategy-empty', text: 'No strategy document found.' }));
@@ -370,6 +455,10 @@
     const [y0, y1] = m.years;
     const section = h('div', { class: 'panel__section' }, h('h3', { class: 'panel__section-title', text: `Erasmus+ mobility, ${y0}–${y1}` }));
     const rec = mobility.institutions[i.erasmus_code];
+    if (isUnitRow(i)) {
+      section.append(h('p', { class: 'strategy-empty', text: 'The Commission records mobility for the whole institution, not for its separate units.' }));
+      return section;
+    }
     if (i.parent_name && !rec) {
       section.append(h('p', { class: 'strategy-empty', text: 'Not shown for units inside a larger institution: the Commission’s data is recorded for the whole institution, not for its music unit.' }));
       return section;
@@ -427,7 +516,11 @@
       section.append(h('p', { class: 'strategy-empty', text: 'No network memberships recorded' }));
       return section;
     }
+    // AEC and IASJ are music networks; a theatre or visual arts unit is not a member through them,
+    // even though its institution is. Only the umbrella organisations are institution-wide.
+    const musicRow = isMusicRow(i);
     for (const [type, label] of NETWORK_GROUPS) {
+      if (!musicRow && type === 'discipline') continue;
       const inGroup = recs.filter((r) => netById.get(r.network).type === type);
       if (!inGroup.length) continue;
       const ul = h('ul', { class: 'network-list' });
@@ -440,6 +533,9 @@
       }
       section.append(h('h4', { class: 'network-group', text: label }), ul);
     }
+    if (!musicRow && recs.some((r) => netById.get(r.network).type === 'discipline')) {
+      section.append(h('p', { class: 'strategy-empty', text: 'The discipline networks checked so far are music networks, so they are not listed for this unit.' }));
+    }
     return section;
   }
   // Study programmes: grouped by the fields of disciplines.json, inside a collapsible list. A missing record means
@@ -448,7 +544,7 @@
   function renderProgrammesSection(i) {
     const { meta: pm, byCode, disciplines, groups } = programmes;
     const section = h('div', { class: 'panel__section' }, h('h3', { class: 'panel__section-title', text: 'Study programmes' }));
-    section.append(h('p', { class: 'panel__coverage', text: `Programme data covers ${pm.institutions.length} of ${data.length} institutions.` }));
+    section.append(h('p', { class: 'panel__coverage', text: `Programme data covers ${pm.institutions.length} of ${institutionCount()} institutions.` }));
     const recs = byCode.get(i.id) || [];
     if (!recs.length) {
       const note = (pm.institution_notes || {})[i.id];
@@ -561,6 +657,26 @@
       row('Name in the ECHE list', h('span', { class: 'eche-name', text: i.name_upstream }));
       dl.lastChild.previousSibling.classList.add('dt-quiet');
     }
+    // The same institution's units in the other fields, as links that switch the page to that field
+    const others = otherFields(i);
+    if (others.length) {
+      const links = h('span', { class: 'art-links' });
+      others.forEach((f, k) => {
+        if (k) links.append(', ');
+        const target = all.find((x) => x.holder_id === i.holder_id && artOf(x) === f);
+        const b = h('button', { type: 'button', class: 'btn btn--quiet', text: artLabel(f) });
+        b.addEventListener('click', () => { applyArt(f); update({ fit: true }); if (target) openPanel(target.id, null); });
+        links.append(b);
+      });
+      row('Also taught here', links);
+      dl.lastChild.append(h('p', { class: 'small', text: 'A unit of the same institution, listed under its own field. The Erasmus Charter covers the institution as a whole.' }));
+    }
+    if (i.unit_source_url) {
+      let src = i.unit_source_url;
+      try { src = new URL(i.unit_source_url).hostname.replace(/^www\./, ''); } catch { /* keep raw */ }
+      row('Source for this unit', h('a', { href: i.unit_source_url, target: '_blank', rel: 'noopener noreferrer' }, src,
+        h('span', { class: 'sr-only', text: ' (opens in a new tab)' })));
+    }
 
     const title = h('div', { class: 'panel__title-row' }, h('h2', { class: 'panel__title', id: 'panel-title', tabindex: '-1', text: i.name }), copyButton(i.name, 'name'));
     const sub = h('p', { class: 'panel__sub', text: `${i.city}, ${i.country}` });
@@ -572,9 +688,14 @@
       body.append(h('p', { class: 'note', text: 'Strategy documents, Erasmus+ mobility, study programmes and international office contacts have not been collected for institutions that do not hold an ECHE yet.' }));
     } else {
       body.append(renderStrategySection(i));
-      if (mobility) body.append(renderMobilitySection(i));
-      if (programmes) body.append(renderProgrammesSection(i));
+      // Mobility is filtered to the field of music, and the programme data comes from disciplines.json,
+      // which is a music taxonomy: neither says anything about a theatre or visual arts unit.
+      if (mobility && isMusicRow(i)) body.append(renderMobilitySection(i));
+      if (programmes && isMusicRow(i)) body.append(renderProgrammesSection(i));
       if (networks) body.append(renderNetworksSection(i));
+      if (!isMusicRow(i)) {
+        body.append(h('p', { class: 'unit-note', text: 'Erasmus+ mobility figures and study programmes have been collected for music only so far, so they are not shown for this unit. The strategy documents and networks above belong to the institution as a whole.' }));
+      }
     }
     if (state.view === 'list' && i.lat != null && matches(i)) {
       body.append(h('p', { class: 'actions' }, h('button', { type: 'button', class: 'btn', onclick: () => { setView('map'); focusMarker(i); }, text: 'Show on map' })));
@@ -657,7 +778,7 @@
       lines.push(r.map(csvCell).join(','));
     }
     const blob = new Blob([String.fromCharCode(0xFEFF) + lines.join('\r\n') + '\r\n'], { type: 'text/csv;charset=utf-8' });
-    const a = h('a', { href: URL.createObjectURL(blob), download: `european-music-institutions-${new Date().toISOString().slice(0, 10)}.csv` });
+    const a = h('a', { href: URL.createObjectURL(blob), download: `european-${state.art === MULTI ? 'multidisciplinary' : state.art}-institutions-${new Date().toISOString().slice(0, 10)}.csv` });
     document.body.append(a);
     a.click();
     a.remove();
@@ -665,13 +786,15 @@
   }
 
   // Back to the initial state: no search, no filters, no selection, list view, empty URL hash
-  function resetAll() {
+  // The chosen field is the page's subject, not a filter, so "clear all filters" leaves it alone; the title does reset it.
+  function resetAll({ field = false } = {}) {
     hidePanel();
     lastTrigger = null;
     state.q = '';
     for (const g of GROUP_ORDER) state[g].clear();
     state.view = 'list';
     state.sort = 'country';
+    if (field && state.art !== defaultArt()) applyArt(defaultArt());
     update({ fit: true }); // also clears the URL hash
   }
 
@@ -679,8 +802,7 @@
     const lg = $('#legend');
     lg.textContent = '';
     const item = (cls, text) => h('span', {}, h('span', { class: `glyph ${cls}` }), text);
-    lg.append(item('glyph--t1', tierLabels[1]), item('glyph--t2', tierLabels[2]));
-    if (data.some((i) => i.tier === 3)) lg.append(item('glyph--t3', tierLabels[3]));
+    for (const t of [1, 2, 3]) if (data.some((i) => i.tier === t)) lg.append(item(`glyph--t${t}`, tierLabels[t]));
     if (hasPartnerData) lg.append(item('glyph--partner', 'Exchange partner (red)'));
     if (data.some(isLater)) lg.append(item('glyph--later', 'From 2027, no ECHE yet (dashed)'));
   }
@@ -705,7 +827,7 @@
 
     const covNote = $('#strategy-coverage');
     if (state.strategy.size && strategiesMeta) {
-      covNote.textContent = `Strategy data covers ${strategiesMeta.institutions_covered} of ${data.length} institutions — filtering shows only what has been checked.`;
+      covNote.textContent = `Strategy data covers ${strategiesMeta.institutions_covered} of ${institutionCount()} institutions — filtering shows only what has been checked.`;
       covNote.hidden = false;
     } else covNote.hidden = true;
 
@@ -732,7 +854,7 @@
       ...(hasPartnerData ? [h('p', { text: meta.partner_source })] : []),
       h('p', {}, `Institution data: the list of Erasmus Charter for Higher Education holders published by the European Commission, retrieved on ${when} through the `,
         h('a', { href: 'https://eche-list.erasmuswithoutpaper.eu/openapi' }, 'ECHE List API'),
-        ' of the European University Foundation. Which institutions count as music institutions is our own classification; map positions are geocoded with Nominatim and may be approximate.'),
+        ' of the European University Foundation. Which institutions count, and which field each of their units belongs to, is our own classification; map positions are geocoded with Nominatim and may be approximate.'),
       ...(mobility ? [h('p', {}, `Erasmus+ mobility: ${mobility.meta.source}, `, h('a', { href: mobility.meta.source_url }, 'Erasmus+ Mobility Raw Data'),
         `, mobility periods started ${mobility.meta.years[0]}–${mobility.meta.years[1]}. Institutions are matched to the data by name, because the data has no Erasmus codes.`)] : []),
       h('p', { text: 'No cookies and no analytics. Opening the map view loads map tiles from OpenStreetMap.' }));
@@ -750,16 +872,18 @@
       return;
     }
     meta = json.meta;
-    data = json.institutions;
-    tierLabels = meta.tier_labels;
-    byId = new Map(data.map((i) => [i.id, i]));
-    // Search text also in its umlaut-transliterated form: the source data writes "Nuernberg", people type "Nurnberg"
-    for (const i of data) {
+    // One row per unit: an arts university appears once per field it teaches. applyArt picks the rows to show.
+    all = json.institutions;
+    for (const i of all) {
+      // Search text also in its umlaut-transliterated form: the source data writes "Nuernberg", people type "Nurnberg"
       const t = fold([i.name, i.name_upstream, i.parent_name, i.city].filter(Boolean).join(' '));
       i._hay = t + ' ' + t.replace(/ae|oe|ue/g, (m) => m[0]);
+      if (!i.holder_id) continue;
+      const fs = fieldsOfHolder.get(i.holder_id) || fieldsOfHolder.set(i.holder_id, []).get(i.holder_id);
+      if (!fs.includes(artOf(i))) fs.push(artOf(i));
     }
-    hasLanguageData = data.some((i) => i.languages_of_instruction && i.languages_of_instruction.length);
-    hasPartnerData = data.some((i) => i.partner_of_siba != null);
+    data = all;
+    tierLabels = meta.tier_labels;
 
     const strat = await fetchJson('data/strategies.json');  // optional: panel and filter work without it
     if (strat) {
@@ -785,11 +909,9 @@
     }
     hasNetworkData = !!(networks && networks.networks.some((n) => n.id === 'aec' && n.mapped));
 
-    $('#scope').textContent = meta.scope_text;
     renderFooter();
-    renderLegend();
-    buildFilters();
-    readHash();
+    buildFieldNav();
+    readHash();  // applies the field from the link, which sets the rows, title, scope note and filters
 
     let t;
     $('#q').addEventListener('input', (e) => {
@@ -804,7 +926,7 @@
     $('#home').addEventListener('click', (e) => {
       if (e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return; // let "open in new tab" work as a normal link
       e.preventDefault();
-      resetAll();
+      resetAll({ field: true });
       window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
     });
     $('#csv').addEventListener('click', downloadCsv);

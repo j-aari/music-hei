@@ -106,3 +106,32 @@ International-office contacts were collected for the original 186 institutions o
 **Why field level:** the filter only needs to know which fields an institution offers and at which level. Naming every programme (as in the pilot) took two to three times longer per institution and adds little for the reader, who follows the link to the institution's own page anyway.
 
 **How to apply:** follow `scripts/programmes/README.md`. Uncollected institutions have no value in the filter, so they drop out when a field is selected; the coverage line under the filter says how many are in. Batch 1 (Austria and Belgium, 18 institutions) is in `data/programmes_batches/01.json`. All 256 institutions were collected in 16 batches (8–9 October 2026); partial records are listed in the README. Next: re-check the partial ones, and refresh the whole set yearly, since Italian course lists change between academic years.
+
+## Theatre and visual arts added to the page (19 December 2026)
+
+The page had been a music page in every respect, but 24 of its institutions are arts universities that teach other fields under the same Erasmus Charter. Extending the page to theatre and visual arts was therefore mostly a matter of recording what those institutions already are.
+
+**What was decided.** A unit in another field gets a row of its own, keyed `ERASMUSCODE#field`, sharing the holder's address, website, contacts and strategy documents and carrying its own name and source link. The alternative — one row per institution with a list of fields — was rejected because it breaks the type filter and the map marker, both of which describe a single unit. The field is a top-level selector, not one filter among others, because mixing 256 music institutions with 18 theatre units in one list makes both harder to read.
+
+**What was done.** 24 arts universities gone through against their own faculty descriptions; 18 theatre units and 19 visual arts units recorded, each with a source URL and `verified: false`; 43 institutions' other fields recorded in `other_fields` without being shown.
+
+**Known gaps, in order of size.**
+
+1. The theatre and visual arts lists only contain arts universities already on the music list. Institutions that teach only theatre or only visual arts, and units inside general universities, are missing entirely. Closing this means repeating for each field the work done for music: a name search over the whole ECHE list, plus a membership list to check against — ELIA for the arts, and for theatre probably E:UTSA. ELIA blocks scraping, which is why it is still unchecked.
+2. Dance, design, film, architecture, circus and crafts are recorded in `other_fields` but not shown. Dance (13) and design (12) are the two that would be worth a view of their own first.
+3. Nothing below institution level transfers to the other fields: the Erasmus+ mobility data is filtered to the field of music, the study programmes come from a music taxonomy (`disciplines.json`), and AEC and IASJ are music networks. The page hides all of these for theatre and visual arts units rather than showing a music figure under a theatre heading. Strategy documents, EUA membership and contacts are institution-level and do transfer.
+4. No institution has confirmed its entry. `verified: false` on every unit says so, and the page's scope text says the source is the institution's own description of its faculties.
+
+**Caveats recorded in the annotations.** Ankara (the faculty name may cover stage arts, but theatre could not be confirmed from the source), Istanbul (the stage arts department covers ballet; a separate theatre programme could not be confirmed), Amsterdam (Breitner Academie is art teacher education, not a free fine arts academy).
+
+## Dance and design added (19 December 2026)
+
+The field model built for theatre and visual arts was meant to make adding a field cheap, and it did: `FIELD_LABELS` in `build_site.py` grew by two entries and the page's JavaScript did not change at all, because the selector, the type labels, the titles and the scope texts are all generated from the data.
+
+**What was done.** The 25 dance and design records sitting in `other_fields` were promoted to `additional_units`: 13 dance, 12 design. Unit names were researched from the institutions' own pages and set where a distinct named unit exists (KHiO's avdeling Dans and avdeling Design, Codarts' Rotterdam Dance Academy, ArtEZ Academy of Theatre & Dance, ArtEZ Academy of Art & Design, Folkwang's Fachbereich Gestaltung, UdK Berlin's Fakultät Gestaltung, KABK in The Hague); 13 of the 25 are `null`, meaning the source establishes the field but not a separately named unit, and the row shows the institution's name. One error was found and fixed on the way: the ArtEZ theatre unit had been recorded as "ArtEZ Academy of Theatre", but the academy's own name is "ArtEZ Academy of Theatre & Dance".
+
+**A caveat that got stronger, and was reworded.** For theatre and visual arts the scope text said the coverage was "not yet complete". For design that is too mild: Europe has hundreds of design schools and this page shows twelve, all of them conservatoire-adjacent. The scope text for every non-music field now opens by saying what the list is not — "13 dance units are listed, and this is not a list of Europe's dance schools" — before explaining why. Whether a design view this thin is worth having at all is a judgement the page should let the reader make, not hide.
+
+**Still in `other_fields`:** film (7), architecture (4), circus (2), applied arts, art education, crafts, heritage, media (1 each). Film is the only one with enough records to be worth a view, and it would have the same weakness.
+
+**Not done:** ELIA (arts) and Cumulus (design) membership lists, which are the way to find the institutions this method cannot reach. ELIA blocks scraping.

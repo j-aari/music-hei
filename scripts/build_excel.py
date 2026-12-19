@@ -57,6 +57,10 @@ def sheet(wb, title, cols, rows, widths, link_cols=()):
 def build(path_out=None):
     site = load(SITE)
     meta, items = site["meta"], site["institutions"]
+    # Tämä tiedosto on musiikin lista: muiden alojen yksikkörivit jätetään pois. Muuten nimi ja
+    # latausnappi lupaisivat väärää, ja by_code osoittaisi laitoksen sijasta sen viimeiseen yksikköön.
+    default_field = meta.get("default_field", "music")
+    items = [i for i in items if (i.get("field") or default_field) == default_field]
     contacts = (load(CONTACTS) or {}).get("contacts", {})
     networks = load(NETWORKS) or {"networks": [], "memberships": {}}
     strategies = load(STRATEGIES) or {"documents": [], "institution_status": {}, "meta": {}}
