@@ -135,3 +135,20 @@ The field model built for theatre and visual arts was meant to make adding a fie
 **Still in `other_fields`:** film (7), architecture (4), circus (2), applied arts, art education, crafts, heritage, media (1 each). Film is the only one with enough records to be worth a view, and it would have the same weakness.
 
 **Not done:** ELIA (arts) and Cumulus (design) membership lists, which are the way to find the institutions this method cannot reach. ELIA blocks scraping.
+
+## The other fields searched directly from the ECHE list (23 December 2026)
+
+Theatre and visual arts had been a by-product of the music list, and the counts showed it: 18 and 19, against a Europe that plainly has more. Searching the ECHE list itself by institution name settled the question.
+
+**Result.** 144 institutions added that are on nobody's music list: theatre 25 → 42, dance 19 → 23, visual arts 19 → 79, design 12 → 80. They are not scattered; they are whole national networks, exactly like the conservatoire networks that make up the music list — 27 Accademie di Belle Arti (AFAM), the Spanish ESAD and EASD systems, the French écoles supérieures d'art et de design and écoles des beaux-arts, the German Akademien der Bildenden Künste, 6 Akademia Sztuk Pięknych.
+
+**A gap in the earlier work, found and closed.** 13 institutions were already on the page as music institutions while their own official ECHE name named a second field — Hochschule für Musik und Theater in Hamburg, München, Leipzig, Rostock and Hannover, Hochschule für Musik und Tanz Köln, CNSMD Paris and Lyon, Estonian Academy of Music and Theatre, Lietuvos muzikos ir teatro akademija, and three more. The December work had gone through the 24 multidisciplinary arts universities but not the tier-1 music institutions. The Commission's own legal name was the source.
+
+**Method and its limit.** The name search returns a floor, not a survey. Calibrated against music — 127 name matches against 256 institutions actually on the page — it reaches roughly half a field, and music is the field *least* often found inside a general university, so for visual arts and design the share is worse. 1 182 ECHE holders have "university" in the name; a Faculty of Fine Arts inside one is invisible to this method. The scope text in each view now says this instead of the earlier wording, which claimed the lists were units of music institutions and is no longer true.
+
+**Classification.** Same rule as music: ECHE holdership settles that the institution is a recognised HEI, so the only question is whether it belongs to the field, and the tier follows the nature of the parent organisation. 140 came out tier 1, 1 tier 2 (Kunstuniversität Linz), 3 tier 3 (HTWG Konstanz, Hochschule Reutlingen, IADT Dún Laoghaire). Three name matches were rejected as not being institutions of the field: a lycée hôtelier in Meaux, an ITS Academy in Puglia, a school of linguistic mediation in Matera. New records use a generalised `institution_type` (`independent_hei`, `arts_university_unit`, `general_university_unit`), since `field` now carries the discipline; the music records keep theirs.
+
+**Two things left undone.**
+
+1. **Geocoding.** The 144 new institutions have no coordinates, so the map shows far fewer pins than the list — 60 of 79 visual arts entries are missing. `scripts/geocode.py` fixes this in one run; it needs Nominatim, which the cloud session cannot reach. Until it runs, each affected scope text says how many are missing.
+2. **Diacritics in the old music data.** Fixing the new names surfaced the same fault in existing music records: `Hochschule fuer Musik Franz Liszt Weimar`, `Hochschule fuer Musik Karlsruhe` and others still carry the ASCII spelling from upstream. `data/diacritics_todo.txt` and `scripts/report_diacritics.py` already exist for this. The 21 new names that needed it got a `display_name`; the music ones were left alone, because they are outside what was asked and changing them changes the music view.

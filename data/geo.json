@@ -48,6 +48,19 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "A  LINZ02": {
+  "lat": 48.3067246,
+  "lon": 14.2864591,
+  "precision": "address",
+  "query": "{\"street\": \"HAUPTPLATZ 6\", \"city\": \"LINZ\", \"country\": \"Austria\", \"postalcode\": \"4020\"}",
+  "display_name": "6, Hauptplatz, Altstadtviertel, Innere Stadt, Linz, Upper Austria, 4020, Austria",
+  "osm": "node/5868791742",
+  "country_returned": "AT",
+  "country_expected": "AT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
  "A  LINZ17": {
   "lat": 48.3109008,
   "lon": 14.2698985,
@@ -71,6 +84,32 @@
   "country_expected": "AT",
   "country_mismatch": false,
   "geocoded": "2026-09-20"
+ },
+ "A  ST-POLT10": {
+  "lat": 48.1874447,
+  "lon": 15.6195654,
+  "precision": "address",
+  "query": "{\"street\": \"MARIAZELLER STRASSE 97A\", \"city\": \"ST POLTEN\", \"country\": \"Austria\", \"postalcode\": \"3100\"}",
+  "display_name": "New Design University, 97a, Mariazeller Straße, Spratzern, Katastralgemeinde Spratzern, Nadelbach, Sankt Pölten, Lower Austria, 3100, Austria",
+  "osm": "relation/11357632",
+  "country_returned": "AT",
+  "country_expected": "AT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "2 km kaupungin 'ST POLTEN' keskipisteestä"
+ },
+ "A  WIEN06": {
+  "lat": 48.2014227,
+  "lon": 16.3656335,
+  "precision": "address",
+  "query": "{\"street\": \"SCHILLERPLATZ 3\", \"city\": \"VIENNA\", \"country\": \"Austria\", \"postalcode\": \"1010\"}",
+  "display_name": "Academy of Fine Arts, 3, Schillerplatz, Kärntner Viertel, Katastralgemeinde Innere Stadt, Innere Stadt, Vienna, 1010, Austria",
+  "osm": "relation/65155",
+  "country_returned": "AT",
+  "country_expected": "AT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
  },
  "A  WIEN08": {
   "lat": 48.2020489,
@@ -183,6 +222,19 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "B  BRUXEL05": {
+  "lat": 50.8438862,
+  "lon": 4.3473767,
+  "precision": "address",
+  "query": "{\"street\": \"RUE DU MIDI 144\", \"city\": \"BRUXELLES\", \"country\": \"Belgium\", \"postalcode\": \"1000\"}",
+  "display_name": "144, Rue du Midi - Zuidstraat, Quartier Midi-Lemonnier - Zuid-Lemonnierwijk, Pentagon, Brussels, Brussels-Capital, 1000, Belgium",
+  "osm": "node/11739782166",
+  "country_returned": "BE",
+  "country_expected": "BE",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "0 km kaupungin 'BRUXELLES' keskipisteestä"
+ },
  "B  BRUXEL07": {
   "lat": 50.8393332,
   "lon": 4.355549,
@@ -222,6 +274,19 @@
   "geocoded": "2026-09-29",
   "city_check": "nimi"
  },
+ "B  LIEGE02": {
+  "lat": 50.647193,
+  "lon": 5.568466,
+  "precision": "address",
+  "query": "{\"street\": \"RUE DES ANGLAIS 21\", \"city\": \"LIEGE\", \"country\": \"Belgium\", \"postalcode\": \"4000\"}",
+  "display_name": "Académie Royale des Beaux-Arts, 21, Rue des Anglais, Îlot Saint-Michel, Sainte-Marguerite, Liège, Wallonia, 4000, Belgium",
+  "osm": "relation/5998616",
+  "country_returned": "BE",
+  "country_expected": "BE",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
  "B  LIEGE03": {
   "lat": 50.6352083,
   "lon": 5.5706199,
@@ -258,6 +323,19 @@
   "country_expected": "BE",
   "country_mismatch": false,
   "geocoded": "2026-09-29",
+  "city_check": "nimi"
+ },
+ "B  TOURNAI01": {
+  "lat": 50.6078589,
+  "lon": 3.3902439,
+  "precision": "address",
+  "query": "{\"street\": \"14, Rue de l'Hôpital Notre-Dame\", \"city\": \"Tournai\", \"country\": \"Belgium\", \"postalcode\": \"7500\"}",
+  "display_name": "Rue de l'Hôpital Notre-Dame, Quatre Coins Saint-Jacques, Historic Centre, Tournai, Tournai-Mouscron, Hainaut, Wallonia, 7500, Belgium",
+  "osm": "way/31872128",
+  "country_returned": "BE",
+  "country_expected": "BE",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
   "city_check": "nimi"
  },
  "BA BANJA02": {
@@ -326,6 +404,18 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "CY LIMASSO06": {
+  "lat": 34.6852901,
+  "lon": 33.0332657,
+  "precision": "city",
+  "query": "{\"city\": \"Limassol\", \"country\": \"Cyprus\"}",
+  "display_name": "Limassol, Limassol Municipality, Limassol District, Cyprus, 3085, Cyprus",
+  "osm": "node/9331795",
+  "country_returned": "CY",
+  "country_expected": "CY",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23"
+ },
  "CY NICOSIA24": {
   "lat": 35.1746503,
   "lon": 33.3638783,
@@ -364,6 +454,19 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "CZ PRAHA37": {
+  "lat": 50.0761942,
+  "lon": 14.4495944,
+  "precision": "address",
+  "query": "{\"street\": \"Slezská 68\", \"city\": \"Praha\", \"country\": \"Czechia\", \"postalcode\": \"130 00\"}",
+  "display_name": "1486/68, Slezská, Žižkov, obvod Praha 3, Prague, 130 00, Czechia",
+  "osm": "node/296539517",
+  "country_returned": "CZ",
+  "country_expected": "CZ",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
  "D  BERLIN03": {
   "lat": 52.5169354,
   "lon": 13.3230507,
@@ -387,6 +490,32 @@
   "country_expected": "DE",
   "country_mismatch": false,
   "geocoded": "2026-09-20"
+ },
+ "D  BERLIN17": {
+  "lat": 52.5327012,
+  "lon": 13.3828307,
+  "precision": "address",
+  "query": "{\"street\": \"ZINNOWITZER STRASSE 11\", \"city\": \"BERLIN\", \"country\": \"Germany\", \"postalcode\": \"10115\"}",
+  "display_name": "Hochschule für Schauspielkunst Ernst Busch, 11, Zinnowitzer Straße, Oranienburger Vorstadt, Mitte, Berlin, 10115, Germany",
+  "osm": "way/299619564",
+  "country_returned": "DE",
+  "country_expected": "DE",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "D  BERLIN18": {
+  "lat": 52.5582874,
+  "lon": 13.4398737,
+  "precision": "address",
+  "query": "{\"street\": \"BUHRINGSTRASSE 20\", \"city\": \"BERLIN\", \"country\": \"Germany\", \"postalcode\": \"13086\"}",
+  "display_name": "Mensa KHS Weißensee, 20, Bühringstraße, Gründerviertel, Weißensee, Pankow, Berlin, 13086, Germany",
+  "osm": "node/6121824618",
+  "country_returned": "DE",
+  "country_expected": "DE",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
  },
  "D  BREMEN03": {
   "lat": 53.0979745,
@@ -423,6 +552,19 @@
   "country_expected": "DE",
   "country_mismatch": false,
   "geocoded": "2026-09-20"
+ },
+ "D  DRESDEN09": {
+  "lat": 51.0289748,
+  "lon": 13.7709194,
+  "precision": "address",
+  "query": "{\"street\": \"Basteiplatz 4\", \"city\": \"Dresden\", \"country\": \"Germany\", \"postalcode\": \"01277\"}",
+  "display_name": "4, Basteiplatz, Gruna, Blasewitz, Dresden, Saxony, 01277, Germany",
+  "osm": "node/2404989339",
+  "country_returned": "DE",
+  "country_expected": "DE",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
  },
  "D  DUSSELD06": {
   "lat": 51.242403,
@@ -473,6 +615,19 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "D  HALLE03": {
+  "lat": 51.4908299,
+  "lon": 11.9574184,
+  "precision": "address",
+  "query": "{\"street\": \"NEUWERK 7\", \"city\": \"HALLE\", \"country\": \"Germany\", \"postalcode\": \"06003\"}",
+  "display_name": "Villa Steckner, 7, Neuwerk, Klaustorvorstadt, Nördliche Innenstadt, Halle (Saale), Saxony-Anhalt, 06108, Germany",
+  "osm": "way/1395434666",
+  "country_returned": "DE",
+  "country_expected": "DE",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
  "D  HALLE04": {
   "lat": 51.4846294,
   "lon": 11.967828,
@@ -521,6 +676,45 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "D  KARLSRU04": {
+  "lat": 49.0129569,
+  "lon": 8.3873617,
+  "precision": "address",
+  "query": "{\"street\": \"Reinhold-Frank-Str. 67\", \"city\": \"Karlsruhe\", \"country\": \"Germany\", \"postalcode\": \"76133\"}",
+  "display_name": "Rektorat, 67, Reinhold-Frank-Straße, Weststadt Mittlerer Teil, Weststadt, Karlsruhe, Baden-Württemberg, 76133, Germany",
+  "osm": "way/110001885",
+  "country_returned": "DE",
+  "country_expected": "DE",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "D  KARLSRU06": {
+  "lat": 49.0016388,
+  "lon": 8.3839872,
+  "precision": "address",
+  "query": "{\"street\": \"LORENZSTRASSE 15\", \"city\": \"KARLSRUHE\", \"country\": \"Germany\", \"postalcode\": \"76135\"}",
+  "display_name": "15, Lorenzstraße, Beiertheimer Feld, Südweststadt, Karlsruhe, Baden-Württemberg, 76135, Germany",
+  "osm": "node/11511686973",
+  "country_returned": "DE",
+  "country_expected": "DE",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "D  KIEL05": {
+  "lat": 54.3278221,
+  "lon": 10.1291558,
+  "precision": "address",
+  "query": "{\"street\": \"LEGIENSTRASSE 35\", \"city\": \"KIEL\", \"country\": \"Germany\", \"postalcode\": \"24103\"}",
+  "display_name": "35, Legienstraße, Brunswik, Damperhof, Kiel, Altenholz, Schleswig-Holstein, 24103, Germany",
+  "osm": "way/78257833",
+  "country_returned": "DE",
+  "country_expected": "DE",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
  "D  KOLN03": {
   "lat": 50.9478072,
   "lon": 6.9610678,
@@ -532,6 +726,45 @@
   "country_expected": "DE",
   "country_mismatch": false,
   "geocoded": "2026-09-20"
+ },
+ "D  KOLN13": {
+  "lat": 50.934143,
+  "lon": 6.9620893,
+  "precision": "address",
+  "query": "{\"street\": \"Peter-Welter-Platz 2\", \"city\": \"Köln\", \"country\": \"Germany\", \"postalcode\": \"50676\"}",
+  "display_name": "Staatliche Zentralstelle für Fernunterricht, 2, Peter-Welter-Platz, Georgsviertel, Altstadt-Süd, Innenstadt, Cologne, North Rhine-Westphalia, 50676, Germany",
+  "osm": "node/5581047379",
+  "country_returned": "DE",
+  "country_expected": "DE",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "0 km kaupungin 'Köln' keskipisteestä"
+ },
+ "D  KONSTAN02": {
+  "lat": 47.6678951,
+  "lon": 9.1702762,
+  "precision": "address",
+  "query": "{\"street\": \"ALFRED-WACHTEL-STRASSE 8\", \"city\": \"KONSTANZ\", \"country\": \"Germany\", \"postalcode\": \"78462\"}",
+  "display_name": "HTWG Hochschule für Technik, Wirtschaft und Gestaltung, 8, Alfred-Wachtel-Straße, Altstadt, Constance, VVG der Stadt Konstanz, Landkreis Konstanz, Baden-Württemberg, 78462, Germany",
+  "osm": "way/585245394",
+  "country_returned": "DE",
+  "country_expected": "DE",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "D  LEIPZIG04": {
+  "lat": 51.3331906,
+  "lon": 12.3679579,
+  "precision": "address",
+  "query": "{\"street\": \"Waechterstrasse 11\", \"city\": \"Leipzig\", \"country\": \"Germany\", \"postalcode\": \"04107\"}",
+  "display_name": "Academy for Visual Arts, 11, Wächterstraße, Musikviertel, center south, Mitte, Leipzig, Saxony, 04107, Germany",
+  "osm": "way/44950086",
+  "country_returned": "DE",
+  "country_expected": "DE",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
  },
  "D  LEIPZIG05": {
   "lat": 51.3327247,
@@ -608,6 +841,32 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "D  MUNCHEN04": {
+  "lat": 48.1531426,
+  "lon": 11.5800343,
+  "precision": "address",
+  "query": "{\"street\": \"Akademiestrasse 2-4\", \"city\": \"München\", \"country\": \"Germany\", \"postalcode\": \"80799\"}",
+  "display_name": "Akademie der Bildenden Künste München, 2-4, Akademiestraße, Maxvorstadt, Munich, Bavaria, 80799, Germany",
+  "osm": "way/263618162",
+  "country_returned": "DE",
+  "country_expected": "DE",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "D  MUNCHEN14": {
+  "lat": 52.5177232,
+  "lon": 13.3248465,
+  "precision": "address",
+  "query": "{\"street\": \"FRANKLINSTRASSE 28-29\", \"city\": \"BERLIN\", \"country\": \"Germany\", \"postalcode\": \"10587\"}",
+  "display_name": "Jeep König, 28-29, Franklinstraße, Spreestadt Charlottenburg, Charlottenburg, Charlottenburg-Wilmersdorf, Berlin, 10587, Germany",
+  "osm": "node/6705391589",
+  "country_returned": "DE",
+  "country_expected": "DE",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
  "D  MUNSTER01": {
   "lat": 51.9625101,
   "lon": 7.6251879,
@@ -622,6 +881,19 @@
   "unit_city": "Münster",
   "note": "Position of the music unit (its city), not of the parent university"
  },
+ "D  NURNBER01": {
+  "lat": 49.4458408,
+  "lon": 11.1346764,
+  "precision": "address",
+  "query": "{\"street\": \"Bingstr. 60\", \"city\": \"Nürnberg\", \"country\": \"Germany\", \"postalcode\": \"90480\"}",
+  "display_name": "Akademie der Bildenden Künste Nürnberg, 60, Bingstraße, Zerzabelshof, Östliche Außenstadt, Nuremberg, Bavaria, 90480, Germany",
+  "osm": "way/124270486",
+  "country_returned": "DE",
+  "country_expected": "DE",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
  "D  NURNBER04": {
   "lat": 49.4586671,
   "lon": 11.1085199,
@@ -633,6 +905,19 @@
   "country_expected": "DE",
   "country_mismatch": false,
   "geocoded": "2026-09-20"
+ },
+ "D  OFFENBA01": {
+  "lat": 50.1074195,
+  "lon": 8.7651584,
+  "precision": "address",
+  "query": "{\"street\": \"Schlossstr. 31\", \"city\": \"Offenbach\", \"country\": \"Germany\", \"postalcode\": \"63065\"}",
+  "display_name": "31, Schloßstraße, Zentrum, Offenbach am Main, Hesse, 63065, Germany",
+  "osm": "way/282207063",
+  "country_returned": "DE",
+  "country_expected": "DE",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
  },
  "D  OSNABRU02": {
   "lat": 52.2719595,
@@ -660,6 +945,19 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "D  REUTLIN02": {
+  "lat": 48.4826202,
+  "lon": 9.1861975,
+  "precision": "address",
+  "query": "{\"street\": \"ALTEBURGSTRASSE 150\", \"city\": \"REUTLINGEN\", \"country\": \"Germany\", \"postalcode\": \"72762\"}",
+  "display_name": "ESB Business School, 150, Alteburgstraße, Reutlingen (Kernstadt), Reutlingen, Landkreis Reutlingen, Baden-Württemberg, 72762, Germany",
+  "osm": "node/5604678967",
+  "country_returned": "DE",
+  "country_expected": "DE",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
  "D  ROSTOCK02": {
   "lat": 54.0916501,
   "lon": 12.1444191,
@@ -671,6 +969,19 @@
   "country_expected": "DE",
   "country_mismatch": false,
   "geocoded": "2026-09-20"
+ },
+ "D  SAARBRU07": {
+  "lat": 49.2325964,
+  "lon": 6.9848253,
+  "precision": "name",
+  "query": "{\"q\": \"HOCHSCHULE DER BILDENDEN KUNSTE SAAR, SAARBRUCKEN, Germany\"}",
+  "display_name": "Hochschule der Bildenden Künste Saar, Metzer Straße, Hagen, Triller, Alt-Saarbrücken, Bezirk Mitte, Saarbrücken, Regionalverband Saarbrücken, Saarland, 66117, Germany",
+  "osm": "relation/13927976",
+  "country_returned": "DE",
+  "country_expected": "DE",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
  },
  "D  SAARBRU08": {
   "lat": 49.2303128,
@@ -684,6 +995,19 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "D  SCHWA-G02": {
+  "lat": 48.793047,
+  "lon": 9.7933455,
+  "precision": "address",
+  "query": "{\"street\": \"Rektor-Klaus-Straße 100\", \"city\": \"Schwäbisch Gmünd\", \"country\": \"Germany\", \"postalcode\": \"73525\"}",
+  "display_name": "Hochschule für Gestaltung, 100, Rektor-Klaus-Straße, Siechenberg, Wustenriet, Schwäbisch Gmünd, VVG der Stadt Schwäbisch Gmünd, Ostalbkreis, Baden-Württemberg, 73525, Germany",
+  "osm": "way/202610181",
+  "country_returned": "DE",
+  "country_expected": "DE",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
  "D  STUTTGA03": {
   "lat": 48.7783451,
   "lon": 9.1863189,
@@ -695,6 +1019,19 @@
   "country_expected": "DE",
   "country_mismatch": false,
   "geocoded": "2026-09-20"
+ },
+ "D  STUTTGA04": {
+  "lat": 48.8006736,
+  "lon": 9.17465,
+  "precision": "address",
+  "query": "{\"street\": \"Am WeiSSenhof 1\", \"city\": \"Stuttgart\", \"country\": \"Germany\", \"postalcode\": \"70191\"}",
+  "display_name": "Staatliche Akademie der bildenden Künste, 1, Am Weißenhof, Weißenhof, Stuttgart-Nord, Stuttgart, Baden-Württemberg, 70191, Germany",
+  "osm": "way/25089952",
+  "country_returned": "DE",
+  "country_expected": "DE",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
  },
  "D  TROSSIN01": {
   "lat": 48.0756754,
@@ -780,6 +1117,32 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "DK KOBENHA59": {
+  "lat": 55.68156,
+  "lon": 12.603546,
+  "precision": "address",
+  "query": "{\"street\": \"PHILIP DE LANGES ALLE 10\", \"city\": \"KOBENHAVN\", \"country\": \"Denmark\", \"postalcode\": \"1435\"}",
+  "display_name": "10, Philip De Langes Allé, Margretheholm, Holmen, Amagerbro, Copenhagen, Copenhagen Municipality, Capital Region of Denmark, 1435, Denmark",
+  "osm": "node/731435587",
+  "country_returned": "DK",
+  "country_expected": "DK",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "2 km kaupungin 'KOBENHAVN' keskipisteestä"
+ },
+ "DK KOPENHA37": {
+  "lat": 55.680223,
+  "lon": 12.587063,
+  "precision": "address",
+  "query": "{\"street\": \"KONGENS NYTORV 1\", \"city\": \"KOBENHAVN\", \"country\": \"Denmark\", \"postalcode\": \"1050\"}",
+  "display_name": "1, Kongens Nytorv, Gammelholm, Indre By, Copenhagen, Copenhagen Municipality, Capital Region of Denmark, 1050, Denmark",
+  "osm": "node/340525072",
+  "country_returned": "DK",
+  "country_expected": "DK",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "1 km kaupungin 'KOBENHAVN' keskipisteestä"
+ },
  "DK ODENSE22": {
   "lat": 55.399768,
   "lon": 10.391451,
@@ -804,6 +1167,18 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "E  ALICANT05": {
+  "lat": 38.6982348,
+  "lon": -0.4747619,
+  "precision": "city",
+  "query": "{\"city\": \"Alcoi\", \"country\": \"Spain\"}",
+  "display_name": "Alcoi / Alcoy, l'Alcoià, Alacant / Alicante, Valencian Community, Spain",
+  "osm": "relation/347424",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23"
+ },
  "E  ALICANT11": {
   "lat": 38.3530332,
   "lon": -0.4932365,
@@ -815,6 +1190,32 @@
   "country_expected": "ES",
   "country_mismatch": false,
   "geocoded": "2026-09-20"
+ },
+ "E  ALICANT12": {
+  "lat": 38.3763398,
+  "lon": -0.496157,
+  "precision": "address",
+  "query": "{\"street\": \"CALLE CLOT nº 12\", \"city\": \"ALICANTE\", \"country\": \"Spain\", \"postalcode\": \"03011\"}",
+  "display_name": "Carrer del Clot, Ciutat Jardí, Villafranquesa, Alicante, l'Alacantí, Alacant / Alicante, Valencian Community, 03011, Spain",
+  "osm": "way/138298554",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "E  ALICANT27": {
+  "lat": 38.0902097,
+  "lon": -0.9397753,
+  "precision": "address",
+  "query": "{\"street\": \"Avda. Doctor García Rogel, s/n\", \"city\": \"Orihuela\", \"country\": \"Spain\", \"postalcode\": \"03300\"}",
+  "display_name": "Avenida Doctor García Rogel, Josefina Manresa, Orihuela, el Baix Segura / La Vega Baja, Alacant / Alicante, Valencian Community, 03300, Spain",
+  "osm": "way/76234837",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
  },
  "E  BADAJOZ39": {
   "lat": 38.8803408,
@@ -864,6 +1265,44 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "E  BILBAO73": {
+  "lat": 43.2630018,
+  "lon": -2.9350039,
+  "precision": "city",
+  "query": "{\"city\": \"Bilbao\", \"country\": \"Spain\"}",
+  "display_name": "Bilbao, Biscay, Autonomous Community of the Basque Country, Spain",
+  "osm": "relation/339549",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23"
+ },
+ "E  BURGOS11": {
+  "lat": 42.3417759,
+  "lon": -3.7334108,
+  "precision": "address",
+  "query": "{\"street\": \"C/Sahagún, s/n\", \"city\": \"Burgos\", \"country\": \"Spain\", \"postalcode\": \"09001\"}",
+  "display_name": "Calle Sahagún, Fabríl Sedera, Distrito Oeste, Burgos, Castile and León, 09001, Spain",
+  "osm": "way/905541456",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "E  CACERES11": {
+  "lat": 39.473837,
+  "lon": -6.3702018,
+  "precision": "address",
+  "query": "{\"street\": \"Plaza San Jorge, 5\", \"city\": \"Cáceres\", \"country\": \"Spain\", \"postalcode\": \"10003\"}",
+  "display_name": "Plaza de San Jorge, Ciudad Monumental, Cáceres, Extremadura, 10003, Spain",
+  "osm": "way/35883265",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
  "E  CASTELL13": {
   "lat": 39.9833194,
   "lon": -0.0334637,
@@ -875,6 +1314,19 @@
   "country_expected": "ES",
   "country_mismatch": false,
   "geocoded": "2026-09-20"
+ },
+ "E  CIUDA-R02": {
+  "lat": 39.1499349,
+  "lon": -3.0186165,
+  "precision": "address",
+  "query": "{\"street\": \"AVENIDA ANTONIO HUERTAS Nº 2\", \"city\": \"TOMELLOSO\", \"country\": \"Spain\", \"postalcode\": \"13700\"}",
+  "display_name": "Avenida D. Antonio Huertas, Tomelloso, Ciudad Real, Castile-La Mancha, 13700, Spain",
+  "osm": "way/207449414",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
  },
  "E  CORDOBA04": {
   "lat": 37.8828412,
@@ -888,6 +1340,43 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "E  CORDOBA05": {
+  "lat": 37.8813815,
+  "lon": -4.7803985,
+  "precision": "address",
+  "query": "{\"street\": \"C/ Blanco Belmonte 18\", \"city\": \"Córdoba\", \"country\": \"Spain\", \"postalcode\": \"14003\"}",
+  "display_name": "18, Calle Blanco Belmonte, La Trinidad, San Juan y Todos los Santos, Distrito Centro, Córdoba, Andalusia, 14003, Spain",
+  "osm": "node/12259665157",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "E  CUENCA14": {
+  "lat": 40.0661031,
+  "lon": -2.1313528,
+  "precision": "city",
+  "query": "{\"city\": \"Cuenca\", \"country\": \"Spain\"}",
+  "display_name": "Cuenca, Castile-La Mancha, Spain",
+  "osm": "relation/344096",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23"
+ },
+ "E  GIJON04": {
+  "lat": 43.5449422,
+  "lon": -5.66275,
+  "precision": "city",
+  "query": "{\"city\": \"Gijón\", \"country\": \"Spain\"}",
+  "display_name": "Gijón, Asturias, Spain",
+  "osm": "relation/345576",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23"
+ },
  "E  GRANADA04": {
   "lat": 37.1793207,
   "lon": -3.6019364,
@@ -899,6 +1388,45 @@
   "country_expected": "ES",
   "country_mismatch": false,
   "geocoded": "2026-09-20"
+ },
+ "E  GRANADA35": {
+  "lat": 37.1539698,
+  "lon": -3.6124102,
+  "precision": "address",
+  "query": "{\"street\": \"CALLE BENJAMIN FRANKLIN 1\", \"city\": \"ARMILLA\", \"country\": \"Spain\", \"postalcode\": \"18100\"}",
+  "display_name": "Estación Diseño, 1, Calle Benjamin Franklin, Santa Juliana, Armilla, Comarca de la Vega de Granada, Granada, Andalusia, 18006, Spain",
+  "osm": "way/123557713",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "E  GRANADA42": {
+  "lat": 37.1766962,
+  "lon": -3.6015161,
+  "precision": "address",
+  "query": "{\"street\": \"Calle Trinidad 4\", \"city\": \"Granada\", \"country\": \"Spain\", \"postalcode\": \"18001\"}",
+  "display_name": "4, Calle Trinidad, Barrio de la Duquesa, Centro - Sagrario, Centro, Granada, Comarca de la Vega de Granada, Granada, Andalusia, 18001, Spain",
+  "osm": "node/13890741953",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "E  GRANADA53": {
+  "lat": 37.1766962,
+  "lon": -3.6015161,
+  "precision": "address",
+  "query": "{\"street\": \"Calle Trinidad, 4\", \"city\": \"Granada\", \"country\": \"Spain\", \"postalcode\": \"18001\"}",
+  "display_name": "4, Calle Trinidad, Barrio de la Duquesa, Centro - Sagrario, Centro, Granada, Comarca de la Vega de Granada, Granada, Andalusia, 18001, Spain",
+  "osm": "node/13890741953",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
  },
  "E  JAEN07": {
   "lat": 37.7657919,
@@ -912,6 +1440,18 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "E  LA-CORU03": {
+  "lat": 43.3454621,
+  "lon": -8.4138519,
+  "precision": "city",
+  "query": "{\"city\": \"A Coruña\", \"country\": \"Spain\"}",
+  "display_name": "A Coruña, Galicia, Spain",
+  "osm": "relation/346810",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23"
+ },
  "E  LA-CORU05": {
   "lat": 43.3690096,
   "lon": -8.4230381,
@@ -924,6 +1464,19 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "E  LAS-PAL05": {
+  "lat": 28.1210113,
+  "lon": -15.423378,
+  "precision": "address",
+  "query": "{\"street\": \"Avda. de Canarias,44\", \"city\": \"Las Palmas de Gran Canaria\", \"country\": \"Spain\", \"postalcode\": \"35016\"}",
+  "display_name": "Avenida de Canarias, Arenales, Ciudad del Mar, Las Palmas, Canary Islands, 35004, Spain",
+  "osm": "way/37501149",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "1 km kaupungin 'Las Palmas de Gran Canaria' keskipisteestä"
+ },
  "E  LAS-PAL18": {
   "lat": 28.10372,
   "lon": -15.4182007,
@@ -935,6 +1488,71 @@
   "country_expected": "ES",
   "country_mismatch": false,
   "geocoded": "2026-09-20"
+ },
+ "E  LOGRONO03": {
+  "lat": 42.4664723,
+  "lon": -2.440799,
+  "precision": "address",
+  "query": "{\"street\": \"Avenida de la Paz, 9\", \"city\": \"Logroño\", \"country\": \"Spain\", \"postalcode\": \"26004\"}",
+  "display_name": "Escuela de arte y superior de diseño, 9, Avenida de La Paz, Villanueva, Madre de Dios, Logroño, Rioja, 26003, Spain",
+  "osm": "way/147050492",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "E  LUGO07": {
+  "lat": 42.997786,
+  "lon": -7.5422939,
+  "precision": "address",
+  "query": "{\"street\": \"Paseo de los Estudiantes 31\", \"city\": \"Lugo\", \"country\": \"Spain\", \"postalcode\": \"27002\"}",
+  "display_name": "Paseo dos Estudantes, As Pedreiras, Montirón, Lugo, Galicia, 27002, Spain",
+  "osm": "way/311985677",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "E  MADRID144": {
+  "lat": 40.4217877,
+  "lon": -3.707267,
+  "precision": "address",
+  "query": "{\"street\": \"CALLE FLOR ALTA 8\", \"city\": \"MADRID\", \"country\": \"Spain\", \"postalcode\": \"28004\"}",
+  "display_name": "IED Madrid, 8, Calle de la Flor Alta, Universidad, Centro, Madrid, Community of Madrid, 28004, Spain",
+  "osm": "way/1331007856",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "E  MADRID153": {
+  "lat": 40.4088426,
+  "lon": -3.6485581,
+  "precision": "name",
+  "query": "{\"q\": \"ESCUELA SUPERIOR DE DISEÑO DE MADRID, Madrid, Spain\"}",
+  "display_name": "Escuela Superior de Diseño, 106, Calle del Camino de los Vinateros, Marroquina, Moratalaz, Madrid, Community of Madrid, 28030, Spain",
+  "osm": "way/291233102",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "E  MADRID19": {
+  "lat": 40.4106797,
+  "lon": -3.6738975,
+  "precision": "address",
+  "query": "{\"street\": \"AVENIDA DE NAZARET, 2\", \"city\": \"MADRID\", \"country\": \"Spain\", \"postalcode\": \"28038\"}",
+  "display_name": "Real Escuela Superior de Arte Dramático, 2, Avenida de Nazaret, Niño Jesús, Retiro, Madrid, Community of Madrid, 28009, Spain",
+  "osm": "way/264852326",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
  },
  "E  MADRID222": {
   "lat": 40.4262692,
@@ -961,6 +1579,18 @@
   "geocoded": "2026-09-29",
   "city_check": "nimi"
  },
+ "E  MADRID257": {
+  "lat": 40.416782,
+  "lon": -3.703507,
+  "precision": "city",
+  "query": "{\"city\": \"Madrid\", \"country\": \"Spain\"}",
+  "display_name": "Madrid, Community of Madrid, Spain",
+  "osm": "relation/5326784",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23"
+ },
  "E  MADRID27": {
   "lat": 40.4095394,
   "lon": -3.6939641,
@@ -985,6 +1615,19 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "E  MALAGA03": {
+  "lat": 36.719125,
+  "lon": -4.4614609,
+  "precision": "address",
+  "query": "{\"street\": \"Calle Bela Bartok. 2\", \"city\": \"Málaga\", \"country\": \"Spain\", \"postalcode\": \"29010\"}",
+  "display_name": "Escuela Superior Arte Dramático Málaga, 2, Calle Béla Bartok, Hacienda Bizcochero, Málaga, Málaga-Costa del Sol, Malaga, Andalusia, 29010, Spain",
+  "osm": "way/234902104",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
  "E  MURCIA02": {
   "lat": 37.9822282,
   "lon": -1.135474,
@@ -996,6 +1639,70 @@
   "country_expected": "ES",
   "country_mismatch": false,
   "geocoded": "2026-09-20"
+ },
+ "E  MURCIA25": {
+  "lat": 37.9833624,
+  "lon": -1.1285824,
+  "precision": "name",
+  "query": "{\"q\": \"ESCUELA SUPERIOR DE ARTE DRAMÁTICO DE MURCIA, MURCIA, Spain\"}",
+  "display_name": "Escuela Superior de Arte Dramático y Danza, Plaza Cardenal Belluga, La Catedral, Murcia, Área Metropolitana de Murcia, Region of Murcia, 30004, Spain",
+  "osm": "way/553602059",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "E  MURCIA41": {
+  "lat": 37.9988101,
+  "lon": -1.1296785,
+  "precision": "address",
+  "query": "{\"street\": \"Avenida de Santiago, 3\", \"city\": \"Murcia\", \"country\": \"Spain\", \"postalcode\": \"30007\"}",
+  "display_name": "Escuela Superior de Diseño, 3, Avenida de Santiago, Vista Alegre, Murcia, Área Metropolitana de Murcia, Region of Murcia, 30007, Spain",
+  "osm": "way/319250875",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "E  MURCIA77": {
+  "lat": 38.0084441,
+  "lon": -1.1555733,
+  "precision": "city",
+  "query": "{\"city\": \"Espinardo\", \"country\": \"Spain\"}",
+  "display_name": "Espinardo, Murcia, El Puntal, Murcia, Área Metropolitana de Murcia, Region of Murcia, Spain",
+  "osm": "relation/7231039",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23"
+ },
+ "E  MURCIA78": {
+  "status": "failed",
+  "tried": [
+   {
+    "precision": "address",
+    "query": "{\"street\": \"Calle Faro 7\", \"city\": \"Espinardo-Murcia\", \"country\": \"Spain\", \"postalcode\": \"30100\"}",
+    "result": "ei tuloksia"
+   },
+   {
+    "precision": "address",
+    "query": "{\"street\": \"Calle Faro 7\", \"city\": \"Espinardo-Murcia\", \"country\": \"Spain\"}",
+    "result": "ei tuloksia"
+   },
+   {
+    "precision": "name",
+    "query": "{\"q\": \"Escuela Superior Internacional de Diseño de Murcia, Espinardo-Murcia, Spain\"}",
+    "result": "ei tuloksia"
+   },
+   {
+    "precision": "city",
+    "query": "{\"city\": \"Espinardo-Murcia\", \"country\": \"Spain\"}",
+    "result": "ei tuloksia"
+   }
+  ],
+  "geocoded": "2026-12-23"
  },
  "E  OVIEDO03": {
   "lat": 43.3533452,
@@ -1045,6 +1752,45 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "E  PAMPLON23": {
+  "lat": 42.8108385,
+  "lon": -1.6351625,
+  "precision": "address",
+  "query": "{\"street\": \"Calle Amaya 27\", \"city\": \"Pamplona\", \"country\": \"Spain\", \"postalcode\": \"31004\"}",
+  "display_name": "27, Amaia kalea, Zitadela / Ciudadela, Zabalguneak, Segundo Ensanche, Pamplona, Iruñerria, Navarre, 31004, Spain",
+  "osm": "node/9146561720",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "E  PAMPLON27": {
+  "lat": 42.8075706,
+  "lon": -1.6377978,
+  "precision": "address",
+  "query": "{\"street\": \"Larrabide 17-19\", \"city\": \"Pamplona\", \"country\": \"Spain\", \"postalcode\": \"31005\"}",
+  "display_name": "Calle Larrabide, Milagrosa, Milagrosa-Arrosadia, Pamplona, Iruñerria, Navarre, 31004, Spain",
+  "osm": "way/445379817",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "E  PAMPLON28": {
+  "lat": 42.1158828,
+  "lon": -1.7928882,
+  "precision": "address",
+  "query": "{\"street\": \"Santa Bárbara, 2\", \"city\": \"Corella\", \"country\": \"Spain\", \"postalcode\": \"31591\"}",
+  "display_name": "Calle Santa Barbara, Corella, Ribera / Erribera, Navarre, 31591, Spain",
+  "osm": "way/24302308",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
  "E  SALAMAN03": {
   "lat": 40.9980672,
   "lon": -5.6883763,
@@ -1069,6 +1815,19 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "E  SAN-SEB53": {
+  "lat": 43.2657724,
+  "lon": -2.9566148,
+  "precision": "address",
+  "query": "{\"street\": \"RIBERA DE DEUSTO 17\", \"city\": \"BILBAO\", \"country\": \"Spain\", \"postalcode\": \"48014\"}",
+  "display_name": "17, Deustuibarra, Botikazahar, San Pedro de Deusto-La Ribera, Deusto, Bilbao, Biscay, Autonomous Community of the Basque Country, 48014, Spain",
+  "osm": "node/5056387553",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
  "E  SANTAND38": {
   "lat": 40.4169411,
   "lon": -3.7121723,
@@ -1080,6 +1839,32 @@
   "country_expected": "ES",
   "country_mismatch": false,
   "geocoded": "2026-09-29",
+  "city_check": "nimi"
+ },
+ "E  SANTIAG02": {
+  "lat": 42.8802814,
+  "lon": -8.5406149,
+  "precision": "address",
+  "query": "{\"street\": \"Virxe da Cerca 32\", \"city\": \"Santiago de Compostela\", \"country\": \"Spain\", \"postalcode\": \"15703\"}",
+  "display_name": "Rúa da Virxe da Cerca, O Ensanche, Santiago de Compostela, Santiago, A Coruña, Galicia, 15704, Spain",
+  "osm": "way/98005715",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "E  SEGOVIA06": {
+  "lat": 40.9479778,
+  "lon": -4.1204731,
+  "precision": "address",
+  "query": "{\"street\": \"Juan Bravo 33\", \"city\": \"Segovia\", \"country\": \"Spain\", \"postalcode\": \"40001\"}",
+  "display_name": "Escuela de Arte y Superior de Diseño \"Casa de los Picos\", 33, Calle de Juan Bravo, San Millán, Sexmo de Segovia, La Albuera, Comunidad de Ciudad y Tierra de Segovia, Segovia, Castile and León, 40001, Spain",
+  "osm": "node/11694755900",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
   "city_check": "nimi"
  },
  "E  SEVILLA04": {
@@ -1094,6 +1879,70 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "E  SEVILLA06": {
+  "lat": 37.3964049,
+  "lon": -5.9990611,
+  "precision": "address",
+  "query": "{\"street\": \"C/ Pascual de Gayangos, 33\", \"city\": \"Sevilla\", \"country\": \"Spain\", \"postalcode\": \"41002\"}",
+  "display_name": "Calle Pascual de Gayangos, San Vicente, Casco Antiguo, Seville, Sevilla, Andalusia, 41002, Spain",
+  "osm": "way/366336664",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "E  SEVILLA63": {
+  "lat": 37.3886303,
+  "lon": -5.9953403,
+  "precision": "city",
+  "query": "{\"city\": \"Sevilla\", \"country\": \"Spain\"}",
+  "display_name": "Seville, Sevilla, Andalusia, Spain",
+  "osm": "relation/342563",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23"
+ },
+ "E  SORIA05": {
+  "lat": 41.7661835,
+  "lon": -2.4637786,
+  "precision": "address",
+  "query": "{\"street\": \"Plaza Tirso de Molina 5\", \"city\": \"Soria\", \"country\": \"Spain\", \"postalcode\": \"42004\"}",
+  "display_name": "Escuela de Arte y Superior de Diseño, 5, Plaza Tirso de Molina, Soria, Castile and León, 42004, Spain",
+  "osm": "way/359663957",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "E  VALENCI13": {
+  "lat": 39.4747673,
+  "lon": -0.3827711,
+  "precision": "address",
+  "query": "{\"street\": \"PINTOR DOMINGO, 20\", \"city\": \"VALENCIA\", \"country\": \"Spain\", \"postalcode\": \"46001\"}",
+  "display_name": "Escola d'Art i Superior de Disseny de València, 20, Carrer del Pintor Domingo, Ciutat Vella, Valencia, Comarca de València, Valencia, Valencian Community, 46001, Spain",
+  "osm": "way/16077062",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "E  VALENCI40": {
+  "lat": 39.483766,
+  "lon": -0.3466765,
+  "precision": "name",
+  "query": "{\"q\": \"Escuela Superior de Arte Dramático de Valencia, Valencia, Spain\"}",
+  "display_name": "Escola Superior d'Art Dramàtic, 29, Camí de Vera, la Carrasca, Algirós, Valencia, Comarca de València, Valencia, Valencian Community, 46022, Spain",
+  "osm": "relation/17541463",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
  "E  VALENCI67": {
   "lat": 39.4532966,
   "lon": -0.3581412,
@@ -1105,6 +1954,45 @@
   "country_expected": "ES",
   "country_mismatch": false,
   "geocoded": "2026-09-20"
+ },
+ "E  VALENCI79": {
+  "lat": 39.5076968,
+  "lon": -0.4436311,
+  "precision": "address",
+  "query": "{\"street\": \"C/ San Jacinto 1-3\", \"city\": \"Valencia\", \"country\": \"Spain\", \"postalcode\": \"46008\"}",
+  "display_name": "Carrer Sant Jacint, Alborgí, la Coma, Paterna, l'Horta Nord, Valencia, Valencian Community, 46988, Spain",
+  "osm": "way/29262230",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "E  VALLADO22": {
+  "lat": 41.6446232,
+  "lon": -4.7556572,
+  "precision": "name",
+  "query": "{\"q\": \"ESCUELA SUPERIOR DE ARTE DRAMÁTICO DE CASTILLA Y LEÓN, VALLADOLID, Spain\"}",
+  "display_name": "Escuela Superior de Arte Dramático de Castilla y León, 2, Avenida del Real Valladolid, Villa del Prado, Huerta del Rey, Valladolid, Castile and León, 47015, Spain",
+  "osm": "node/3005413204",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "E  VALLADO32": {
+  "lat": 41.6332416,
+  "lon": -4.7286724,
+  "precision": "address",
+  "query": "{\"street\": \"Paseo Arco de Ladrillo 72-74\", \"city\": \"Valladolid\", \"country\": \"Spain\", \"postalcode\": \"47007\"}",
+  "display_name": "Paseo Arco de Ladrillo, Ciudad de la Comunicación, Delicias - Arco de Ladrillo, Valladolid, Castile and León, 47007, Spain",
+  "osm": "way/659298147",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
  },
  "E  VIGO03": {
   "lat": 42.2287946,
@@ -1118,6 +2006,32 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "E  VITORIA15": {
+  "lat": 42.8602105,
+  "lon": -2.666653,
+  "precision": "address",
+  "query": "{\"street\": \"CUADRILLA DE SALVATIERRA S/N\", \"city\": \"VITORIA-GASTEIZ\", \"country\": \"Spain\", \"postalcode\": \"01013\"}",
+  "display_name": "Aguraingo Taldearen kalea, Zaramaga, Vitoria-Gasteiz, Gasteizko kuadrilla, Álava, Autonomous Community of the Basque Country, 01013, Spain",
+  "osm": "way/27233917",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "E  ZAMORA08": {
+  "lat": 42.0084762,
+  "lon": -5.6724602,
+  "precision": "address",
+  "query": "{\"street\": \"AVENIDA PLAZA DE TOROS Nº2\", \"city\": \"Zamora\", \"country\": \"Spain\", \"postalcode\": \"49007\"}",
+  "display_name": "Avenida Plaza de Toros, El Pinar, Benavente, Zamora, Castile and León, 49600, Spain",
+  "osm": "way/683476966",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
  "E  ZARAGOZ05": {
   "lat": 41.6362511,
   "lon": -0.9116255,
@@ -1129,6 +2043,19 @@
   "country_expected": "ES",
   "country_mismatch": false,
   "geocoded": "2026-09-20"
+ },
+ "E  ZARAGOZ33": {
+  "lat": 41.6620737,
+  "lon": -0.8844089,
+  "precision": "name",
+  "query": "{\"q\": \"Escuela Superior de Diseño de Aragón, Zaragoza, Spain\"}",
+  "display_name": "Escuela Superior de Diseño de Aragón, Calle de Gertrudis Gómez de Avellaneda, Actur-Rey Fernando, Zaragoza, Aragon, 50003, Spain",
+  "osm": "way/727171761",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
  },
  "EE TALLINN03": {
   "lat": 59.4312029,
@@ -1168,6 +2095,45 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "F  AMIENS15": {
+  "lat": 49.9019672,
+  "lon": 2.2934185,
+  "precision": "address",
+  "query": "{\"street\": \"40 Rue des Teinturiers\", \"city\": \"AMIENS\", \"country\": \"France\", \"postalcode\": \"80080\"}",
+  "display_name": "Rue des Teinturiers, Amiens, Somme, Hauts-de-France, Metropolitan France, 80000, France",
+  "osm": "way/375849076",
+  "country_returned": "FR",
+  "country_expected": "FR",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "F  ANGERS30": {
+  "lat": 47.4665414,
+  "lon": -0.5479432,
+  "precision": "address",
+  "query": "{\"street\": \"75 rue Bressigny\", \"city\": \"Angers\", \"country\": \"France\", \"postalcode\": \"49100\"}",
+  "display_name": "75, Rue Bressigny, Le Haras, Centre Ville - La Fayette - Eblé, Angers, Maine-et-Loire, Pays de la Loire, Metropolitan France, 49100, France",
+  "osm": "node/2852777072",
+  "country_returned": "FR",
+  "country_expected": "FR",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "F  BESANCO14": {
+  "lat": 47.243787,
+  "lon": 5.9883348,
+  "precision": "address",
+  "query": "{\"street\": \"12 rue Denis Papin\", \"city\": \"Besançon\", \"country\": \"France\", \"postalcode\": \"25000\"}",
+  "display_name": "Institut supérieur des Beaux Arts, 12, Rue Denis Papin, Observatoire, Besançon, Doubs, Bourgogne – Franche-Comté, Metropolitan France, 25000, France",
+  "osm": "way/71904334",
+  "country_returned": "FR",
+  "country_expected": "FR",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
  "F  BOBIGNY05": {
   "lat": 48.927029,
   "lon": 2.389272,
@@ -1179,6 +2145,19 @@
   "country_expected": "FR",
   "country_mismatch": false,
   "geocoded": "2026-09-29",
+  "city_check": "nimi"
+ },
+ "F  BORDEAU36": {
+  "lat": 44.8306496,
+  "lon": -0.5603499,
+  "precision": "address",
+  "query": "{\"street\": \"7 rue des Beaux Arts\", \"city\": \"Bordeaux\", \"country\": \"France\", \"postalcode\": \"33800\"}",
+  "display_name": "École des Beaux-Arts, 7, Rue des Beaux-Arts, Bordeaux, Port of the Moon, Bordeaux Sud, Bordeaux, Gironde, Nouvelle-Aquitaine, Metropolitan France, 33088, France",
+  "osm": "way/119061027",
+  "country_returned": "FR",
+  "country_expected": "FR",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
   "city_check": "nimi"
  },
  "F  BORDEAU62": {
@@ -1217,6 +2196,32 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "F  LYON114": {
+  "lat": 45.7534177,
+  "lon": 4.8121972,
+  "precision": "address",
+  "query": "{\"street\": \"RUE SOEUR BOUVIER 4\", \"city\": \"LYON\", \"country\": \"France\", \"postalcode\": \"69322\"}",
+  "display_name": "4, Rue Sœur Bouvier, Conseil de quartier Colline des funiculaires, 5th Arrondissement, Lyon, Métropole de Lyon, Rhône, Auvergne-Rhône-Alpes, Metropolitan France, 69005, France",
+  "osm": "node/2443583565",
+  "country_returned": "FR",
+  "country_expected": "FR",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "F  LYON133": {
+  "lat": 45.7388209,
+  "lon": 4.8207221,
+  "precision": "address",
+  "query": "{\"street\": \"23 rue Paul Montrochet\", \"city\": \"LYON\", \"country\": \"France\", \"postalcode\": \"69002\"}",
+  "display_name": "23, Rue Paul Montrochet, Confluence, 2nd Arrondissement, Lyon, Métropole de Lyon, Rhône, Auvergne-Rhône-Alpes, Metropolitan France, 69002, France",
+  "osm": "node/5459323038",
+  "country_returned": "FR",
+  "country_expected": "FR",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
  "F  LYON24": {
   "lat": 45.768931,
   "lon": 4.811462,
@@ -1228,6 +2233,84 @@
   "country_expected": "FR",
   "country_mismatch": false,
   "geocoded": "2026-09-20"
+ },
+ "F  LYON58": {
+  "lat": 45.7679524,
+  "lon": 4.8167461,
+  "precision": "address",
+  "query": "{\"street\": \"8 bis, quai Saint-Vincent\", \"city\": \"LYON\", \"country\": \"France\", \"postalcode\": \"69001\"}",
+  "display_name": "8 bis, Quai Saint-Vincent, Clos-Jouve, Pentes de la Croix-Rousse, 1st Arrondissement, Lyon, Métropole de Lyon, Rhône, Auvergne-Rhône-Alpes, Metropolitan France, 69001, France",
+  "osm": "node/2637313105",
+  "country_returned": "FR",
+  "country_expected": "FR",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "F  MARSEIL109": {
+  "lat": 43.554669,
+  "lon": 7.027882,
+  "precision": "address",
+  "query": "{\"street\": \"5 RUE DE COLMAR\", \"city\": \"CANNES\", \"country\": \"France\", \"postalcode\": \"06400\"}",
+  "display_name": "5, Rue de Colmar, La Lepre, Cannes, Grasse, Maritime Alps, Provence-Alpes-Côte d'Azur, Metropolitan France, 06407, France",
+  "osm": "node/13296164407",
+  "country_returned": "FR",
+  "country_expected": "FR",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "F  MONTPEL48": {
+  "lat": 43.6175593,
+  "lon": 3.8845729,
+  "precision": "address",
+  "query": "{\"street\": \"130 rue Yehudi Menuhin\", \"city\": \"Montpellier\", \"country\": \"France\", \"postalcode\": \"34 000\"}",
+  "display_name": "130, Rue Yehudi Menuhin, Beaux-Arts, Les Beaux-Arts, Centre, Montpellier, Hérault, Occitania, Metropolitan France, 34064, France",
+  "osm": "way/59798222",
+  "country_returned": "FR",
+  "country_expected": "FR",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "F  NANCY12": {
+  "lat": 48.6745681,
+  "lon": 6.1698249,
+  "precision": "address",
+  "query": "{\"street\": \"1 Place Charles Cartier-Bresson\", \"city\": \"Nancy\", \"country\": \"France\", \"postalcode\": \"54013\"}",
+  "display_name": "École Nationale Supérieure d'Art et de Design de Nancy, 1, Place Charles Cartier-Bresson, Haussonville, Blandan, Donop, Nancy, Meurthe-et-Moselle, Great East, Metropolitan France, 54100, France",
+  "osm": "way/493669615",
+  "country_returned": "FR",
+  "country_expected": "FR",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "F  NANTES34": {
+  "lat": 47.2064956,
+  "lon": -1.5597998,
+  "precision": "address",
+  "query": "{\"street\": \"2, allée Frida Kahlo\", \"city\": \"NANTES\", \"country\": \"France\", \"postalcode\": \"44263\"}",
+  "display_name": "2, Allée Frida Kahlo, Île Mabon, République - Les Ponts, Île de Nantes, Nantes, Loire-Atlantique, Pays de la Loire, Metropolitan France, 44262, France",
+  "osm": "node/11262526692",
+  "country_returned": "FR",
+  "country_expected": "FR",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "F  NANTES43": {
+  "lat": 47.2042928,
+  "lon": -1.563428,
+  "precision": "address",
+  "query": "{\"street\": \"61 BD DE LA PRAIRIE AU DUC\", \"city\": \"NANTES\", \"country\": \"France\", \"postalcode\": \"44200\"}",
+  "display_name": "61, Boulevard de la Prairie au Duc, Île Sainte-Anne, Sainte-Anne - Zone portuaire, Île de Nantes, Nantes, Loire-Atlantique, Pays de la Loire, Metropolitan France, 44200, France",
+  "osm": "node/12388542886",
+  "country_returned": "FR",
+  "country_expected": "FR",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
  },
  "F  NANTES72": {
   "lat": 47.2051599,
@@ -1242,6 +2325,31 @@
   "geocoded": "2026-09-29",
   "city_check": "nimi"
  },
+ "F  NIMES15": {
+  "lat": 43.8374249,
+  "lon": 4.3600687,
+  "precision": "city",
+  "query": "{\"city\": \"Nîmes\", \"country\": \"France\"}",
+  "display_name": "Nîmes, Gard, Occitania, Metropolitan France, France",
+  "osm": "relation/378685",
+  "country_returned": "FR",
+  "country_expected": "FR",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23"
+ },
+ "F  ORLEANS13": {
+  "lat": 47.9027506,
+  "lon": 1.9103996,
+  "precision": "address",
+  "query": "{\"street\": \"Rue Dupanloup 14\", \"city\": \"ORLEANS\", \"country\": \"France\", \"postalcode\": \"45000\"}",
+  "display_name": "14, Rue Dupanloup, Parking Place du Martroi, Orléans, Loiret, Centre-Val de Loire, Metropolitan France, 45000, France",
+  "osm": "node/7237277100",
+  "country_returned": "FR",
+  "country_expected": "FR",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
  "F  PARIS119": {
   "lat": 48.8889058,
   "lon": 2.3913754,
@@ -1253,6 +2361,32 @@
   "country_expected": "FR",
   "country_mismatch": false,
   "geocoded": "2026-09-20"
+ },
+ "F  PARIS323": {
+  "lat": 48.8369169,
+  "lon": 2.2983361,
+  "precision": "address",
+  "query": "{\"street\": \"63-65 RUE OLIVIER DE SERRES\", \"city\": \"PARIS\", \"country\": \"France\", \"postalcode\": \"75015\"}",
+  "display_name": "Rue Olivier de Serres, Quartier Saint-Lambert, 15th Arrondissement, Paris, Ile-de-France, Metropolitan France, 75015, France",
+  "osm": "way/597888800",
+  "country_returned": "FR",
+  "country_expected": "FR",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "F  PARIS357": {
+  "lat": 48.8876703,
+  "lon": 2.3224538,
+  "precision": "address",
+  "query": "{\"street\": \"17 rue Jacquemont\", \"city\": \"PARIS\", \"country\": \"France\", \"postalcode\": \"75017\"}",
+  "display_name": "17, Rue Jacquemont, Quartier des Épinettes, 17th Arrondissement, Paris, Ile-de-France, Metropolitan France, 75017, France",
+  "osm": "node/2407788147",
+  "country_returned": "FR",
+  "country_expected": "FR",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
  },
  "F  PARIS365": {
   "lat": 48.8785081,
@@ -1267,6 +2401,97 @@
   "geocoded": "2026-09-29",
   "city_check": "nimi"
  },
+ "F  PARIS387": {
+  "lat": 48.8460302,
+  "lon": 2.3046194,
+  "precision": "address",
+  "query": "{\"street\": \"13 rue Miollis\", \"city\": \"PARIS\", \"country\": \"France\", \"postalcode\": \"75015\"}",
+  "display_name": "Rue Miollis, Quartier Necker, 15th Arrondissement, Paris, Ile-de-France, Metropolitan France, 75015, France",
+  "osm": "way/14316898",
+  "country_returned": "FR",
+  "country_expected": "FR",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "F  REIMS23": {
+  "lat": 49.2523265,
+  "lon": 4.0297523,
+  "precision": "address",
+  "query": "{\"street\": \"Rue Libergier 12\", \"city\": \"REIMS\", \"country\": \"France\", \"postalcode\": \"51100\"}",
+  "display_name": "12, Rue Libergier, Moissons, Quartier Centre Ville, Reims, Marne, Great East, Metropolitan France, 51100, France",
+  "osm": "node/5822819957",
+  "country_returned": "FR",
+  "country_expected": "FR",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "F  RENNES65": {
+  "lat": 48.1079248,
+  "lon": -1.6725383,
+  "precision": "address",
+  "query": "{\"street\": \"1 rue Saint-Hélier\", \"city\": \"RENNES\", \"country\": \"France\", \"postalcode\": \"35000\"}",
+  "display_name": "Théâtre national de Bretagne, 1, Rue Saint-Hélier, La Petite Californie, Saint-Hélier, Thabor - Saint-Hélier - Alphonse Guérin, Quartiers Centre, Rennes, Ille-et-Vilaine, Brittany, Metropolitan France, 35000, France",
+  "osm": "way/27492287",
+  "country_returned": "FR",
+  "country_expected": "FR",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "F  ROUBAIX09": {
+  "lat": 50.6955766,
+  "lon": 3.1679812,
+  "precision": "address",
+  "query": "{\"street\": \"539 avenue des Nations Unies\", \"city\": \"Roubaix\", \"country\": \"France\", \"postalcode\": \"59100\"}",
+  "display_name": "ésaat – École supérieure des arts appliqués et du textile, 539, Avenue des Nations Unies, Nations Unies, Centre-Ville, Roubaix, Lille, Nord, Hauts-de-France, Metropolitan France, 59100, France",
+  "osm": "way/79829167",
+  "country_returned": "FR",
+  "country_expected": "FR",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "F  ROUEN33": {
+  "lat": 49.4481058,
+  "lon": 1.1379342,
+  "precision": "address",
+  "query": "{\"street\": \"2 RUE GIUSEPPE VERDI\", \"city\": \"ROUEN\", \"country\": \"France\", \"postalcode\": \"76000\"}",
+  "display_name": "PIX3L, 2, Rue Giuseppe Verdi, Quartier de la Grand'Mare, Rouen, Seine-Maritime, Normandy, Metropolitan France, 76161, France",
+  "osm": "node/6099843024",
+  "country_returned": "FR",
+  "country_expected": "FR",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "F  ST-ETIE16": {
+  "lat": 45.4503055,
+  "lon": 4.3852094,
+  "precision": "address",
+  "query": "{\"street\": \"3 RUE JAVELIN PAGNON\", \"city\": \"SAINT ETIENNE\", \"country\": \"France\", \"postalcode\": \"42000\"}",
+  "display_name": "La Platine, 3, Rue Javelin Pagnon, Carnot, Saint-Étienne, Loire, Auvergne-Rhône-Alpes, Metropolitan France, 42000, France",
+  "osm": "way/63303051",
+  "country_returned": "FR",
+  "country_expected": "FR",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "1 km kaupungin 'SAINT ETIENNE' keskipisteestä"
+ },
+ "F  STRASBO49": {
+  "lat": 48.5863828,
+  "lon": 7.7552791,
+  "precision": "address",
+  "query": "{\"street\": \"Théâtre National de Strasbourg\", \"city\": \"Strasbourg\", \"country\": \"France\", \"postalcode\": \"67000\"}",
+  "display_name": "Théâtre National de Strasbourg, 7, Place de la République, Centre, Strasbourg, Bas-Rhin, Great East, Metropolitan France, 67000, France",
+  "osm": "way/15726858",
+  "country_returned": "FR",
+  "country_expected": "FR",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
  "F  STRASBO51": {
   "lat": 48.5823605,
   "lon": 7.7591068,
@@ -1278,6 +2503,32 @@
   "country_expected": "FR",
   "country_mismatch": false,
   "geocoded": "2026-09-29",
+  "city_check": "nimi"
+ },
+ "F  TOULON21": {
+  "lat": 43.1259881,
+  "lon": 5.9370403,
+  "precision": "address",
+  "query": "{\"street\": \"168 boulevard Commandant Nicolas\", \"city\": \"TOULON\", \"country\": \"France\", \"postalcode\": \"83000\"}",
+  "display_name": "Boulevard du Commandant Nicolas, Mayol, Toulon, Var, Provence-Alpes-Côte d'Azur, Metropolitan France, 83081, France",
+  "osm": "way/980101911",
+  "country_returned": "FR",
+  "country_expected": "FR",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "F  VALENCI15": {
+  "lat": 50.3399977,
+  "lon": 3.5048968,
+  "precision": "address",
+  "query": "{\"street\": \"132 avenue du Faubourg de Cambrai\", \"city\": \"Valenciennes\", \"country\": \"France\", \"postalcode\": \"59300\"}",
+  "display_name": "132, Avenue du Faubourg de Cambrai, Faubourg de Cambrai, Valenciennes, Nord, Hauts-de-France, Metropolitan France, 59300, France",
+  "osm": "way/941491225",
+  "country_returned": "FR",
+  "country_expected": "FR",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
   "city_check": "nimi"
  },
  "G  THESSAL02": {
@@ -1333,6 +2584,32 @@
   "country_expected": "HU",
   "country_mismatch": false,
   "geocoded": "2026-09-20"
+ },
+ "HU BUDAPES26": {
+  "lat": 47.5071865,
+  "lon": 19.0672884,
+  "precision": "address",
+  "query": "{\"street\": \"ANDRASSY UT 69-71\", \"city\": \"BUDAPEST\", \"country\": \"Hungary\", \"postalcode\": \"1062\"}",
+  "display_name": "Hungarian University of Fine Arts, 69-71, Andrássy út, Terézváros, 6th district, Budapest, 1062, Hungary",
+  "osm": "way/258607969",
+  "country_returned": "HU",
+  "country_expected": "HU",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "HU BUDAPES37": {
+  "lat": 47.4952796,
+  "lon": 19.0650758,
+  "precision": "address",
+  "query": "{\"street\": \"RAKOCZI UT 21\", \"city\": \"BUDAPEST\", \"country\": \"Hungary\", \"postalcode\": \"1088\"}",
+  "display_name": "Uránia Nemzeti Filmszínház, 21, Rákóczi út, Palotanegyed, 8th district, Budapest, 1088, Hungary",
+  "osm": "way/261802921",
+  "country_returned": "HU",
+  "country_expected": "HU",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
  },
  "HU GYOR01": {
   "lat": 47.6835029,
@@ -1408,6 +2685,19 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "I  BARI02": {
+  "lat": 41.1111309,
+  "lon": 16.8763707,
+  "precision": "name",
+  "query": "{\"q\": \"Accademia di Belle Arti di Bari, Bari, Italy\"}",
+  "display_name": "Accademia di Belle Arti di Bari, Via Giuseppe Re David, Municipio 2, Bari, Apulia, 70125, Italy",
+  "osm": "node/1197995049",
+  "country_returned": "IT",
+  "country_expected": "IT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
  "I  BARI03": {
   "lat": 41.1162307,
   "lon": 16.8570754,
@@ -1431,6 +2721,19 @@
   "country_expected": "IT",
   "country_mismatch": false,
   "geocoded": "2026-09-20"
+ },
+ "I  BOLOGNA03": {
+  "lat": 44.49778,
+  "lon": 11.3530204,
+  "precision": "address",
+  "query": "{\"street\": \"VIA BELLE ARTI, 54\", \"city\": \"BOLOGNA\", \"country\": \"Italy\", \"postalcode\": \"40126\"}",
+  "display_name": "54, Via delle Belle Arti, Ghetto ebraico, Irnerio, Santo Stefano, Bologna, Emilia-Romagna, 40126, Italy",
+  "osm": "node/1704284516",
+  "country_returned": "IT",
+  "country_expected": "IT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
  },
  "I  BOLOGNA04": {
   "lat": 44.4952952,
@@ -1504,6 +2807,19 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "I  CARRARA01": {
+  "lat": 44.0784425,
+  "lon": 10.099423,
+  "precision": "address",
+  "query": "{\"street\": \"VIA ROMA, 1\", \"city\": \"CARRARA\", \"country\": \"Italy\", \"postalcode\": \"54033\"}",
+  "display_name": "Accademia di Belle Arti di Carrara, 1, Via Roma, Fossola, Sorgnano, Carrara, Massa-Carrara, Tuscany, 54033, Italy",
+  "osm": "relation/3606049",
+  "country_returned": "IT",
+  "country_expected": "IT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
  "I  CASTELF01": {
   "lat": 45.6715325,
   "lon": 11.9290417,
@@ -1516,6 +2832,19 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "I  CATANIA03": {
+  "lat": 37.5300133,
+  "lon": 15.0788389,
+  "precision": "address",
+  "query": "{\"street\": \"Via del Bosco, 34a\", \"city\": \"Catania\", \"country\": \"Italy\"}",
+  "display_name": "34a, Via del Bosco, Canalicchio, Picanello-Ognina-Barriera-Canalicchio, Catania, Sicily, 95125, Italy",
+  "osm": "node/2935661288",
+  "country_returned": "IT",
+  "country_expected": "IT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
  "I  CATANIA06": {
   "lat": 37.5203524,
   "lon": 15.0822223,
@@ -1527,6 +2856,19 @@
   "country_expected": "IT",
   "country_mismatch": false,
   "geocoded": "2026-09-20"
+ },
+ "I  CATANZA03": {
+  "lat": 38.9173324,
+  "lon": 16.5688438,
+  "precision": "address",
+  "query": "{\"street\": \"Via Tommaso Campanella,182\", \"city\": \"Catanzaro\", \"country\": \"Italy\", \"postalcode\": \"88100\"}",
+  "display_name": "Via Tommaso Campanella, Mater Domini, Catanzaro, Calabria, 88100, Italy",
+  "osm": "way/118583339",
+  "country_returned": "IT",
+  "country_expected": "IT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
  },
  "I  CATANZA04": {
   "lat": 39.0368928,
@@ -1624,6 +2966,19 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "I  FIRENZE03": {
+  "lat": 43.7762373,
+  "lon": 11.2581792,
+  "precision": "address",
+  "query": "{\"street\": \"via Ricasoli, 66\", \"city\": \"florence\", \"country\": \"Italy\", \"postalcode\": \"50122\"}",
+  "display_name": "66 R, Via Ricasoli, Quartiere 1, Florence, Tuscany, 50112, Italy",
+  "osm": "node/2361910825",
+  "country_returned": "IT",
+  "country_expected": "IT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
  "I  FIRENZE04": {
   "lat": 43.7764044,
   "lon": 11.2584623,
@@ -1648,6 +3003,45 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "I  FIRENZE10": {
+  "lat": 43.765542,
+  "lon": 11.2498414,
+  "precision": "address",
+  "query": "{\"street\": \"P.ZZA DE' PITTI, 15\", \"city\": \"Firenze\", \"country\": \"Italy\", \"postalcode\": \"50125\"}",
+  "display_name": "Piazza dei Pitti, Oltrarno, Quartiere 1, Florence, Tuscany, 50125, Italy",
+  "osm": "way/787858333",
+  "country_returned": "IT",
+  "country_expected": "IT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "1 km kaupungin 'Firenze' keskipisteestä"
+ },
+ "I  FIRENZE11": {
+  "lat": 43.7556414,
+  "lon": 11.2985995,
+  "precision": "address",
+  "query": "{\"street\": \"PIAZZA BADIA A RIPOLI 1/A\", \"city\": \"Firenze\", \"country\": \"Italy\", \"postalcode\": \"50126\"}",
+  "display_name": "1a, Piazza di Badia a Ripoli, Badia a Ripoli, Nave a Rovezzano, Quartiere 3, Ponte a Ema, Florence, Tuscany, 50126, Italy",
+  "osm": "node/2361648844",
+  "country_returned": "IT",
+  "country_expected": "IT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "4 km kaupungin 'Firenze' keskipisteestä"
+ },
+ "I  FOGGIA01": {
+  "lat": 41.784193,
+  "lon": 15.4422824,
+  "precision": "address",
+  "query": "{\"street\": \"CORSO GARIBALDI, 35\", \"city\": \"FOGGIA\", \"country\": \"Italy\", \"postalcode\": \"71100\"}",
+  "display_name": "Corso Garibaldi, Apricena, Foggia, Apulia, 71011, Italy",
+  "osm": "way/157841833",
+  "country_returned": "IT",
+  "country_expected": "IT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
  "I  FOGGIA02": {
   "lat": 41.4620482,
   "lon": 15.5432595,
@@ -1659,6 +3053,18 @@
   "country_expected": "IT",
   "country_mismatch": false,
   "geocoded": "2026-09-20"
+ },
+ "I  FROSINO01": {
+  "lat": 41.640707,
+  "lon": 13.3509157,
+  "precision": "city",
+  "query": "{\"city\": \"Frosinone\", \"country\": \"Italy\"}",
+  "display_name": "Frosinone, Lazio, 03100, Italy",
+  "osm": "relation/41419",
+  "country_returned": "IT",
+  "country_expected": "IT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23"
  },
  "I  FROSINO02": {
   "lat": 41.640707,
@@ -1683,6 +3089,45 @@
   "country_expected": "IT",
   "country_mismatch": false,
   "geocoded": "2026-09-20"
+ },
+ "I  GENOVA03": {
+  "lat": 44.4076283,
+  "lon": 8.9348449,
+  "precision": "address",
+  "query": "{\"street\": \"Largo Pertini 4\", \"city\": \"Genova\", \"country\": \"Italy\", \"postalcode\": \"16121\"}",
+  "display_name": "Accademia Ligustica di Belle Arti, 4, Largo Alessandro Pertini, Sant'Andrea, Portoria, Centro Est, Genoa, Liguria, 16121, Italy",
+  "osm": "way/450196680",
+  "country_returned": "IT",
+  "country_expected": "IT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "0 km kaupungin 'Genova' keskipisteestä"
+ },
+ "I  GENOVA06": {
+  "lat": 43.8248461,
+  "lon": 7.7812209,
+  "precision": "address",
+  "query": "{\"street\": \"Via Val del Ponte 34\", \"city\": \"San Remo\", \"country\": \"Italy\", \"postalcode\": \"18038\"}",
+  "display_name": "Via Val del Ponte, La Pigna, Sanremo, Provincia di Imperia, Liguria, 18038, Italy",
+  "osm": "way/130575303",
+  "country_returned": "IT",
+  "country_expected": "IT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "1 km kaupungin 'San Remo' keskipisteestä"
+ },
+ "I  L-AQUIL03": {
+  "lat": 42.3651488,
+  "lon": 13.3725859,
+  "precision": "name",
+  "query": "{\"q\": \"ACCADEMIA DI BELLE ARTI L'AQUILA, L'AQUILA, Italy\"}",
+  "display_name": "Accademia di Belle Arti dell'Aquila, Via Leonardo da Vinci, Contrada Romani, Pettino, L'Aquila, Abruzzo, 67100, Italy",
+  "osm": "relation/11107218",
+  "country_returned": "IT",
+  "country_expected": "IT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
  },
  "I  L-AQUIL04": {
   "lat": 42.3489203,
@@ -1720,6 +3165,19 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "I  LECCE02": {
+  "lat": 39.8365548,
+  "lon": 18.3467826,
+  "precision": "address",
+  "query": "{\"street\": \"VIA G LIBERTINI 3\", \"city\": \"LECCE\", \"country\": \"Italy\", \"postalcode\": \"73100\"}",
+  "display_name": "Via G. Libertini, Salignano, Castrignano del Capo, Lecce, Apulia, 73053, Italy",
+  "osm": "way/200457376",
+  "country_returned": "IT",
+  "country_expected": "IT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
  "I  LECCE03": {
   "lat": 40.4373242,
   "lon": 18.0273368,
@@ -1755,6 +3213,19 @@
   "country_expected": "IT",
   "country_mismatch": false,
   "geocoded": "2026-09-20"
+ },
+ "I  MACERAT02": {
+  "lat": 43.299072,
+  "lon": 13.4511904,
+  "precision": "address",
+  "query": "{\"street\": \"Piazza Vittorio Veneto, n°5\", \"city\": \"MACERATA\", \"country\": \"Italy\", \"postalcode\": \"62100\"}",
+  "display_name": "Piazza Vittorio Veneto, Centro storico, Macerata, Marche, 62100, Italy",
+  "osm": "way/38555760",
+  "country_returned": "IT",
+  "country_expected": "IT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
  },
  "I  MANTOVA01": {
   "lat": 45.1543695,
@@ -1807,6 +3278,19 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "I  MILANO08": {
+  "lat": 45.4715946,
+  "lon": 9.1889707,
+  "precision": "address",
+  "query": "{\"street\": \"VIA BRERA 28\", \"city\": \"Milano\", \"country\": \"Italy\", \"postalcode\": \"20121\"}",
+  "display_name": "28, Via Brera, Borgonuovo, Cerchia dei Navigli, Municipio 1, Milan, Rodano, Milan, Lombardy, 20121, Italy",
+  "osm": "node/4705236540",
+  "country_returned": "IT",
+  "country_expected": "IT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "1 km kaupungin 'Milano' keskipisteestä"
+ },
  "I  MILANO09": {
   "lat": 45.4650024,
   "lon": 9.2031994,
@@ -1819,6 +3303,19 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "I  MILANO18": {
+  "lat": 45.4609318,
+  "lon": 9.2103799,
+  "precision": "address",
+  "query": "{\"street\": \"VIA BEZZECCA 5\", \"city\": \"MILANO\", \"country\": \"Italy\", \"postalcode\": \"20135\"}",
+  "display_name": "Via Bezzecca, XXII Marzo, Municipio 4, Milan, Rodano, Milan, Lombardy, 20137, Italy",
+  "osm": "way/276502528",
+  "country_returned": "IT",
+  "country_expected": "IT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "2 km kaupungin 'MILANO' keskipisteestä"
+ },
  "I  MILANO24": {
   "lat": 45.4641943,
   "lon": 9.1896346,
@@ -1830,6 +3327,19 @@
   "country_expected": "IT",
   "country_mismatch": false,
   "geocoded": "2026-09-20"
+ },
+ "I  MILANO29": {
+  "lat": 45.4617877,
+  "lon": 9.1823933,
+  "precision": "address",
+  "query": "{\"street\": \"VIA SANTA MARTA 18\", \"city\": \"MILANO\", \"country\": \"Italy\", \"postalcode\": \"20123\"}",
+  "display_name": "Accademia Teatro alla Scala, 18, Via Santa Marta, Cinque Vie, Cerchia dei Navigli, Municipio 1, Milan, Rodano, Milan, Lombardy, 20123, Italy",
+  "osm": "node/2569732544",
+  "country_returned": "IT",
+  "country_expected": "IT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "1 km kaupungin 'MILANO' keskipisteestä"
  },
  "I  MODENA05": {
   "lat": 44.6458885,
@@ -1854,6 +3364,19 @@
   "country_expected": "IT",
   "country_mismatch": false,
   "geocoded": "2026-09-20"
+ },
+ "I  NAPOLI06": {
+  "lat": 40.8503237,
+  "lon": 14.2518616,
+  "precision": "address",
+  "query": "{\"street\": \"VIA S MARIA DI COSTANTINOPOLI 107/A\", \"city\": \"NAPOLI\", \"country\": \"Italy\", \"postalcode\": \"80138\"}",
+  "display_name": "Via Santa Maria di Costantinopoli, San Lorenzo, Municipalità 4, Naples, Campania, 80130, Italy",
+  "osm": "way/269923268",
+  "country_returned": "IT",
+  "country_expected": "IT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "2 km kaupungin 'NAPOLI' keskipisteestä"
  },
  "I  NAPOLI07": {
   "lat": 40.8358846,
@@ -1890,6 +3413,19 @@
   "country_expected": "IT",
   "country_mismatch": false,
   "geocoded": "2026-09-20"
+ },
+ "I  PALERMO03": {
+  "lat": 38.1163595,
+  "lon": 13.3522738,
+  "precision": "address",
+  "query": "{\"street\": \"Via Papireto, 20\", \"city\": \"Palermo\", \"country\": \"Italy\", \"postalcode\": \"90134\"}",
+  "display_name": "Via Papireto, Il Capo, I Circoscrizione, Palermo, Sicily, 90138, Italy",
+  "osm": "way/82513957",
+  "country_returned": "IT",
+  "country_expected": "IT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
  },
  "I  PALERMO04": {
   "lat": 38.1213238,
@@ -1939,6 +3475,32 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "I  PERUGIA04": {
+  "lat": 43.1137103,
+  "lon": 12.3827159,
+  "precision": "name",
+  "query": "{\"q\": \"Accademia di Belle Arti \\\"Pietro Vannucci\\\", Perugia, Italy\"}",
+  "display_name": "Accademia di Belle Arti “Pietro Vannucci”, 5, Viale Orazio Antinori, Elce, Sant'Erminio, Ponte Rio, Perugia, Umbria, 06123, Italy",
+  "osm": "way/288756705",
+  "country_returned": "IT",
+  "country_expected": "IT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "I  PERUGIA08": {
+  "lat": 43.1121625,
+  "lon": 12.3907371,
+  "precision": "address",
+  "query": "{\"street\": \"VIA ALESSI 3/A\", \"city\": \"PERUGIA\", \"country\": \"Italy\", \"postalcode\": \"06122\"}",
+  "display_name": "Via Galeazzo Alessi, Sant'Erminio, Ponte Rio, Perugia, Umbria, 06122, Italy",
+  "osm": "way/23079043",
+  "country_returned": "IT",
+  "country_expected": "IT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
  "I  PESARO01": {
   "lat": 43.909169,
   "lon": 12.9104068,
@@ -1987,6 +3549,19 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "I  RAVENNA01": {
+  "lat": 44.4262085,
+  "lon": 12.2137298,
+  "precision": "address",
+  "query": "{\"street\": \"Via delle Industrie 76\", \"city\": \"Ravenna\", \"country\": \"Italy\", \"postalcode\": \"48122\"}",
+  "display_name": "76, Via delle Industrie, Teodorico, Ravenna, Emilia-Romagna, 48121, Italy",
+  "osm": "node/4752890942",
+  "country_returned": "IT",
+  "country_expected": "IT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
  "I  RAVENNA02": {
   "lat": 44.415086,
   "lon": 12.2051541,
@@ -2023,6 +3598,45 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "I  REGGIO07": {
+  "lat": 38.2618287,
+  "lon": 15.8558228,
+  "precision": "address",
+  "query": "{\"street\": \"via xxv luglio 10\", \"city\": \"Reggio Calabria\", \"country\": \"Italy\", \"postalcode\": \"89123\"}",
+  "display_name": "Via XXV Luglio, Sant'Eufemia d'Aspromonte, Reggio Calabria, Calabria, 89027, Italy",
+  "osm": "way/1224502569",
+  "country_returned": "IT",
+  "country_expected": "IT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "I  ROMA06": {
+  "lat": 41.9059117,
+  "lon": 12.4756255,
+  "precision": "address",
+  "query": "{\"street\": \"VIA DI RIPETTA 222\", \"city\": \"ROMA\", \"country\": \"Italy\", \"postalcode\": \"00186\"}",
+  "display_name": "Via di Ripetta, Campo Marzio, Municipio Roma I, Rome, Roma Capitale, Lazio, 00186, Italy",
+  "osm": "way/130269677",
+  "country_returned": "IT",
+  "country_expected": "IT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
+ "I  ROMA08": {
+  "lat": 41.8839516,
+  "lon": 12.4831017,
+  "precision": "address",
+  "query": "{\"street\": \"LARGO ARRIGO VII, 5\", \"city\": \"ROMA\", \"country\": \"Italy\", \"postalcode\": \"00153\"}",
+  "display_name": "5, Largo Arrigo Settimo, Ripa, Municipio Roma I, Rome, Roma Capitale, Lazio, 00153, Italy",
+  "osm": "node/10075157600",
+  "country_returned": "IT",
+  "country_expected": "IT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
  "I  ROMA09": {
   "lat": 41.9074985,
   "lon": 12.4788258,
@@ -2034,6 +3648,19 @@
   "country_expected": "IT",
   "country_mismatch": false,
   "geocoded": "2026-09-20"
+ },
+ "I  ROMA25": {
+  "lat": 41.9238813,
+  "lon": 12.5060905,
+  "precision": "address",
+  "query": "{\"street\": \"VIA BENACO 2\", \"city\": \"ROMA\", \"country\": \"Italy\", \"postalcode\": \"00199\"}",
+  "display_name": "Via Benaco, Trieste, Municipio Roma II, Rome, Roma Capitale, Lazio, 00199, Italy",
+  "osm": "way/62163843",
+  "country_returned": "IT",
+  "country_expected": "IT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
  },
  "I  ROMA30": {
   "lat": 41.8962495,
@@ -2082,6 +3709,19 @@
   "country_expected": "IT",
   "country_mismatch": false,
   "geocoded": "2026-09-20"
+ },
+ "I  SASSARI03": {
+  "lat": 40.7173934,
+  "lon": 8.5694753,
+  "precision": "address",
+  "query": "{\"street\": \"Via Duca degli Abruzzi n.4\", \"city\": \"Sassari\", \"country\": \"Italy\", \"postalcode\": \"07100\"}",
+  "display_name": "Via Duca degli Abruzzi, Luna e Sole, Tàttari/Sassari, Sardinia, 07100, Italy",
+  "osm": "way/230235674",
+  "country_returned": "IT",
+  "country_expected": "IT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
  },
  "I  SIENA04": {
   "lat": 43.3146516,
@@ -2132,6 +3772,19 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "I  TORINO04": {
+  "lat": 45.0675807,
+  "lon": 7.6897297,
+  "precision": "address",
+  "query": "{\"street\": \"Via Accademia Albertina 6\", \"city\": \"Torino\", \"country\": \"Italy\", \"postalcode\": \"10123\"}",
+  "display_name": "Accademia Albertina, 6, Via Accademia Albertina, Borgo Nuovo, Centro, Circoscrizione 1, Turin, Piedmont, 10123, Italy",
+  "osm": "node/2503902059",
+  "country_returned": "IT",
+  "country_expected": "IT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "1 km kaupungin 'Torino' keskipisteestä"
+ },
  "I  TORINO05": {
   "lat": 45.0629116,
   "lon": 7.6847292,
@@ -2143,6 +3796,19 @@
   "country_expected": "IT",
   "country_mismatch": false,
   "geocoded": "2026-09-20"
+ },
+ "I  TORINO09": {
+  "lat": 45.0795909,
+  "lon": 7.6906842,
+  "precision": "address",
+  "query": "{\"street\": \"VIA PISA 5/D\", \"city\": \"TORINO\", \"country\": \"Italy\", \"postalcode\": \"10152\"}",
+  "display_name": "5d, Via Pisa, Rossini, Aurora, Circoscrizione 7, Turin, Piedmont, 10152, Italy",
+  "osm": "node/4733607384",
+  "country_returned": "IT",
+  "country_expected": "IT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "1 km kaupungin 'TORINO' keskipisteestä"
  },
  "I  TRAPANI02": {
   "lat": 37.9003731,
@@ -2192,6 +3858,19 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "I  URBINO03": {
+  "lat": 43.7277214,
+  "lon": 12.6338124,
+  "precision": "address",
+  "query": "{\"street\": \"Via dei Maceri, 2\", \"city\": \"Urbino\", \"country\": \"Italy\", \"postalcode\": \"61029\"}",
+  "display_name": "Accademia di Belle Arti di Urbino, 2, Via dei Maceri, Urbino, Pesaro e Urbino, Marche, 61029, Italy",
+  "osm": "node/1382883509",
+  "country_returned": "IT",
+  "country_expected": "IT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
  "I  VARESE05": {
   "lat": 45.6650461,
   "lon": 8.7884805,
@@ -2203,6 +3882,18 @@
   "country_expected": "IT",
   "country_mismatch": false,
   "geocoded": "2026-09-20"
+ },
+ "I  VENEZIA03": {
+  "lat": 45.4371908,
+  "lon": 12.3345898,
+  "precision": "city",
+  "query": "{\"city\": \"Venezia\", \"country\": \"Italy\"}",
+  "display_name": "Venice, Venezia, Veneto, 30121-30176, Italy",
+  "osm": "relation/44741",
+  "country_returned": "IT",
+  "country_expected": "IT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23"
  },
  "I  VENEZIA04": {
   "lat": 45.4323575,
@@ -2228,6 +3919,19 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "I  VERONA03": {
+  "lat": 45.4348797,
+  "lon": 10.9927389,
+  "precision": "address",
+  "query": "{\"street\": \"VIA CARLO MONTANARI 5\", \"city\": \"VERONA\", \"country\": \"Italy\", \"postalcode\": \"37122\"}",
+  "display_name": "5, Via Carlo Montanari, Cittadella, Centro storico, Verona, Veneto, 37122, Italy",
+  "osm": "node/4553760826",
+  "country_returned": "IT",
+  "country_expected": "IT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
  "I  VIBO-VA01": {
   "lat": 38.6748544,
   "lon": 16.0985276,
@@ -2252,6 +3956,19 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "IRLDUBLIN14": {
+  "lat": 53.3434793,
+  "lon": -6.2785917,
+  "precision": "address",
+  "query": "{\"street\": \"THOMAS STREET 100\", \"city\": \"DUBLIN\", \"country\": \"Ireland\", \"postalcode\": \"D08 K521\"}",
+  "display_name": "National College of Art and Design, 100, Thomas Street, Merchants Quay A ED, Dublin, County Dublin, Leinster, D08 CK82, Ireland",
+  "osm": "way/52375058",
+  "country_returned": "IE",
+  "country_expected": "IE",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
  "IRLDUBLIN22": {
   "lat": 53.3423267,
   "lon": -6.249694,
@@ -2263,6 +3980,18 @@
   "country_expected": "IE",
   "country_mismatch": false,
   "geocoded": "2026-09-20"
+ },
+ "IRLDUBLIN38": {
+  "lat": 53.3493795,
+  "lon": -6.2605593,
+  "precision": "city",
+  "query": "{\"city\": \"DUBLIN\", \"country\": \"Ireland\"}",
+  "display_name": "Dublin, County Dublin, Leinster, Ireland",
+  "osm": "relation/1109531",
+  "country_returned": "IE",
+  "country_expected": "IE",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23"
  },
  "IRLDUBLIN44": {
   "lat": 53.3493795,
@@ -2558,6 +4287,19 @@
   "unit_city": "Tilburg",
   "note": "Position of the music unit (its city), not of the parent university"
  },
+ "NL EINDHOV04": {
+  "lat": 51.4397207,
+  "lon": 5.4748953,
+  "precision": "address",
+  "query": "{\"street\": \"Emmasingel 14\", \"city\": \"Eindhoven\", \"country\": \"Netherlands\", \"postalcode\": \"5611 AZ\"}",
+  "display_name": "Design Academy Eindhoven, 14, Emmasingel, Bergen, Centrum, Eindhoven, North Brabant, Netherlands, 5611 AZ, Netherlands",
+  "osm": "node/2764499398",
+  "country_returned": "NL",
+  "country_expected": "NL",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
  "NL ENSCHED04": {
   "lat": 51.983894,
   "lon": 5.8943899,
@@ -2691,6 +4433,19 @@
   "unit_city": "Lisboa",
   "note": "Position of the music unit (its city), not of the parent university"
  },
+ "P  MATOSIN01": {
+  "lat": 41.1840881,
+  "lon": -8.6614562,
+  "precision": "address",
+  "query": "{\"street\": \"AVENIDA CALOUSTE GULBENKIAN\", \"city\": \"SENHORA DA HORA\", \"country\": \"Portugal\", \"postalcode\": \"4460-268\"}",
+  "display_name": "Avenida Calouste Gulbenkian, Barranha, Senhora da Hora, Matosinhos, Porto, 4460-488, Portugal",
+  "osm": "way/465485968",
+  "country_returned": "PT",
+  "country_expected": "PT",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
  "P  PORTO05": {
   "lat": 41.1502195,
   "lon": -8.6103497,
@@ -2729,6 +4484,18 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "PL GDANSK05": {
+  "lat": 54.3706858,
+  "lon": 18.6129831,
+  "precision": "city",
+  "query": "{\"city\": \"GDANSK\", \"country\": \"Poland\"}",
+  "display_name": "Gdansk, Gdańsk, Pomeranian Voivodeship, Poland",
+  "osm": "relation/2597485",
+  "country_returned": "PL",
+  "country_expected": "PL",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23"
+ },
  "PL KATOWIC04": {
   "lat": 50.2558321,
   "lon": 19.0300763,
@@ -2740,6 +4507,19 @@
   "country_expected": "PL",
   "country_mismatch": false,
   "geocoded": "2026-09-20"
+ },
+ "PL KATOWIC08": {
+  "lat": 50.2547751,
+  "lon": 19.0020206,
+  "precision": "address",
+  "query": "{\"street\": \"RACIBORSKA 37\", \"city\": \"KATOWICE\", \"country\": \"Poland\", \"postalcode\": \"40-074\"}",
+  "display_name": "37, Raciborska, Śródmieście, Katowice, Metropolis GZM, Silesian Voivodeship, 40-074, Poland",
+  "osm": "way/202204601",
+  "country_returned": "PL",
+  "country_expected": "PL",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
  },
  "PL KRAKOW09": {
   "lat": 50.0619474,
@@ -2753,6 +4533,19 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "PL KRAKOW10": {
+  "lat": 50.0661903,
+  "lon": 19.9415817,
+  "precision": "address",
+  "query": "{\"street\": \"PLAC MATEJKI 13\", \"city\": \"KRAKOW\", \"country\": \"Poland\", \"postalcode\": \"31 157\"}",
+  "display_name": "13, Plac Jana Matejki, Kleparz, Stare Miasto, Old Town, Kraków, Lesser Poland Voivodeship, 31-157, Poland",
+  "osm": "node/13807247261",
+  "country_returned": "PL",
+  "country_expected": "PL",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
  "PL LODZ04": {
   "lat": 51.7727785,
   "lon": 19.449428,
@@ -2764,6 +4557,19 @@
   "country_expected": "PL",
   "country_mismatch": false,
   "geocoded": "2026-09-20"
+ },
+ "PL LODZ05": {
+  "lat": 51.7886203,
+  "lon": 19.4827609,
+  "precision": "name",
+  "query": "{\"q\": \"Akademia Sztuk Pieknych im. Wladyslawa Strzeminskiego w Lodzi, LODZ, Poland\"}",
+  "display_name": "Akademia Sztuk Pięknych im. Władysława Strzemińskiego w Łodzi, 121, Wojska Polskiego, Doły, Łódź-Bałuty, Łódź, Łódź Voivodeship, 91-720, Poland",
+  "osm": "relation/2828847",
+  "country_returned": "PL",
+  "country_expected": "PL",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
  },
  "PL POZNAN06": {
   "lat": 52.4070618,
@@ -2789,6 +4595,19 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "PL WARSZAW10": {
+  "lat": 52.2394966,
+  "lon": 21.0156931,
+  "precision": "address",
+  "query": "{\"street\": \"KRAKOWSKIE PRZEDMIESCIE 5\", \"city\": \"WARSZAWA\", \"country\": \"Poland\", \"postalcode\": \"00-068\"}",
+  "display_name": "Academy of Fine Arts in Warsaw, 5, Krakowskie Przedmieście, Centrum, Śródmieście Północne, Midtown, Warsaw, Masovian Voivodeship, 00-068, Poland",
+  "osm": "way/23555921",
+  "country_returned": "PL",
+  "country_expected": "PL",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "1 km kaupungin 'WARSZAWA' keskipisteestä"
+ },
  "PL WROCLAW06": {
   "lat": 51.1111781,
   "lon": 17.0212438,
@@ -2800,6 +4619,19 @@
   "country_expected": "PL",
   "country_mismatch": false,
   "geocoded": "2026-09-20"
+ },
+ "PL WROCLAW07": {
+  "lat": 51.1114077,
+  "lon": 17.0440427,
+  "precision": "address",
+  "query": "{\"street\": \"PLAC POLSKI 3/4\", \"city\": \"WROCLAW\", \"country\": \"Poland\", \"postalcode\": \"50-156\"}",
+  "display_name": "3-4, plac Polski, Cathedral Island, Stare Miasto, Wrocław, Lower Silesian Voivodeship, 50-156, Poland",
+  "osm": "node/1200313934",
+  "country_returned": "PL",
+  "country_expected": "PL",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
  },
  "RO BUCURES03": {
   "lat": 44.4398649,
@@ -2824,6 +4656,19 @@
   "country_expected": "RO",
   "country_mismatch": false,
   "geocoded": "2026-09-20"
+ },
+ "RO CLUJNAP06": {
+  "lat": 46.7697101,
+  "lon": 23.5908842,
+  "precision": "address",
+  "query": "{\"street\": \"PIATA UNIRII 31\", \"city\": \"CLUJ NAPOCA\", \"country\": \"Romania\", \"postalcode\": \"400098\"}",
+  "display_name": "Universitatea de Artă și Design Cluj-Napoca, 31, Piața Unirii, Center, Cluj-Napoca, Cluj Metropolitan Area, Cluj, 400098, Romania",
+  "osm": "node/2942264102",
+  "country_returned": "RO",
+  "country_expected": "RO",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "0 km kaupungin 'CLUJ NAPOCA' keskipisteestä"
  },
  "RO IASI01": {
   "lat": 47.1643444,
@@ -3148,6 +4993,19 @@
   "country_mismatch": false,
   "geocoded": "2026-09-20"
  },
+ "SI SEZANA01": {
+  "lat": 45.7058547,
+  "lon": 13.859096,
+  "precision": "address",
+  "query": "{\"street\": \"Kraška ulica 2\", \"city\": \"Sežana\", \"country\": \"Slovenia\", \"postalcode\": \"6210\"}",
+  "display_name": "Poslovno informacijski center Seažana, 2, Kraška ulica, Sežana, Upravna enota Sežana, 6210, Slovenia",
+  "osm": "way/167788155",
+  "country_returned": "SI",
+  "country_expected": "SI",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "city_check": "nimi"
+ },
  "SK BRATISL05": {
   "lat": 48.1425064,
   "lon": 17.106306,
@@ -3197,6 +5055,18 @@
   "geocoded": "2026-09-29",
   "unit_city": "İstanbul",
   "note": "Position of the music unit (its city), not of the parent university"
+ },
+ "TR ISTANBU57": {
+  "lat": 40.1825734,
+  "lon": 29.0675039,
+  "precision": "city",
+  "query": "{\"city\": \"Bursa\", \"country\": \"Türkiye\"}",
+  "display_name": "Bursa, Osmangazi, Bursa, Marmara Region, 16010, Turkey",
+  "osm": "node/289534897",
+  "country_returned": "TR",
+  "country_expected": "TR",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23"
  },
  "TR IZMIR01": {
   "lat": 38.4192537,

@@ -120,14 +120,19 @@ def multi_scope_text(n, fields):
     )
 
 
-def scope_text_field(field, n):
+def scope_text_field(field, n, n_nogeo=0):
     """Muiden alojen kuin musiikin rajausteksti: kattavuus on toistaiseksi osittainen."""
     w = FIELD_WORD[field]
+    extra = ""
+    if n_nogeo:
+        extra = (f" {n_nogeo} of them have no map position yet, so the map shows fewer than the list.")
     return (
-        f"{n} {w} units are listed, and this is not a list of Europe's {w} schools. The page began as a list of music "
-        f"institutions, and these are the {w} units of those same institutions: an institution that teaches {w} but not "
-        f"music is missing entirely, and so are {w} units inside general universities. Each unit is recorded with a "
-        "source link to the institution's own description of its faculties, and no institution has confirmed its entry."
+        f"{n} {w} institutions and units are listed, and this is still not the whole of Europe's {w} "
+        "education. They were found two ways: as units of the arts universities that are on this page as "
+        f"music institutions, and by searching the whole ECHE list for institutions whose own official name "
+        f"says {w}. What that misses is a {w} faculty inside a university whose name does not say so, and "
+        "those are many, so treat this as a floor rather than a survey. Every entry carries a source, and no "
+        "institution has confirmed its entry." + extra
     )
 
 
@@ -250,6 +255,8 @@ def build():
     multi_count = sum(1 for v in holder_fields.values() if len(v) > 1)
     counts = Counter(i["tier"] for i in music)
     field_counts = Counter(i["field"] for i in items)
+    # Uudet laitokset ovat geokoodaamatta, kunnes geocode.py on ajettu; rajausteksti kertoo sen
+    nogeo_counts = Counter(i["field"] for i in items if i.get("lat") is None)
     site = {
         "meta": {
             "fetched": fetched,
@@ -261,7 +268,8 @@ def build():
             "field_labels": FIELD_LABELS,
             "field_counts": {f: field_counts.get(f, 0) for f in FIELD_LABELS},
             "default_field": DEFAULT_FIELD,
-            "field_scope_text": {f: scope_text_field(f, field_counts[f]) for f in FIELD_LABELS if f != DEFAULT_FIELD and field_counts.get(f)},
+            "field_scope_text": {f: scope_text_field(f, field_counts[f], nogeo_counts.get(f, 0))
+                                 for f in FIELD_LABELS if f != DEFAULT_FIELD and field_counts.get(f)},
             "tier3_countries": TIER3_COUNTRIES,
             "tier_labels": {str(k): v for k, v in TIER_LABELS.items()},
             "tier_labels_by_field": {f: tier_labels_for(f) for f in FIELD_LABELS if field_counts.get(f)},

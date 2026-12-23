@@ -709,7 +709,16 @@
     "languages_of_instruction": null,
     "notes": "",
     "display_name": "Hochschule für Musik und Theater Hamburg",
-    "field": "music"
+    "field": "music",
+    "additional_units": [
+      {
+        "field": "theatre",
+        "unit_name": null,
+        "source_url": "https://www.hfmt-hamburg.de",
+        "verified": false,
+        "evidence": "eche_name"
+      }
+    ]
   },
   "D  HANNOVE04": {
     "erasmus_code_raw": "D  HANNOVE04",
@@ -723,7 +732,16 @@
     "languages_of_instruction": null,
     "notes": "",
     "display_name": "Hochschule für Musik, Theater und Medien Hannover",
-    "field": "music"
+    "field": "music",
+    "additional_units": [
+      {
+        "field": "theatre",
+        "unit_name": null,
+        "source_url": "https://hmtm-hannover.de",
+        "verified": false,
+        "evidence": "eche_name"
+      }
+    ]
   },
   "D  KARLSRU03": {
     "erasmus_code_raw": "D  KARLSRU03",
@@ -750,7 +768,16 @@
     "languages_of_instruction": null,
     "notes": "",
     "display_name": "Hochschule für Musik und Tanz Köln",
-    "field": "music"
+    "field": "music",
+    "additional_units": [
+      {
+        "field": "dance",
+        "unit_name": null,
+        "source_url": "https://www.hfmt-koeln.de",
+        "verified": false,
+        "evidence": "eche_name"
+      }
+    ]
   },
   "D  LEIPZIG05": {
     "erasmus_code_raw": "D  LEIPZIG05",
@@ -764,7 +791,16 @@
     "languages_of_instruction": null,
     "notes": "",
     "display_name": "Hochschule für Musik und Theater \"Felix Mendelssohn Bartholdy\" Leipzig",
-    "field": "music"
+    "field": "music",
+    "additional_units": [
+      {
+        "field": "theatre",
+        "unit_name": null,
+        "source_url": "https://www.hmt-leipzig.de",
+        "verified": false,
+        "evidence": "eche_name"
+      }
+    ]
   },
   "D  LUBECK02": {
     "erasmus_code_raw": "D  LUBECK02",
@@ -834,7 +870,16 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "music"
+    "field": "music",
+    "additional_units": [
+      {
+        "field": "theatre",
+        "unit_name": null,
+        "source_url": "https://www.musikhochschule-muenchen.de",
+        "verified": false,
+        "evidence": "eche_name"
+      }
+    ]
   },
   "D  MUNSTER01": {
     "erasmus_code_raw": "D  MUNSTER01",
@@ -909,7 +954,16 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "music"
+    "field": "music",
+    "additional_units": [
+      {
+        "field": "theatre",
+        "unit_name": null,
+        "source_url": "https://www.hmt-rostock.de",
+        "verified": false,
+        "evidence": "eche_name"
+      }
+    ]
   },
   "D  SAARBRU08": {
     "erasmus_code_raw": "D  SAARBRU08",
@@ -1425,7 +1479,16 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "music"
+    "field": "music",
+    "additional_units": [
+      {
+        "field": "theatre",
+        "unit_name": null,
+        "source_url": "https://eamt.ee/",
+        "verified": false,
+        "evidence": "eche_name"
+      }
+    ]
   },
   "EE TARTU02": {
     "erasmus_code_raw": "EE TARTU02",
@@ -1483,7 +1546,16 @@
     "languages_of_instruction": null,
     "notes": "2026-10-08: pesmd-bordeaux-aquitaine.com now serves unrelated betting ads; pesmd.com redirects to the school's new name RésoNAnces (resonances-na.eu).",
     "website_override": "https://resonances-na.eu/",
-    "field": "music"
+    "field": "music",
+    "additional_units": [
+      {
+        "field": "dance",
+        "unit_name": null,
+        "source_url": "https://www.pesmd-bordeaux-aquitaine.com",
+        "verified": false,
+        "evidence": "eche_name"
+      }
+    ]
   },
   "F  DIJON32": {
     "erasmus_code_raw": "F  DIJON32",
@@ -1509,7 +1581,16 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "music"
+    "field": "music",
+    "additional_units": [
+      {
+        "field": "dance",
+        "unit_name": null,
+        "source_url": "https://www.esmd.fr",
+        "verified": false,
+        "evidence": "eche_name"
+      }
+    ]
   },
   "F  LYON24": {
     "erasmus_code_raw": "F  LYON24",
@@ -1523,7 +1604,16 @@
     "languages_of_instruction": null,
     "notes": "Alkuperäinen nimi on virheellinen ECHE-listassa: \"CONSERVATOIRE NATIONAL SUPERIEUR DEMUSIQUE ET DE DANSE DE  LYON\".",
     "display_name": "Conservatoire National Supérieur de Musique et de Danse de Lyon",
-    "field": "music"
+    "field": "music",
+    "additional_units": [
+      {
+        "field": "dance",
+        "unit_name": null,
+        "source_url": "https://www.cnsmd-lyon.fr",
+        "verified": false,
+        "evidence": "eche_name"
+      }
+    ]
   },
   "F  NANTES72": {
     "erasmus_code_raw": "F  NANTES72",
@@ -1551,7 +1641,16 @@
     "languages_of_instruction": null,
     "notes": "",
     "display_name": "Conservatoire National Supérieur de Musique et de Danse de Paris",
-    "field": "music"
+    "field": "music",
+    "additional_units": [
+      {
+        "field": "dance",
+        "unit_name": null,
+        "source_url": "https://www.conservatoiredeparis.fr",
+        "verified": false,
+        "evidence": "eche_name"
+      }
+    ]
   },
   "F  PARIS365": {
     "erasmus_code_raw": "F  PARIS365",
@@ -2788,7 +2887,16 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "music"
+    "field": "music",
+    "additional_units": [
+      {
+        "field": "theatre",
+        "unit_name": null,
+        "source_url": "https://www.lmta.lt",
+        "verified": false,
+        "evidence": "eche_name"
+      }
+    ]
   },
   "LT VILNIUS10": {
     "erasmus_code_raw": "LT VILNIUS10",
@@ -3991,7 +4099,16 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "music"
+    "field": "music",
+    "additional_units": [
+      {
+        "field": "dance",
+        "unit_name": null,
+        "source_url": "https://www.kgbl.si",
+        "verified": false,
+        "evidence": "eche_name"
+      }
+    ]
   },
   "SK BRATISL05": {
     "erasmus_code_raw": "SK BRATISL05",
@@ -4116,5 +4233,1799 @@
     "notes": "",
     "aec_listed_as": "Yasar University Department of Music",
     "field": "music"
+  },
+  "A  LINZ02": {
+    "erasmus_code_raw": "A  LINZ02",
+    "name_at_annotation": "UNIVERSITAT FUR KUNSTLERISCHE UND INDUSTRIELLE GESTALTUNG LINZ",
+    "tier": 2,
+    "institution_type": "arts_university_unit",
+    "classification_note": "Taso 2: Kunstuniversität Linz: monialainen taideyliopisto (kuvataide, muotoilu, arkkitehtuuri, media); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts",
+    "additional_units": [
+      {
+        "field": "design",
+        "unit_name": null,
+        "source_url": "https://www.kunstuni-linz.at/en/",
+        "verified": false,
+        "evidence": "eche_name"
+      }
+    ],
+    "display_name": "Universität für künstlerische und industrielle Gestaltung Linz"
+  },
+  "A  ST-POLT10": {
+    "erasmus_code_raw": "A  ST-POLT10",
+    "name_at_annotation": "NEW DESIGN UNIVERSITY PRIVATUNIVERSITAT GESMBH",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: New Design University: yksityinen muotoiluyliopisto; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "A  WIEN06": {
+    "erasmus_code_raw": "A  WIEN06",
+    "name_at_annotation": "AKADEMIE DER BILDENDEN KUNSTE WIEN",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: itsenäinen kuvataideakatemia; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts",
+    "display_name": "Akademie der bildenden Künste Wien"
+  },
+  "B  BRUXEL05": {
+    "erasmus_code_raw": "B  BRUXEL05",
+    "name_at_annotation": "ACADEMIE ROYALE DES BEAUX-ARTS DE BRUXELLES ECOLE SUPERIEURE DES ARTS",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: itsenäinen kuvataideakatemia; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "B  LIEGE02": {
+    "erasmus_code_raw": "B  LIEGE02",
+    "name_at_annotation": "Académie Royale des Beaux-Arts de Liege - Ecole Supérieure des Arts de la Ville de Liège",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: itsenäinen kuvataideakatemia; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "B  TOURNAI01": {
+    "erasmus_code_raw": "B  TOURNAI01",
+    "name_at_annotation": "Académie des Beaux-Arts de Tournai",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: itsenäinen kuvataideakatemia; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "CY LIMASSO06": {
+    "erasmus_code_raw": "CY LIMASSO06",
+    "name_at_annotation": "Cyprus Academy of Art",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Cyprus Academy of Art; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "CZ PRAHA37": {
+    "erasmus_code_raw": "CZ PRAHA37",
+    "name_at_annotation": "ART & DESIGN INSTITUT",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Art & Design Institut, yksityinen; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "D  BERLIN17": {
+    "erasmus_code_raw": "D  BERLIN17",
+    "name_at_annotation": "HOCHSCHULE FUR SCHAUSPIELKUNST ERNST BUSCH BERLIN",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: itsenäinen teatterikorkeakoulu; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "theatre",
+    "display_name": "Hochschule für Schauspielkunst Ernst Busch Berlin"
+  },
+  "D  BERLIN18": {
+    "erasmus_code_raw": "D  BERLIN18",
+    "name_at_annotation": "KUNSTHOCHSCHULE BERLIN-WEISSENSEE HOCHSCHULE FUER GESTALTUNG",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: weißensee kunsthochschule berlin: vapaa kuvataide ja muotoilu; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts",
+    "additional_units": [
+      {
+        "field": "design",
+        "unit_name": null,
+        "source_url": "https://www.kh-berlin.de",
+        "verified": false,
+        "evidence": "eche_name"
+      }
+    ]
+  },
+  "D  DRESDEN09": {
+    "erasmus_code_raw": "D  DRESDEN09",
+    "name_at_annotation": "Palucca Hochschule für Tanz Dresden",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: itsenäinen tanssikorkeakoulu; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "dance"
+  },
+  "D  HALLE03": {
+    "erasmus_code_raw": "D  HALLE03",
+    "name_at_annotation": "BURG GIEBICHENSTEIN Kunsthochschule Halle",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: itsenäinen taidekorkeakoulu; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "D  KARLSRU04": {
+    "erasmus_code_raw": "D  KARLSRU04",
+    "name_at_annotation": "Staatliche Akademie der Bildenden Künste Karlsruhe",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: itsenäinen kuvataideakatemia; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "D  KARLSRU06": {
+    "erasmus_code_raw": "D  KARLSRU06",
+    "name_at_annotation": "STAATLICHE HOCHSCHULE FUR GESTALTUNG KARLSRUHE",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: itsenäinen muotoilukorkeakoulu; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design",
+    "display_name": "Staatliche Hochschule für Gestaltung Karlsruhe"
+  },
+  "D  KIEL05": {
+    "erasmus_code_raw": "D  KIEL05",
+    "name_at_annotation": "MUTHESIUS KUNSTHOCHSCHULE",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: itsenäinen taidekorkeakoulu; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "D  KOLN13": {
+    "erasmus_code_raw": "D  KOLN13",
+    "name_at_annotation": "Kunsthochschule für Medien Köln",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: itsenäinen taidekorkeakoulu; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "D  KONSTAN02": {
+    "erasmus_code_raw": "D  KONSTAN02",
+    "name_at_annotation": "HTWG HOCHSCHULE KONSTANZ TECHNIK WIRTSCHAFT UND GESTALTUNG",
+    "tier": 3,
+    "institution_type": "general_university_unit",
+    "classification_note": "Taso 3: HTWG Konstanz: teknillinen korkeakoulu, muotoilu yksi alue; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "D  LEIPZIG04": {
+    "erasmus_code_raw": "D  LEIPZIG04",
+    "name_at_annotation": "Hochschule fuer Grafik und Buchkunst Leipzig / Academy of Fine Arts",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: itsenäinen kuvataidekorkeakoulu; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "D  MUNCHEN04": {
+    "erasmus_code_raw": "D  MUNCHEN04",
+    "name_at_annotation": "Akademie der Bildenden Künste München",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: itsenäinen kuvataideakatemia; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "D  MUNCHEN14": {
+    "erasmus_code_raw": "D  MUNCHEN14",
+    "name_at_annotation": "MEDIADESIGN HOCHSCHULE FUR DESIGN UND INFORMATIK GMBH",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Mediadesign Hochschule: yksityinen muotoilukorkeakoulu; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design",
+    "display_name": "Mediadesign Hochschule für Design und Informatik"
+  },
+  "D  NURNBER01": {
+    "erasmus_code_raw": "D  NURNBER01",
+    "name_at_annotation": "Akademie der Bildenden Künste Nürnberg",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: itsenäinen kuvataideakatemia; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "D  OFFENBA01": {
+    "erasmus_code_raw": "D  OFFENBA01",
+    "name_at_annotation": "Hochschule für Gestaltung Offenbach am Main",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: itsenäinen muotoilukorkeakoulu; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "D  REUTLIN02": {
+    "erasmus_code_raw": "D  REUTLIN02",
+    "name_at_annotation": "HOCHSCHULE REUTLINGEN - TECHNIK-WIRTSCHAFT-INFORMATIK-DESIGN",
+    "tier": 3,
+    "institution_type": "general_university_unit",
+    "classification_note": "Taso 3: Hochschule Reutlingen: monialainen korkeakoulu, muotoilu yksi alue; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "D  SAARBRU07": {
+    "erasmus_code_raw": "D  SAARBRU07",
+    "name_at_annotation": "HOCHSCHULE DER BILDENDEN KUNSTE SAAR",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: itsenäinen kuvataidekorkeakoulu; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts",
+    "display_name": "Hochschule der Bildenden Künste Saar"
+  },
+  "D  SCHWA-G02": {
+    "erasmus_code_raw": "D  SCHWA-G02",
+    "name_at_annotation": "Hochschule für Gestaltung Schwäbisch Gmünd",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: itsenäinen muotoilukorkeakoulu; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "D  STUTTGA04": {
+    "erasmus_code_raw": "D  STUTTGA04",
+    "name_at_annotation": "STAATLICHE AKADEMIE DER BILDENDEN KUNSTE STUTTGART",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: itsenäinen kuvataideakatemia; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts",
+    "display_name": "Staatliche Akademie der Bildenden Künste Stuttgart"
+  },
+  "DK KOBENHA59": {
+    "erasmus_code_raw": "DK KOBENHA59",
+    "name_at_annotation": "DET KONGELIGE DANSKE KUNST-AKADEMISSKOLER FOR ARKITEKTIR, DESIGN OG KONSERVERING",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Kunstakademiets skoler for arkitektur, design og konservering: arkkitehtuuri, muotoilu ja konservointi, ei vapaata kuvataidetta (se on Billedkunstskolerne, DK KOPENHA37); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "DK KOPENHA37": {
+    "erasmus_code_raw": "DK KOPENHA37",
+    "name_at_annotation": "DET KONGELIGE DANSKE KUNSTAKADEMI BILLEDKUNSTSKOLERNE",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Det Kongelige Danske Kunstakademi, Billedkunstskolerne; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "E  ALICANT05": {
+    "erasmus_code_raw": "E  ALICANT05",
+    "name_at_annotation": "Escuela de Arte y Superior de Diseño de Alcoy/Escola d'Art i Superior de Disseny d'Alcoi",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela de Arte y Superior de Diseño (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "E  ALICANT12": {
+    "erasmus_code_raw": "E  ALICANT12",
+    "name_at_annotation": "ESCUELA DE ARTE Y SUPERIOR DE DISEÑO DE ALICANTE/ESCOLA D'ART I SUPERIOR DE DISSENY D'ALACANT",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela de Arte y Superior de Diseño (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "E  ALICANT27": {
+    "erasmus_code_raw": "E  ALICANT27",
+    "name_at_annotation": "Escuela de Arte y Superior de Diseño de Orihuela",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela de Arte y Superior de Diseño (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "E  BILBAO73": {
+    "erasmus_code_raw": "E  BILBAO73",
+    "name_at_annotation": "Escuela Superior de Arte Dramático y Danza de Euskadi \"Dantzerti\"",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Dantzerti: Euskadin näyttämötaiteen ja tanssin korkeakoulu; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "theatre",
+    "additional_units": [
+      {
+        "field": "dance",
+        "unit_name": null,
+        "source_url": "https://www.dantzerti.eus",
+        "verified": false,
+        "evidence": "eche_name"
+      }
+    ]
+  },
+  "E  BURGOS11": {
+    "erasmus_code_raw": "E  BURGOS11",
+    "name_at_annotation": "Escuela de Arte y Superior de Diseño y de Conservación y Restauración de Bienes Culturales de Burgos",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela de Arte y Superior de Diseño (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "E  CACERES11": {
+    "erasmus_code_raw": "E  CACERES11",
+    "name_at_annotation": "Escuela Superior de Arte Dramático de Extremadura",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela Superior de Arte Dramático (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "theatre"
+  },
+  "E  CIUDA-R02": {
+    "erasmus_code_raw": "E  CIUDA-R02",
+    "name_at_annotation": "ESCUELA DE ARTE Y SUPERIOR DE DISEÑO ANTONIO LÓPEZ",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela de Arte y Superior de Diseño (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "E  CORDOBA05": {
+    "erasmus_code_raw": "E  CORDOBA05",
+    "name_at_annotation": "Escuela Superior de Arte Dramático \"Miguel Salcedo Hierro\" de Córdoba",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela Superior de Arte Dramático (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "theatre"
+  },
+  "E  CUENCA14": {
+    "erasmus_code_raw": "E  CUENCA14",
+    "name_at_annotation": "ESCUELA SUPERIOR DE ARTE DRAMÁTICO DE CASTILLA LA MANCHA",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela Superior de Arte Dramático (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "theatre"
+  },
+  "E  GIJON04": {
+    "erasmus_code_raw": "E  GIJON04",
+    "name_at_annotation": "Escuela Superior de Arte Dramático del Principado de Asturias",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela Superior de Arte Dramático (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "theatre"
+  },
+  "E  GRANADA35": {
+    "erasmus_code_raw": "E  GRANADA35",
+    "name_at_annotation": "ESCUELA DISEÑO GRANADA S.L.",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela Diseño Granada, yksityinen; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "E  GRANADA42": {
+    "erasmus_code_raw": "E  GRANADA42",
+    "name_at_annotation": "ESCUELA SUPERIOR DE DISEÑO Y ARTE DE ANDALUCIA",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela de Arte y Superior de Diseño (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "E  GRANADA53": {
+    "erasmus_code_raw": "E  GRANADA53",
+    "name_at_annotation": "ESCUELA SUPERIOR DE ARTE Y DISEÑO ESADA II, S.L.",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: ESADA, Escuela Superior de Arte y Diseño de Andalucía; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "E  LA-CORU03": {
+    "erasmus_code_raw": "E  LA-CORU03",
+    "name_at_annotation": "Escuela de arte y superior de diseño Pablo Picasso/Escola de arte e superior de deseño Pablo Picasso",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela de Arte y Superior de Diseño (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "E  LAS-PAL05": {
+    "erasmus_code_raw": "E  LAS-PAL05",
+    "name_at_annotation": "Escuela de Arte y Superior de Diseño Gran Canaria",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela de Arte y Superior de Diseño (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "E  LOGRONO03": {
+    "erasmus_code_raw": "E  LOGRONO03",
+    "name_at_annotation": "Escuela Superior de Diseño de La Rioja",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela de Arte y Superior de Diseño (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "E  LUGO07": {
+    "erasmus_code_raw": "E  LUGO07",
+    "name_at_annotation": "Escola de Arte e Superior de Deseño Ramón Falcón/Escuela de Arte y Superior de Diseño Ramón Falcón",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela de Arte y Superior de Diseño (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "E  MADRID144": {
+    "erasmus_code_raw": "E  MADRID144",
+    "name_at_annotation": "ISTITUTO EUROPEO DI DESIGN SL",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: itsenäinen muotoilukorkeakoulu; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "E  MADRID153": {
+    "erasmus_code_raw": "E  MADRID153",
+    "name_at_annotation": "ESCUELA SUPERIOR DE DISEÑO DE MADRID",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela de Arte y Superior de Diseño (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "E  MADRID19": {
+    "erasmus_code_raw": "E  MADRID19",
+    "name_at_annotation": "REAL ESCUELA SUPERIOR DE ARTE DRAMÁTICO",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela Superior de Arte Dramático (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "theatre"
+  },
+  "E  MADRID257": {
+    "erasmus_code_raw": "E  MADRID257",
+    "name_at_annotation": "CES CENTRO SUPERIOR DE DISEÑO Y ARTE DIGITAL",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela de Arte y Superior de Diseño (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "E  MALAGA03": {
+    "erasmus_code_raw": "E  MALAGA03",
+    "name_at_annotation": "Escuela Superior de Arte Dramático de Málaga",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela Superior de Arte Dramático (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "theatre"
+  },
+  "E  MURCIA25": {
+    "erasmus_code_raw": "E  MURCIA25",
+    "name_at_annotation": "ESCUELA SUPERIOR DE ARTE DRAMÁTICO DE MURCIA",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela Superior de Arte Dramático (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "theatre"
+  },
+  "E  MURCIA41": {
+    "erasmus_code_raw": "E  MURCIA41",
+    "name_at_annotation": "Escuela Superior de Diseño de la Región de Murcia",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela de Arte y Superior de Diseño (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "E  MURCIA77": {
+    "erasmus_code_raw": "E  MURCIA77",
+    "name_at_annotation": "International Design High School",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: International Design High School, Murcia; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "E  MURCIA78": {
+    "erasmus_code_raw": "E  MURCIA78",
+    "name_at_annotation": "Escuela Superior Internacional de Diseño de Murcia",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela Superior Internacional de Diseño de Murcia; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "E  PAMPLON23": {
+    "erasmus_code_raw": "E  PAMPLON23",
+    "name_at_annotation": "Escuela de Arte y Superior de Diseño de Pamplona",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela de Arte y Superior de Diseño (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "E  PAMPLON27": {
+    "erasmus_code_raw": "E  PAMPLON27",
+    "name_at_annotation": "Creanavarra Centro superior de Diseño S.L",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela de Arte y Superior de Diseño (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "E  PAMPLON28": {
+    "erasmus_code_raw": "E  PAMPLON28",
+    "name_at_annotation": "Escuela de Arte y Superior de Diseño de Corella",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela de Arte y Superior de Diseño (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "E  SAN-SEB53": {
+    "erasmus_code_raw": "E  SAN-SEB53",
+    "name_at_annotation": "KUNSTHAL CENTRO SUPERIOR DE DISEÑO, SL",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela de Arte y Superior de Diseño (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "E  SANTIAG02": {
+    "erasmus_code_raw": "E  SANTIAG02",
+    "name_at_annotation": "Escuela de Arte y Superior de Diseño Mestre Mateo",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela de Arte y Superior de Diseño (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "E  SEGOVIA06": {
+    "erasmus_code_raw": "E  SEGOVIA06",
+    "name_at_annotation": "ESCUELA DE ARTE Y SUPERIOR DE DISEÑO \"CASA DE LOS PICOS\" DE SEGOVIA",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela de Arte y Superior de Diseño (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "E  SEVILLA06": {
+    "erasmus_code_raw": "E  SEVILLA06",
+    "name_at_annotation": "Escuela Superior de Arte Dramático de Sevilla",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela Superior de Arte Dramático (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "theatre"
+  },
+  "E  SEVILLA63": {
+    "erasmus_code_raw": "E  SEVILLA63",
+    "name_at_annotation": "Escuela CEADE-Leonardo. Centro Autorizado de Estudios Superiores en Diseño",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: CEADE-Leonardo, muotoilun ylempien opintojen valtuutettu keskus; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "E  SORIA05": {
+    "erasmus_code_raw": "E  SORIA05",
+    "name_at_annotation": "Escuela de Arte y Superior de Diseño de Soria",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela de Arte y Superior de Diseño (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "E  VALENCI13": {
+    "erasmus_code_raw": "E  VALENCI13",
+    "name_at_annotation": "Escuela de arte y superior de Diseño de Valencia",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela de Arte y Superior de Diseño (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "E  VALENCI40": {
+    "erasmus_code_raw": "E  VALENCI40",
+    "name_at_annotation": "Escuela Superior de Arte Dramático de Valencia",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela Superior de Arte Dramático (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "theatre"
+  },
+  "E  VALENCI79": {
+    "erasmus_code_raw": "E  VALENCI79",
+    "name_at_annotation": "Barreira Arte y Diseño SL",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Barreira Arte y Diseño, yksityinen; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "E  VALLADO22": {
+    "erasmus_code_raw": "E  VALLADO22",
+    "name_at_annotation": "ESCUELA SUPERIOR DE ARTE DRAMÁTICO DE CASTILLA Y LEÓN",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela Superior de Arte Dramático (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "theatre"
+  },
+  "E  VALLADO32": {
+    "erasmus_code_raw": "E  VALLADO32",
+    "name_at_annotation": "ESCUELA SUPERIOR DE DISEÑO DE VALALDOLID S.L",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela de Arte y Superior de Diseño (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "E  VITORIA15": {
+    "erasmus_code_raw": "E  VITORIA15",
+    "name_at_annotation": "ESCUELA DE ARTE Y SUPERIOR DE DISEÑO VITORIA-GASTEIZ",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela de Arte y Superior de Diseño (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "E  ZAMORA08": {
+    "erasmus_code_raw": "E  ZAMORA08",
+    "name_at_annotation": "ESCUELA DE ARTE Y SUPERIOR DE DISEÑO DE ZAMORA",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela de Arte y Superior de Diseño (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "E  ZARAGOZ33": {
+    "erasmus_code_raw": "E  ZARAGOZ33",
+    "name_at_annotation": "Escuela Superior de Diseño de Aragón",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Escuela de Arte y Superior de Diseño (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "F  AMIENS15": {
+    "erasmus_code_raw": "F  AMIENS15",
+    "name_at_annotation": "ECOLE SUPERIEURE D'ART ET DE DESIGN D'AMIENS METROPOLE",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: école supérieure d'art et de design; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design",
+    "display_name": "École supérieure d'art et de design d'Amiens Métropole"
+  },
+  "F  ANGERS30": {
+    "erasmus_code_raw": "F  ANGERS30",
+    "name_at_annotation": "ECOLE SUPERIEURE DES BEAUX-ARTS TOURS ANGERS LE MANS",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: école supérieure des beaux-arts; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts",
+    "display_name": "École supérieure des beaux-arts Tours Angers Le Mans"
+  },
+  "F  BESANCO14": {
+    "erasmus_code_raw": "F  BESANCO14",
+    "name_at_annotation": "I.S.B.A. - INSTITUT SUPÉRIEUR DES BEAUX-ARTS BESANÇON/FRANCHE-COMTÉ",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: école supérieure des beaux-arts; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "F  BORDEAU36": {
+    "erasmus_code_raw": "F  BORDEAU36",
+    "name_at_annotation": "Ecole Supérieure des Beaux-Arts de Bordeaux - EBABX",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: école supérieure des beaux-arts; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "F  LYON114": {
+    "erasmus_code_raw": "F  LYON114",
+    "name_at_annotation": "ECOLE NATIONALE SUPERIEURE DES ARTS ET TECHNIQUES DU THEATRE",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: ENSATT, itsenäinen teatterikorkeakoulu; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "theatre",
+    "display_name": "École nationale supérieure des arts et techniques du théâtre"
+  },
+  "F  LYON133": {
+    "erasmus_code_raw": "F  LYON133",
+    "name_at_annotation": "STRATE ECOLE DE DESIGN-LYON",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: itsenäinen muotoilukorkeakoulu; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design",
+    "display_name": "Strate École de design – Lyon"
+  },
+  "F  LYON58": {
+    "erasmus_code_raw": "F  LYON58",
+    "name_at_annotation": "Ecole nationale supérieure des beaux-arts de Lyon",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: école supérieure des beaux-arts; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "F  MARSEIL109": {
+    "erasmus_code_raw": "F  MARSEIL109",
+    "name_at_annotation": "PÔLE NATIONAL SUPERIEUR DE DANSE ROSELLA HIGHTOWER",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: itsenäinen tanssikorkeakoulu; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "dance"
+  },
+  "F  MONTPEL48": {
+    "erasmus_code_raw": "F  MONTPEL48",
+    "name_at_annotation": "Ecole Supérieure des Beaux-Arts de Montpellier Agglomération",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: école supérieure des beaux-arts; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "F  NANCY12": {
+    "erasmus_code_raw": "F  NANCY12",
+    "name_at_annotation": "Ecole nationale supérieure d'art et de design de nancy",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: école supérieure d'art et de design; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "F  NANTES34": {
+    "erasmus_code_raw": "F  NANTES34",
+    "name_at_annotation": "Ecole des beaux-arts de Nantes Saint-Nazaire",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: école supérieure des beaux-arts; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts",
+    "display_name": "École des beaux-arts de Nantes Saint-Nazaire"
+  },
+  "F  NANTES43": {
+    "erasmus_code_raw": "F  NANTES43",
+    "name_at_annotation": "L'ECOLE DE DESIGN NANTES ATLANTIQUE",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: itsenäinen muotoilukorkeakoulu; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design",
+    "display_name": "L'École de design Nantes Atlantique"
+  },
+  "F  NIMES15": {
+    "erasmus_code_raw": "F  NIMES15",
+    "name_at_annotation": "Ecole Supérieure des Beaux-Arts de Nîmes",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: école supérieure des beaux-arts; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "F  ORLEANS13": {
+    "erasmus_code_raw": "F  ORLEANS13",
+    "name_at_annotation": "ECOLE SUPERIEURE D'ART ET DE DESIGN D'ORLEANS",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: école supérieure d'art et de design; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design",
+    "display_name": "École supérieure d'art et de design d'Orléans"
+  },
+  "F  PARIS323": {
+    "erasmus_code_raw": "F  PARIS323",
+    "name_at_annotation": "ECOLE NATIONALE SUPERIEURE DES ARTS APPLIQUES ET DES METIERS D'ART OLIVIER DE SERRES",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: école supérieure des arts appliqués; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design",
+    "display_name": "École nationale supérieure des arts appliqués et des métiers d'art"
+  },
+  "F  PARIS357": {
+    "erasmus_code_raw": "F  PARIS357",
+    "name_at_annotation": "ESAM DESIGN (ÉCOLE SUPÉRIEURE DES ARTS MODERNES)",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: ESAM Design, yksityinen muotoilukorkeakoulu; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "F  PARIS387": {
+    "erasmus_code_raw": "F  PARIS387",
+    "name_at_annotation": "CONDE PARIS ARTS APPLIQUES",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: école supérieure des arts appliqués; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "F  REIMS23": {
+    "erasmus_code_raw": "F  REIMS23",
+    "name_at_annotation": "Ecole Superieure d'Art et de Design de Reims",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: école supérieure d'art et de design; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design",
+    "display_name": "École supérieure d'art et de design de Reims"
+  },
+  "F  RENNES65": {
+    "erasmus_code_raw": "F  RENNES65",
+    "name_at_annotation": "L'ECOLE SUPERIEURE D'ART DRAMATIQUE DU THEATRE NATIONAL DE BRETAGNE",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: itsenäinen teatterikorkeakoulu; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "theatre",
+    "display_name": "École supérieure d'art dramatique du Théâtre National de Bretagne"
+  },
+  "F  ROUBAIX09": {
+    "erasmus_code_raw": "F  ROUBAIX09",
+    "name_at_annotation": "Lycée technologique - Ecole Supérieure des Arts Appliqués et du Textile",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: école supérieure des arts appliqués; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "F  ROUEN33": {
+    "erasmus_code_raw": "F  ROUEN33",
+    "name_at_annotation": "ECOLE SUPERIEURE D'ART ET DESIGN LEHAVRE ROUEN",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: école supérieure d'art et de design; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design",
+    "display_name": "École supérieure d'art et design Le Havre-Rouen"
+  },
+  "F  ST-ETIE16": {
+    "erasmus_code_raw": "F  ST-ETIE16",
+    "name_at_annotation": "CITE DU DESIGN-ECOLE SUPERIEURE D'ART ET DE DESIGN",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: école supérieure d'art et de design; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design",
+    "display_name": "Cité du design – École supérieure d'art et de design"
+  },
+  "F  STRASBO49": {
+    "erasmus_code_raw": "F  STRASBO49",
+    "name_at_annotation": "Ecole Supérieure d'art dramatique de Strasbourg",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: itsenäinen teatterikorkeakoulu; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "theatre"
+  },
+  "F  TOULON21": {
+    "erasmus_code_raw": "F  TOULON21",
+    "name_at_annotation": "Ecole Supérieure d'Art et de Design Toulon Provence Méditerrannée",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: école supérieure d'art et de design; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "F  VALENCI15": {
+    "erasmus_code_raw": "F  VALENCI15",
+    "name_at_annotation": "Ecole Supérieure d'Art et de Design de Valenciennes",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: école supérieure d'art et de design; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "HU BUDAPES26": {
+    "erasmus_code_raw": "HU BUDAPES26",
+    "name_at_annotation": "MAGYAR KEPZOMUVESZETI EGYETEM",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: itsenäinen kuvataideyliopisto; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts",
+    "display_name": "Magyar Képzőművészeti Egyetem"
+  },
+  "HU BUDAPES37": {
+    "erasmus_code_raw": "HU BUDAPES37",
+    "name_at_annotation": "SZINHAZ-ES FILMMUVESZETI EGYETEM",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Színház- és Filmművészeti Egyetem: itsenäinen teatteri- ja elokuvakorkeakoulu; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "theatre",
+    "display_name": "Színház- és Filmművészeti Egyetem"
+  },
+  "I  BARI02": {
+    "erasmus_code_raw": "I  BARI02",
+    "name_at_annotation": "Accademia di Belle Arti di Bari",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Accademia di Belle Arti (AFAM-verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "I  BOLOGNA03": {
+    "erasmus_code_raw": "I  BOLOGNA03",
+    "name_at_annotation": "ACCADEMIA DI BELLE ARTI DI BOLOGNA",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Accademia di Belle Arti (AFAM-verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "I  CARRARA01": {
+    "erasmus_code_raw": "I  CARRARA01",
+    "name_at_annotation": "ACCADEMIA DI BELLE ARTI DI CARRARA",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Accademia di Belle Arti (AFAM-verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "I  CATANIA03": {
+    "erasmus_code_raw": "I  CATANIA03",
+    "name_at_annotation": "Accademiadi Belle Arti di Catania",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Accademia di Belle Arti (AFAM-verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "I  CATANZA03": {
+    "erasmus_code_raw": "I  CATANZA03",
+    "name_at_annotation": "Accademia di Belle Arti di Catanzaro",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Accademia di Belle Arti (AFAM-verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "I  FIRENZE03": {
+    "erasmus_code_raw": "I  FIRENZE03",
+    "name_at_annotation": "Accademia di Belle Arti di Firenze",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Accademia di Belle Arti (AFAM-verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "I  FIRENZE10": {
+    "erasmus_code_raw": "I  FIRENZE10",
+    "name_at_annotation": "Accademia Italiana - Arte, moda, design",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Accademia Italiana: taide, muoti ja muotoilu; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "I  FIRENZE11": {
+    "erasmus_code_raw": "I  FIRENZE11",
+    "name_at_annotation": "LIBERA ACCADEMIA DI BELLE ARTI SRL (FIRENZE)",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Accademia di Belle Arti (AFAM-verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "I  FOGGIA01": {
+    "erasmus_code_raw": "I  FOGGIA01",
+    "name_at_annotation": "ACCADEMIA DI BELLE ARTI DI FOGGIA",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Accademia di Belle Arti (AFAM-verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "I  FROSINO01": {
+    "erasmus_code_raw": "I  FROSINO01",
+    "name_at_annotation": "Accademia di Belle Arti di Frosinone",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Accademia di Belle Arti (AFAM-verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "I  GENOVA03": {
+    "erasmus_code_raw": "I  GENOVA03",
+    "name_at_annotation": "Accademia di Belle Arti Statale \"Ligustica\"",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Accademia di Belle Arti (AFAM-verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "I  GENOVA06": {
+    "erasmus_code_raw": "I  GENOVA06",
+    "name_at_annotation": "Accademia di Belle Arti di Sanremo",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Accademia di Belle Arti (AFAM-verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "I  L-AQUIL03": {
+    "erasmus_code_raw": "I  L-AQUIL03",
+    "name_at_annotation": "ACCADEMIA DI BELLE ARTI L'AQUILA",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Accademia di Belle Arti (AFAM-verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "I  LECCE02": {
+    "erasmus_code_raw": "I  LECCE02",
+    "name_at_annotation": "ACCADEMIA DI BELLE ARTI DI LECCE",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Accademia di Belle Arti (AFAM-verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "I  MACERAT02": {
+    "erasmus_code_raw": "I  MACERAT02",
+    "name_at_annotation": "ACCADEMIA DI BELLE ARTI - MACERATA",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Accademia di Belle Arti (AFAM-verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "I  MILANO08": {
+    "erasmus_code_raw": "I  MILANO08",
+    "name_at_annotation": "ACCADEMIA DI BELLE ARTI DI BRERA",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Accademia di Belle Arti (AFAM-verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "I  MILANO18": {
+    "erasmus_code_raw": "I  MILANO18",
+    "name_at_annotation": "IED ISTITUTO EUROPEO DI DESIGN SOCIETA' PER AZIONI - SOCIETA' BENEFIT",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: itsenäinen muotoilukorkeakoulu; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "I  MILANO29": {
+    "erasmus_code_raw": "I  MILANO29",
+    "name_at_annotation": "FONDAZIONE ACCADEMIA D'ARTI E MESTIERI DELLO SPETTACOLO TEATRO ALLA SCALA",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: teatterialan akatemia; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "theatre"
+  },
+  "I  NAPOLI06": {
+    "erasmus_code_raw": "I  NAPOLI06",
+    "name_at_annotation": "ACCADEMIA DI BELLE ARTI DI NAPOLI",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Accademia di Belle Arti (AFAM-verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "I  PALERMO03": {
+    "erasmus_code_raw": "I  PALERMO03",
+    "name_at_annotation": "Accademia di Belle Arti di Palermo",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Accademia di Belle Arti (AFAM-verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "I  PERUGIA04": {
+    "erasmus_code_raw": "I  PERUGIA04",
+    "name_at_annotation": "Accademia di Belle Arti \"Pietro Vannucci\"",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Accademia di Belle Arti (AFAM-verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "I  PERUGIA08": {
+    "erasmus_code_raw": "I  PERUGIA08",
+    "name_at_annotation": "ISTITUTO ITALIANO DI DESIGN SRL",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: itsenäinen muotoilukorkeakoulu; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "I  RAVENNA01": {
+    "erasmus_code_raw": "I  RAVENNA01",
+    "name_at_annotation": "Accademia Di Belle Arti Di Ravenna",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Accademia di Belle Arti (AFAM-verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "I  REGGIO07": {
+    "erasmus_code_raw": "I  REGGIO07",
+    "name_at_annotation": "Accademia di Belle Arti Reggio Calabria",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Accademia di Belle Arti (AFAM-verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "I  ROMA06": {
+    "erasmus_code_raw": "I  ROMA06",
+    "name_at_annotation": "ACCADEMIA DI BELLE ARTI DE ROMA",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Accademia di Belle Arti (AFAM-verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "I  ROMA08": {
+    "erasmus_code_raw": "I  ROMA08",
+    "name_at_annotation": "ACCADEMIA NAZIONALE DI DANZA",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Accademia Nazionale di Danza (AFAM); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "dance"
+  },
+  "I  ROMA25": {
+    "erasmus_code_raw": "I  ROMA25",
+    "name_at_annotation": "Rome University of Fine Arts",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: itsenäinen kuvataidekorkeakoulu; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "I  SASSARI03": {
+    "erasmus_code_raw": "I  SASSARI03",
+    "name_at_annotation": "ACCADEMIA DI BELLE ARTI \"MARIO SIRONI\"",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Accademia di Belle Arti (AFAM-verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "I  TORINO04": {
+    "erasmus_code_raw": "I  TORINO04",
+    "name_at_annotation": "Accademia Albertina delle Belle Arti",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Accademia di Belle Arti (AFAM-verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "I  TORINO09": {
+    "erasmus_code_raw": "I  TORINO09",
+    "name_at_annotation": "IADA SRL ISTITUTO ARTE E DESIGN APPLICATI",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: itsenäinen muotoiluoppilaitos; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "I  URBINO03": {
+    "erasmus_code_raw": "I  URBINO03",
+    "name_at_annotation": "Accademia di Belle Arti di Urbino",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Accademia di Belle Arti (AFAM-verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "I  VENEZIA03": {
+    "erasmus_code_raw": "I  VENEZIA03",
+    "name_at_annotation": "Fine Arts Academy of Venice",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: itsenäinen kuvataideakatemia; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "I  VERONA03": {
+    "erasmus_code_raw": "I  VERONA03",
+    "name_at_annotation": "ACCADEMIA DI BELLE ARTI STATALE DI VERONA",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Accademia di Belle Arti (AFAM-verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "IRLDUBLIN14": {
+    "erasmus_code_raw": "IRLDUBLIN14",
+    "name_at_annotation": "NATIONAL COLLEGE OF ART AND DESIGN",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: National College of Art and Design; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts",
+    "additional_units": [
+      {
+        "field": "design",
+        "unit_name": null,
+        "source_url": "https://www.ncad.ie",
+        "verified": false,
+        "evidence": "eche_name"
+      }
+    ]
+  },
+  "IRLDUBLIN38": {
+    "erasmus_code_raw": "IRLDUBLIN38",
+    "name_at_annotation": "DUN LAOGHAIRE INSTITUTE OF ART, DESIGN & TECHNOLOGY",
+    "tier": 3,
+    "institution_type": "general_university_unit",
+    "classification_note": "Taso 3: IADT: monialainen instituutti, taide ja muotoilu yksi alue; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "NL EINDHOV04": {
+    "erasmus_code_raw": "NL EINDHOV04",
+    "name_at_annotation": "Design Academy Eindhoven",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: itsenäinen muotoilukorkeakoulu; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "P  MATOSIN01": {
+    "erasmus_code_raw": "P  MATOSIN01",
+    "name_at_annotation": "CENTRO DE INVESTIGACAO E FORMACAO EM ARTES E DESIGN LDA",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: yksityinen taiteen ja muotoilun oppilaitos; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "PL GDANSK05": {
+    "erasmus_code_raw": "PL GDANSK05",
+    "name_at_annotation": "AKADEMIA SZTUK PIEKNYCH W GDANSKU",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Akademia Sztuk Pięknych (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "PL KATOWIC08": {
+    "erasmus_code_raw": "PL KATOWIC08",
+    "name_at_annotation": "AKADEMIA SZTUK PIEKNYCH W KATOWICACH",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Akademia Sztuk Pięknych (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "PL KRAKOW10": {
+    "erasmus_code_raw": "PL KRAKOW10",
+    "name_at_annotation": "AKADEMIA SZTUK PIEKNYCH IM JANA MATEJKI W KRAKOWIE",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Akademia Sztuk Pięknych (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "PL LODZ05": {
+    "erasmus_code_raw": "PL LODZ05",
+    "name_at_annotation": "Akademia Sztuk Pieknych im. Wladyslawa Strzeminskiego w Lodzi",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Akademia Sztuk Pięknych (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "PL WARSZAW10": {
+    "erasmus_code_raw": "PL WARSZAW10",
+    "name_at_annotation": "AKADEMIA SZTUK PIEKNYCH W WARSZAWIE",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Akademia Sztuk Pięknych (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "PL WROCLAW07": {
+    "erasmus_code_raw": "PL WROCLAW07",
+    "name_at_annotation": "AKADEMIA SZTUK PIEKNYCH IM. EUGENIUSZA GEPPERTA WE WROCLAWIU",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Akademia Sztuk Pięknych (valtiollinen verkosto); lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts"
+  },
+  "RO CLUJNAP06": {
+    "erasmus_code_raw": "RO CLUJNAP06",
+    "name_at_annotation": "UNIVERSITATEA DE ARTA SI DESIGN DINCLUJ-NAPOCA",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Universitatea de Artă și Design Cluj-Napoca; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "visual-arts",
+    "additional_units": [
+      {
+        "field": "design",
+        "unit_name": null,
+        "source_url": "https://www.uad.ro",
+        "verified": false,
+        "evidence": "eche_name"
+      }
+    ]
+  },
+  "SI SEZANA01": {
+    "erasmus_code_raw": "SI SEZANA01",
+    "name_at_annotation": "Sezana College of Materials Design",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Sezana College of Materials Design; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
+  },
+  "TR ISTANBU57": {
+    "erasmus_code_raw": "TR ISTANBU57",
+    "name_at_annotation": "Faruk Sarac Vocational School of Design",
+    "tier": 1,
+    "institution_type": "independent_hei",
+    "classification_note": "Taso 1: Faruk Saraç Vocational School of Design; lisätty 2026-12-23 ECHE-listan nimihaussa (ala käy ilmi laitoksen virallisesta nimestä)",
+    "classified_by": "manual",
+    "partner_of_siba": null,
+    "languages_of_instruction": null,
+    "notes": "",
+    "field": "design"
   }
 }
