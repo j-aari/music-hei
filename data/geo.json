@@ -1679,30 +1679,17 @@
   "geocoded": "2026-12-23"
  },
  "E  MURCIA78": {
-  "status": "failed",
-  "tried": [
-   {
-    "precision": "address",
-    "query": "{\"street\": \"Calle Faro 7\", \"city\": \"Espinardo-Murcia\", \"country\": \"Spain\", \"postalcode\": \"30100\"}",
-    "result": "ei tuloksia"
-   },
-   {
-    "precision": "address",
-    "query": "{\"street\": \"Calle Faro 7\", \"city\": \"Espinardo-Murcia\", \"country\": \"Spain\"}",
-    "result": "ei tuloksia"
-   },
-   {
-    "precision": "name",
-    "query": "{\"q\": \"Escuela Superior Internacional de Diseño de Murcia, Espinardo-Murcia, Spain\"}",
-    "result": "ei tuloksia"
-   },
-   {
-    "precision": "city",
-    "query": "{\"city\": \"Espinardo-Murcia\", \"country\": \"Spain\"}",
-    "result": "ei tuloksia"
-   }
-  ],
-  "geocoded": "2026-12-23"
+  "lat": 38.0084441,
+  "lon": -1.1555733,
+  "precision": "city",
+  "query": "{\"city\": \"Espinardo\", \"country\": \"Spain\"}",
+  "display_name": "Espinardo, Murcia, El Puntal, Murcia, Área Metropolitana de Murcia, Region of Murcia, Spain",
+  "osm": "relation/7231039",
+  "country_returned": "ES",
+  "country_expected": "ES",
+  "country_mismatch": false,
+  "geocoded": "2026-12-23",
+  "note": "Same street address as E  MURCIA77 (Calle Faro 7, Espinardo). The source city \"Espinardo-Murcia\" gave no results, so the position of Espinardo is used."
  },
  "E  OVIEDO03": {
   "lat": 43.3533452,

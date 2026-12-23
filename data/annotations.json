@@ -754,7 +754,8 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "music"
+    "field": "music",
+    "display_name": "Hochschule für Musik Karlsruhe"
   },
   "D  KOLN03": {
     "erasmus_code_raw": "D  KOLN03",
@@ -1029,7 +1030,8 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "music"
+    "field": "music",
+    "display_name": "Hochschule für Musik Franz Liszt Weimar"
   },
   "D  WURZBUR02": {
     "erasmus_code_raw": "D  WURZBUR02",
@@ -1121,7 +1123,8 @@
     "languages_of_instruction": null,
     "notes": "2026-10-09: csmalicante.es returns HTTP 526; the conservatory's site is csmalicante.com.",
     "website_override": "https://www.csmalicante.com/",
-    "field": "music"
+    "field": "music",
+    "display_name": "Conservatorio Superior de Música Óscar Esplá"
   },
   "E  BADAJOZ39": {
     "erasmus_code_raw": "E  BADAJOZ39",
@@ -1147,7 +1150,8 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "music"
+    "field": "music",
+    "display_name": "Fundació Privada Taller de Músics"
   },
   "E  BARCELO29": {
     "erasmus_code_raw": "E  BARCELO29",
@@ -1160,7 +1164,8 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "music"
+    "field": "music",
+    "display_name": "Fundació Escola Superior de Música de Catalunya"
   },
   "E  BARCELO30": {
     "erasmus_code_raw": "E  BARCELO30",
@@ -1199,7 +1204,8 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "music"
+    "field": "music",
+    "display_name": "Conservatorio Superior de Música \"Rafael Orozco\" Córdoba"
   },
   "E  GRANADA04": {
     "erasmus_code_raw": "E  GRANADA04",
@@ -1304,7 +1310,8 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "music"
+    "field": "music",
+    "display_name": "Conservatorio Superior de Música de Málaga"
   },
   "E  MURCIA02": {
     "erasmus_code_raw": "E  MURCIA02",
@@ -1568,7 +1575,8 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "music"
+    "field": "music",
+    "display_name": "École supérieure de musique Bourgogne-Franche-Comté"
   },
   "F  LILLE71": {
     "erasmus_code_raw": "F  LILLE71",
@@ -1590,7 +1598,8 @@
         "verified": false,
         "evidence": "eche_name"
       }
-    ]
+    ],
+    "display_name": "École Supérieure Musique et Danse Hauts-de-France - Lille"
   },
   "F  LYON24": {
     "erasmus_code_raw": "F  LYON24",
@@ -2943,7 +2952,8 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "music"
+    "field": "music",
+    "display_name": "Jāzepa Vītola Latvijas Mūzikas akadēmija"
   },
   "ME PODGORI02": {
     "erasmus_code_raw": "ME PODGORI02",
@@ -3041,7 +3051,8 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "music"
+    "field": "music",
+    "display_name": "Norges musikkhøgskole"
   },
   "N  OSLO07": {
     "erasmus_code_raw": "N  OSLO07",
@@ -3087,7 +3098,8 @@
         "crafts"
       ],
       "source_url": "https://snl.no/Kunsth%C3%B8gskolen_i_Oslo"
-    }
+    },
+    "display_name": "Kunsthøgskolen i Oslo KHiO"
   },
   "N  OSLO58": {
     "erasmus_code_raw": "N  OSLO58",
@@ -3607,7 +3619,8 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "music"
+    "field": "music",
+    "display_name": "Universitatea Națională de Muzică București"
   },
   "RO CLUJNAP02": {
     "erasmus_code_raw": "RO CLUJNAP02",
@@ -3620,7 +3633,8 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "music"
+    "field": "music",
+    "display_name": "Academia Națională de Muzică Gheorghe Dima"
   },
   "RO IASI01": {
     "erasmus_code_raw": "RO IASI01",
@@ -3688,7 +3702,8 @@
         "film"
       ],
       "source_url": "https://www.uat.ro/fileadmin/user_upload/pdf/Documente/Raport_anual_2025.pdf"
-    }
+    },
+    "display_name": "Universitatea de Arte din Târgu Mureș"
   },
   "RS BELGRAD01": {
     "erasmus_code_raw": "RS BELGRAD01",
@@ -3875,7 +3890,8 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "music"
+    "field": "music",
+    "display_name": "Kungliga Musikhögskolan i Stockholm"
   },
   "S  STOCKHO15": {
     "erasmus_code_raw": "S  STOCKHO15",
@@ -3923,7 +3939,8 @@
         "film"
       ],
       "source_url": "https://government.se/government-agencies/stockholm-university-of-the-arts-stockholms-konstnarliga-hogskola/"
-    }
+    },
+    "display_name": "Stockholms konstnärliga högskola"
   },
   "SF HELSINK41": {
     "erasmus_code_raw": "SF HELSINK41",
@@ -4121,7 +4138,8 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "music"
+    "field": "music",
+    "display_name": "Vysoká škola múzických umení v Bratislave"
   },
   "TR ANKARA26": {
     "erasmus_code_raw": "TR ANKARA26",
@@ -4266,7 +4284,8 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "design"
+    "field": "design",
+    "display_name": "New Design University Privatuniversität GesmbH"
   },
   "A  WIEN06": {
     "erasmus_code_raw": "A  WIEN06",
@@ -4291,7 +4310,8 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "visual-arts"
+    "field": "visual-arts",
+    "display_name": "Académie Royale des Beaux-Arts de Bruxelles École Supérieure des Arts"
   },
   "B  LIEGE02": {
     "erasmus_code_raw": "B  LIEGE02",
@@ -4303,7 +4323,8 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "visual-arts"
+    "field": "visual-arts",
+    "display_name": "Académie Royale des Beaux-Arts de Liège - École Supérieure des Arts de la Ville de Liège"
   },
   "B  TOURNAI01": {
     "erasmus_code_raw": "B  TOURNAI01",
@@ -4373,7 +4394,8 @@
         "verified": false,
         "evidence": "eche_name"
       }
-    ]
+    ],
+    "display_name": "Kunsthochschule Berlin-Weißensee Hochschule für Gestaltung"
   },
   "D  DRESDEN09": {
     "erasmus_code_raw": "D  DRESDEN09",
@@ -4470,7 +4492,8 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "visual-arts"
+    "field": "visual-arts",
+    "display_name": "Hochschule für Grafik und Buchkunst Leipzig / Academy of Fine Arts"
   },
   "D  MUNCHEN04": {
     "erasmus_code_raw": "D  MUNCHEN04",
@@ -4581,7 +4604,8 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "design"
+    "field": "design",
+    "display_name": "Det Kongelige Danske Kunstakademis Skoler for Arkitektur, Design og Konservering"
   },
   "DK KOPENHA37": {
     "erasmus_code_raw": "DK KOPENHA37",
@@ -4746,7 +4770,8 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "design"
+    "field": "design",
+    "display_name": "Escuela Superior de Diseño y Arte de Andalucía"
   },
   "E  GRANADA53": {
     "erasmus_code_raw": "E  GRANADA53",
@@ -5168,7 +5193,8 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "visual-arts"
+    "field": "visual-arts",
+    "display_name": "École Supérieure des Beaux-Arts de Bordeaux - EBABX"
   },
   "F  LYON114": {
     "erasmus_code_raw": "F  LYON114",
@@ -5206,7 +5232,8 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "visual-arts"
+    "field": "visual-arts",
+    "display_name": "École nationale supérieure des beaux-arts de Lyon"
   },
   "F  MARSEIL109": {
     "erasmus_code_raw": "F  MARSEIL109",
@@ -5218,7 +5245,8 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "dance"
+    "field": "dance",
+    "display_name": "Pôle National Supérieur de Danse Rosella Hightower"
   },
   "F  MONTPEL48": {
     "erasmus_code_raw": "F  MONTPEL48",
@@ -5230,7 +5258,8 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "visual-arts"
+    "field": "visual-arts",
+    "display_name": "École Supérieure des Beaux-Arts de Montpellier Agglomération"
   },
   "F  NANCY12": {
     "erasmus_code_raw": "F  NANCY12",
@@ -5242,7 +5271,8 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "design"
+    "field": "design",
+    "display_name": "École nationale supérieure d'art et de design de Nancy"
   },
   "F  NANTES34": {
     "erasmus_code_raw": "F  NANTES34",
@@ -5280,7 +5310,8 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "visual-arts"
+    "field": "visual-arts",
+    "display_name": "École Supérieure des Beaux-Arts de Nîmes"
   },
   "F  ORLEANS13": {
     "erasmus_code_raw": "F  ORLEANS13",
@@ -5330,7 +5361,8 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "design"
+    "field": "design",
+    "display_name": "Condé Paris Arts Appliqués"
   },
   "F  REIMS23": {
     "erasmus_code_raw": "F  REIMS23",
@@ -5368,7 +5400,8 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "design"
+    "field": "design",
+    "display_name": "Lycée technologique - École Supérieure des Arts Appliqués et du Textile"
   },
   "F  ROUEN33": {
     "erasmus_code_raw": "F  ROUEN33",
@@ -5406,7 +5439,8 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "theatre"
+    "field": "theatre",
+    "display_name": "École Supérieure d'art dramatique de Strasbourg"
   },
   "F  TOULON21": {
     "erasmus_code_raw": "F  TOULON21",
@@ -5418,7 +5452,8 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "design"
+    "field": "design",
+    "display_name": "École Supérieure d'Art et de Design Toulon Provence Méditerranée"
   },
   "F  VALENCI15": {
     "erasmus_code_raw": "F  VALENCI15",
@@ -5430,7 +5465,8 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "design"
+    "field": "design",
+    "display_name": "École Supérieure d'Art et de Design de Valenciennes"
   },
   "HU BUDAPES26": {
     "erasmus_code_raw": "HU BUDAPES26",
@@ -5660,7 +5696,8 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "design"
+    "field": "design",
+    "display_name": "IED Istituto Europeo di Design Società per Azioni - Società Benefit"
   },
   "I  MILANO29": {
     "erasmus_code_raw": "I  MILANO29",
@@ -5885,7 +5922,8 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "design"
+    "field": "design",
+    "display_name": "Dún Laoghaire Institute of Art, Design & Technology"
   },
   "NL EINDHOV04": {
     "erasmus_code_raw": "NL EINDHOV04",
@@ -5909,7 +5947,8 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "design"
+    "field": "design",
+    "display_name": "Centro de Investigação e Formação em Artes e Design Lda"
   },
   "PL GDANSK05": {
     "erasmus_code_raw": "PL GDANSK05",
@@ -6002,7 +6041,8 @@
         "verified": false,
         "evidence": "eche_name"
       }
-    ]
+    ],
+    "display_name": "Universitatea de Artă și Design din Cluj-Napoca"
   },
   "SI SEZANA01": {
     "erasmus_code_raw": "SI SEZANA01",
@@ -6014,7 +6054,8 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "design"
+    "field": "design",
+    "display_name": "Sežana College of Materials Design"
   },
   "TR ISTANBU57": {
     "erasmus_code_raw": "TR ISTANBU57",
@@ -6026,6 +6067,7 @@
     "partner_of_siba": null,
     "languages_of_instruction": null,
     "notes": "",
-    "field": "design"
+    "field": "design",
+    "display_name": "Faruk Saraç Vocational School of Design"
   }
 }

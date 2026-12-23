@@ -1,19 +1,45 @@
-display_name asetettu: 34 laitokselle
+display_name asetettu: 167 laitokselle
 
-== A - versaalilähde, pelkkää ASCIIta (diakriitit todennäköisesti puuttuvat): 27
+== A - versaalilähde, pelkkää ASCIIta (diakriitit todennäköisesti puuttuvat): 39
   Belgium
     [B  ANTWERP62] Artesis Plantijn Hogeschool Antwerpen  (ANTWERPEN)
     [B  BRUSSEL43] LUCA School of Arts  (BRUSSEL)
     [B  BRUSSEL46] Erasmushogeschool Brussel  (BRUSSEL)
+  Czechia
+    [CZ PRAHA37] Art & Design Institut  (Praha 3)
+  Denmark
+    [DK KOPENHA37] Det Kongelige Danske Kunstakademi Billedkunstskolerne  (KOBENHAVN)
   Finland
     [SF HELSINK42] Taideyliopisto  (HELSINKI)
+  Germany
+    [D  KIEL05] Muthesius Kunsthochschule  (KIEL)
+    [D  KONSTAN02] Htwg Hochschule Konstanz Technik Wirtschaft und Gestaltung  (KONSTANZ)
+    [D  REUTLIN02] Hochschule Reutlingen - Technik-Wirtschaft-Informatik-Design  (REUTLINGEN)
+  Ireland
+    [IRLDUBLIN14] National College of Art and Design  (DUBLIN 8)
   Italy
+    [I  BOLOGNA03] Accademia di Belle Arti di Bologna  (BOLOGNA)
+    [I  CARRARA01] Accademia di Belle Arti di Carrara  (CARRARA)
     [I  FIRENZE07] Fondazione Scuola di Musica di Fiesole ONLUS  (SAN DOMENICO DI FIESOLE FI)
+    [I  FIRENZE11] Libera Accademia di Belle Arti srl (FIRENZE)  (Firenze)
+    [I  FOGGIA01] Accademia di Belle Arti di Foggia  (FOGGIA)
+    [I  L-AQUIL03] Accademia di Belle Arti L'Aquila  (L'AQUILA)
     [I  LA-SPEZ01] Conservatorio di Musica Giacomo Puccini - La Spezia  (LA SPEZIA)
+    [I  LECCE02] Accademia di Belle Arti di Lecce  (LECCE)
+    [I  MACERAT02] Accademia di Belle Arti - Macerata  (MACERATA)
+    [I  MILANO08] Accademia di Belle Arti di Brera  (Milano)
+    [I  MILANO29] Fondazione Accademia D'Arti e Mestieri dello Spettacolo Teatro Alla Scala  (MILANO)
+    [I  NAPOLI06] Accademia di Belle Arti di Napoli  (NAPOLI)
     [I  PALERMO04] Conservatorio di Musica di Stato Alessandro Scarlatti Palermo  (Palermo)
     [I  PAVIA02] Conservatorio di Musica Franco Vittadini  (PAVIA)
+    [I  PERUGIA08] Istituto Italiano di Design srl  (PERUGIA)
+    [I  ROMA06] Accademia di Belle Arti de Roma  (ROMA)
+    [I  ROMA08] Accademia Nazionale di Danza  (ROMA)
     [I  ROMA09] Conservatorio di Musica "Santa Cecilia"  (ROMA)
+    [I  SASSARI03] Accademia di Belle Arti "Mario Sironi"  (Sassari)
+    [I  TORINO09] Iada srl Istituto Arte e Design Applicati  (TORINO)
     [I  TRIESTE02] Conservatorio di Musica Giuseppe Tartini  (TRIESTE)
+    [I  VERONA03] Accademia di Belle Arti Statale di Verona  (VERONA)
   Lithuania
     [LT VILNIUS05] Lietuvos Muzikos ir Teatro Akademija  (VILNIUS)
   Netherlands
@@ -21,32 +47,20 @@ display_name asetettu: 34 laitokselle
     [NL ROTTERD09] Stichting Codarts Hogeschool voor de Kunsten  (ROTTERDAM)
     [NL S-GRAVE05] Stichting Hogeschool der Kunsten Den Haag  (DEN HAAG)
     [NL UTRECHT29] Stichting Hogeschool voor de Kunsten Utrecht  (UTRECHT)
-  Norway
-    [N  OSLO03] Norges Musikkhogskole  (OSLO)
-    [N  OSLO07] Kunsthogskolen i Oslo KHiO  (OSLO)
-  Romania
-    [RO BUCURES03] Universitatea Nationala de Muzica Bucuresti  (BUCURESTI)
-    [RO TARGU01] Universitatea de Arte din Targu Mures  (TARGU MURES)
-  Slovakia
-    [SK BRATISL05] Vysoka Skola Muzickych Umeni v Bratislave  (BRATISLAVA)
   Spain
-    [E  ALICANT11] Conservatorio Superior de Musica Oscar Espla  (ALICANTE)
-    [E  BARCELO137] Fundacio Privada Taller de Musics  (BARCELONA)
-    [E  BARCELO29] Fundacio Escola Superior de Musica de Catalunya  (BARCELONA)
-    [E  MALAGA02] Conservatorio Superior de Musica de Malaga  (MÁLAGA)
-  Sweden
-    [S  STOCKHO11] Kungliga Musikhogskolan i Stockholm  (STOCKHOLM)
-    [S  STOCKHO27] Stockholms Konstnarliga Hogskola  (STOCKHOLM)
+    [E  MADRID144] Istituto Europeo di Design SL  (MADRID)
   Türkiye
     [TR ISTANBU06] Mimar Sinan Fine Arts University  (ISTANBUL)
 
-== B - sekakirjaiminen lähde, pelkkää ASCIIta (yleensä oikein, tarkista): 77
+== B - sekakirjaiminen lähde, pelkkää ASCIIta (yleensä oikein, tarkista): 92
   Austria
     [A  WIEN74] VMI - Vienna Music Institute - Konservatorium des Herrn Mag. Ernst Ritsch  (Wien)
     [A  WIEN76] JAM MUSIC LAB Private University for Jazz and Popular Music  (Wien)
     [A  WIEN77] Friedrich Gulda School of Music Wien  (Vienna)
   Belgium
     [B  BRUXEL07] Conservatoire royal de Bruxelles  (Bruxelles)
+  Cyprus
+    [CY LIMASSO06] Cyprus Academy of Art  (Limassol)
   Denmark
     [DK ARHUS05] Det Jyske Musikkonservatorium  (Aarhus)
     [DK KOBENHA09] Det Kongelige Danske Musikkonservatorium  (Frederiksberg)
@@ -57,8 +71,7 @@ display_name asetettu: 34 laitokselle
   Germany
     [D  BREMEN03] University of the Arts Bremen  (Bremen)
     [D  DRESDEN05] University of Music Carl Maria von Weber Dresden  (Dresden)
-    [D  KARLSRU03] Hochschule fuer Musik Karlsruhe  (Karlsruhe)
-    [D  WEIMAR02] Hochschule fuer Musik Franz Liszt Weimar  (Weimar)
+    [D  HALLE03] BURG GIEBICHENSTEIN Kunsthochschule Halle  (HALLE)
   Ireland
     [IRLDUBLIN22] Royal Irish Academy of Music  (Dublin 2)
   Italy
@@ -67,19 +80,27 @@ display_name asetettu: 34 laitokselle
     [I  ALESSAN01] Conservatorio di Musica "A. Vivaldi"  (Alessandria)
     [I  AOSTA03] Istituto Musicale Pareggiato della Valle d'Aosta  (Aosta)
     [I  AVELLIN01] Conservatorio Statale di Musica Domenico Cimarosa di Avellino  (AVELLINO)
+    [I  BARI02] Accademia di Belle Arti di Bari  (Bari)
     [I  BENEVEN03] Conservatorio Statale di Musica Nicola Sala  (BENEVENTO)
     [I  BOLOGNA04] Conservatorio di Musica G.B.Martini  (Bologna)
     [I  BOLZANO02] Conservatorio di musica "Claudio Monteverdi" Musik-Konservatorium Bolzano-Bozen  (Bolzano)
     [I  BRESCIA06] Conservatorio di Musica Luca Marenzio  (Brescia)
     [I  CAMPOBA03] Conservatorio Statale di Musica "L. Perosi" Campobasso  (Campobasso)
+    [I  CATANIA03] Accademiadi Belle Arti di Catania  (Catania)
     [I  CATANIA06] Istituto Superiore di Studi Musicali "Vincenzo Bellini" Catania  (Catania)
+    [I  CATANZA03] Accademia di Belle Arti di Catanzaro  (Catanzaro)
     [I  CATANZA04] Conservatorio Statale di Musica P.I. Tchaikovsky  (Nocera Terinese)
     [I  COMO04] Conservatorio di Como  (Como)
     [I  COSENZA03] Conservatorio di Musica "Stanislao Giacomantonio"  (COSENZA)
     [I  CREMONA01] Conservatorio di Musica 'Claudio Monteverdi' di Cremona  (CREMONA)
     [I  FERRARA02] Conservatorio Statale di Musica "G. Frescobaldi" Ferrara  (Ferrara)
+    [I  FIRENZE03] Accademia di Belle Arti di Firenze  (florence)
     [I  FIRENZE04] Conservatorio di Musica "Luigi Cherubini"  (Firenze)
+    [I  FIRENZE10] Accademia Italiana - Arte, moda, design  (Firenze)
+    [I  FROSINO01] Accademia di Belle Arti di Frosinone  (Frosinone)
     [I  FROSINO02] Conservatorio di Musica "L. Refice"  (Frosinone)
+    [I  GENOVA03] Accademia di Belle Arti Statale "Ligustica"  (Genova)
+    [I  GENOVA06] Accademia di Belle Arti di Sanremo  (San Remo)
     [I  LATINA02] Conservatorio di Musica di Latina - Ottorino Respighi  (LATINA)
     [I  LECCE03] Conservatorio di Musica di Lecce - Tito Schipa  (Lecce)
     [I  LIVORNO01] Conservatorio statale "Pietro Mascagni"  (LIVORNO)
@@ -93,14 +114,19 @@ display_name asetettu: 34 laitokselle
     [I  NAPOLI07] Conservatorio San Pietro a Majella  (Napoli)
     [I  NOVARA01] Conservatorio Statale di Musica Guido Cantelli  (Novara)
     [I  PADOVA02] Conservatorio Statale di Musica C. Pollini - Padova  (Padova)
+    [I  PALERMO03] Accademia di Belle Arti di Palermo  (Palermo)
     [I  PERUGIA03] Conservatorio di Musica di Perugia  (Perugia)
+    [I  PERUGIA04] Accademia di Belle Arti "Pietro Vannucci"  (Perugia)
     [I  PESARO01] Conservatorio Statale di Musica "G.Rossini"  (Pesaro)
     [I  PESCARA01] Conservatorio Statale di Musica Luisa D'Annunzio  (Pescara)
     [I  PIACENZ01] Conservatorio di Musica "Giuseppe Nicolini"  (PIACENZA)
     [I  POTENZA03] Conservatorio di musica "Gesualdo da Venosa"  (Potenza)
+    [I  RAVENNA01] Accademia Di Belle Arti Di Ravenna  (Ravenna)
     [I  RAVENNA02] Istituto Superiore Di Studi Musicali "Giuseppe Verdi"  (Ravenna)
     [I  REGGIO03] Conservatorio di Musica "F. Cilea"  (Reggio di Calabria)
     [I  REGGIO05] Conservatorio di Musica Reggio Emilia e Castelnovo ne' Monti  (Reggio Emilia)
+    [I  REGGIO07] Accademia di Belle Arti Reggio Calabria  (Reggio Calabria)
+    [I  ROMA25] Rome University of Fine Arts  (ROMA)
     [I  ROMA30] Saint Louis Music Center Srl  (Rome)
     [I  ROVIGO01] Conservatorio di Musica Francesco Venezze  (ROVIGO)
     [I  SALERNO02] Conservatorio di Musica Giuseppe Martucci Salerno  (Salerno)
@@ -108,13 +134,16 @@ display_name asetettu: 34 laitokselle
     [I  SIENA04] Conservatorio di Siena "Rinaldo Franci"  (Siena)
     [I  TERAMO02] Istituto Statale Superiore di Studi Musicali e Coreutici "G. Braga"  (Teramo)
     [I  TERNI01] Conservatorio Statale di Musica "Giulio Briccialdi" - Terni  (Terni)
+    [I  TORINO04] Accademia Albertina delle Belle Arti  (Torino)
     [I  TORINO05] Conservatorio Statale di Musica "Giuseppe Verdi" Torino  (Torino)
     [I  TRAPANI02] Conservatorio di Musica di Stato "Antonio Scontrino" - Trapani  (Trapani)
     [I  TRENTO02] Conservatorio di musica "F.A. Bonporti" di Trento  (Trento)
+    [I  URBINO03] Accademia di Belle Arti di Urbino  (Urbino)
     [I  VARESE05] Conservatorio Statale di Musica Giacomo Puccini  (Gallarate (VA))
+    [I  VENEZIA03] Fine Arts Academy of Venice  (Venezia)
     [I  VERONA02] Conservatorio Statale di Musica "E. F. Dall'Abaco"  (Verona)
-  Latvia
-    [LV RIGA05] Jazepa Vitola Latvijas Muzikas akademija  (RIGA)
+  Netherlands
+    [NL EINDHOV04] Design Academy Eindhoven  (Eindhoven)
   Norway
     [N  OSLO66] Barratt Due musikkinstitutt  (Oslo)
   Poland
@@ -123,12 +152,10 @@ display_name asetettu: 34 laitokselle
     [PL KRAKOW09] Akademia Muzyczna im. Krzysztofa Pendereckiego w Krakowie  (KRAKOW)
     [PL POZNAN06] Akademia Muzyczna im. Ignacego Jana Paderewskiego w Poznaniu  (Poznan)
     [PL WARSZAW09] Uniwersytet Muzyczny Fryderyka Chopina w Warszawie  (WARSAW)
-  Romania
-    [RO CLUJNAP02] Academia Nationala de Muzica Gheorghe Dima  (Cluj-Napoca)
   Slovenia
     [SI LJUBLJA33] Konservatorij za glasbo in balet Ljubljana  (Ljubljana)
   Spain
-    [E  CORDOBA04] Conservatorio Superior de musica "Rafael Orozco" Cordoba  (Cordoba)
+    [E  MURCIA77] International Design High School  (Espinardo)
   Sweden
     [S  STOCKHO15] Stiftelsen Stockholms Musikpedagogiska Institut  (Huddinge)
   Türkiye

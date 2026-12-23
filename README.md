@@ -70,7 +70,7 @@ The ECHE list has no subject field, so music institutions had to be identified. 
 data/
   upstream.json      # the ECHE list as retrieved. Overwritten in full on every update.
   annotations.json   # our classification. Never written automatically, except for the orphaned section.
-                     #   field            = the field of the ECHE holder's main unit ("music" throughout so far)
+                     #   field            = the field of the ECHE holder's main unit ("music", "theatre", "dance", "visual-arts" or "design")
                      #   additional_units = units in other fields, one per field, each with a source link
                      #   other_fields     = fields the institution teaches that the page does not show yet
   geo.json           # coordinates, geocoded once.
@@ -165,10 +165,10 @@ The `site/` folder is the whole site. `.github/workflows/pages.yml` publishes it
 
 ## Known limitations
 
-- Some institution names lack diacritics because the source list is often plain ASCII capitals (for example "Universitat fur Musik"). The list of affected names is produced by `scripts/report_diacritics.py`.
+- The source list is often plain ASCII capitals (for example "Universitat fur Musik"). Institution names have been corrected by hand with `display_name`, but city names still follow the source (for example *Kobenhavn*). After an update, `scripts/report_diacritics.py` lists new names to check.
 - City names follow the source and are inconsistent between languages (for example *Wien* and *Vienna*), so a search for one form may miss the other.
 - Which institutions count as music institutions is a judgement, not a fact in the data. That is why the decisions are visible in `annotations.json` and `excluded.json`.
-- The theatre, dance, visual arts and design lists cover only the arts universities that were already on the music list, so they are incomplete in a way the music list is not, design most of all. See "The other fields" above.
+- The theatre, dance, visual arts and design lists cover the arts universities that were already on the music list and the institutions whose own official name states the field. Faculties inside general universities are mostly missing, so these lists are incomplete in a way the music list is not. See "The other fields" above.
 - Erasmus+ mobility figures, study programmes and the AEC and IASJ network memberships describe music. They are not shown for units in the other fields, and the Excel export stays a music file.
 
 ## Licence and attribution
