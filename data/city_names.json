@@ -1,0 +1,50 @@
+{
+ "AT": {
+  "St Polten": "St. Pölten",
+  "Vienna": "Wien"
+ },
+ "BE": {
+  "Liege": "Liège"
+ },
+ "DE": {
+  "Dusseldorf": "Düsseldorf",
+  "Koln": "Köln",
+  "Nuernberg": "Nürnberg",
+  "Saarbrucken": "Saarbrücken",
+  "Tuebingen": "Tübingen"
+ },
+ "DK": {
+  "Kobenhavn": "København"
+ },
+ "ES": {
+  "Cordoba": "Córdoba",
+  "Espinardo-Murcia": "Espinardo",
+  "Palma de Mallorca": "Palma"
+ },
+ "FR": {
+  "Aix en Provence": "Aix-en-Provence",
+  "Orleans": "Orléans",
+  "Saint Etienne": "Saint-Étienne"
+ },
+ "IS": {
+  "Reykjavik": "Reykjavík"
+ },
+ "IT": {
+  "Florence": "Firenze",
+  "L Aquila": "L'Aquila",
+  "Reggio di Calabria": "Reggio Calabria",
+  "Rome": "Roma"
+ },
+ "LV": {
+  "Riga": "Rīga"
+ },
+ "RO": {
+  "Bucuresti": "București",
+  "Cluj Napoca": "Cluj-Napoca",
+  "Iasi": "Iași",
+  "Targu Mures": "Târgu Mureș"
+ },
+ "TR": {
+  "Istanbul": "İstanbul"
+ }
+}

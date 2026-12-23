@@ -876,7 +876,7 @@
     all = json.institutions;
     for (const i of all) {
       // Search text also in its umlaut-transliterated form: the source data writes "Nuernberg", people type "Nurnberg"
-      const t = fold([i.name, i.name_upstream, i.parent_name, i.city].filter(Boolean).join(' '));
+      const t = fold([i.name, i.name_upstream, i.parent_name, i.city, ...(i.city_aliases || [])].filter(Boolean).join(' '));
       i._hay = t + ' ' + t.replace(/ae|oe|ue/g, (m) => m[0]);
       if (!i.holder_id) continue;
       const fs = fieldsOfHolder.get(i.holder_id) || fieldsOfHolder.set(i.holder_id, []).get(i.holder_id);

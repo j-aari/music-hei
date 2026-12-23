@@ -19,7 +19,7 @@ import sys
 from collections import Counter, defaultdict
 from datetime import date
 
-from common import (ASSOCIATING, CONTACTS, DISCIPLINES, GEO, NETWORKS, PROGRAMMES, SITE, SITE_PUBLIC, STRATEGIES, UPSTREAM, UPSTREAM_META, load_annotations, load_upstream, nice_case, normalize_url,
+from common import (ASSOCIATING, CITY_NAMES, CONTACTS, DISCIPLINES, GEO, NETWORKS, PROGRAMMES, SITE, SITE_PUBLIC, STRATEGIES, UPSTREAM, UPSTREAM_META, load_annotations, load_upstream, nice_case, normalize_url,
                     publish, today)
 
 # Sivun tekstit ovat englanniksi; laitosten nimet säilyvät alkuperäiskielellä.
@@ -159,6 +159,19 @@ def load_associating(warnings):
     return out
 
 
+def fix_cities(items):
+    """Yhtenäistää kaupunkien nimet (data/city_names.json): puuttuvat erikoismerkit ja saman kaupungin eri asut.
+
+    Muut asut jäävät kenttään city_aliases, jotta haku löytää kaupungin laitokset myös niillä (Vienna -> Wien)."""
+    names = json.loads(CITY_NAMES.read_text(encoding="utf-8")) if CITY_NAMES.exists() else {}
+    for i in items:
+        by_source = names.get(i["country_code"], {})
+        i["city"] = by_source.get(i["city"], i["city"])
+        aliases = sorted(s for s, shown in by_source.items() if shown == i["city"])
+        if aliases:
+            i["city_aliases"] = aliases
+
+
 def build():
     up = load_upstream()
     ann, _orphaned = load_annotations()
@@ -241,6 +254,7 @@ def build():
             # Ohjelma-, strategia- ja verkostotiedot ovat haltijatasolla (holder_id)
             items.append(item)
     later = load_associating(warnings)
+    fix_cities(items + later)
     items.sort(key=lambda i: (i["field"], i["country"], i["name"].casefold()))
     later.sort(key=lambda i: (i["field"], i["country"], i["name"].casefold()))
 

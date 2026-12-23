@@ -13,6 +13,7 @@ UPSTREAM_META = DATA / "upstream.meta.json"
 ANNOTATIONS = DATA / "annotations.json"
 GEO = DATA / "geo.json"
 ASSOCIATING = DATA / "associating.json"  # käsin koottu: Sveitsi ja Britannia (Erasmus+ 2027), ei vielä ECHE:a
+CITY_NAMES = DATA / "city_names.json"  # käsin ylläpidetty: maa -> listan kirjoitusasu -> sivulla näytettävä kaupungin nimi
 SITE = DATA / "site.json"
 # Julkaistavan sivun oma kopio (site/data/site.json); ei testien datakansiossa (MUSIC_HEI_DATA)
 SITE_PUBLIC = None if os.environ.get("MUSIC_HEI_DATA") else ROOT / "site" / "data" / "site.json"

@@ -74,6 +74,7 @@ data/
                      #   additional_units = units in other fields, one per field, each with a source link
                      #   other_fields     = fields the institution teaches that the page does not show yet
   geo.json           # coordinates, geocoded once.
+  city_names.json    # hand-edited: spelling in the source -> city name shown on the page, per country
   population.json    # Eurostat population per country (fetch_population.py, about once a year)
   coverage.json      # areas more than 300 km from the nearest institution. Generated from the coordinates.
   reference/         # Natural Earth country outlines used for the coverage calculation
@@ -165,8 +166,8 @@ The `site/` folder is the whole site. `.github/workflows/pages.yml` publishes it
 
 ## Known limitations
 
-- The source list is often plain ASCII capitals (for example "Universitat fur Musik"). Institution names have been corrected by hand with `display_name`, but city names still follow the source (for example *Kobenhavn*). After an update, `scripts/report_diacritics.py` lists new names to check.
-- City names follow the source and are inconsistent between languages (for example *Wien* and *Vienna*), so a search for one form may miss the other.
+- The source list is often plain ASCII capitals (for example "Universitat fur Musik"). Institution names have been corrected by hand with `display_name`, and city names in `data/city_names.json`. After an update, `scripts/report_diacritics.py` lists new institution names to check.
+- City names are shown in the local language (for example *Wien*). The search also finds the other forms that the source list uses (*Vienna*), but not every English name. A new spelling in the source has to be added to `data/city_names.json`.
 - Which institutions count as music institutions is a judgement, not a fact in the data. That is why the decisions are visible in `annotations.json` and `excluded.json`.
 - The theatre, dance, visual arts and design lists cover the arts universities that were already on the music list and the institutions whose own official name states the field. Faculties inside general universities are mostly missing, so these lists are incomplete in a way the music list is not. See "The other fields" above.
 - Erasmus+ mobility figures, study programmes and the AEC and IASJ network memberships describe music. They are not shown for units in the other fields, and the Excel export stays a music file.
